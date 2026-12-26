@@ -1,0 +1,21 @@
+{
+  "TBK": { "no": 6098, "tertip": 5, "ad": "Türk Borçlar Kanunu" },
+  "TMK": { "no": 4721, "tertip": 5, "ad": "Türk Medeni Kanunu" },
+  "HMK": { "no": 6100, "tertip": 5, "ad": "Hukuk Muhakemeleri Kanunu" },
+  "İİK": { "no": 2004, "tertip": 3, "ad": "İcra ve İflas Kanunu" },
+  "TKHK": { "no": 6502, "tertip": 5, "ad": "Tüketicinin Korunması Hakkında Kanun" },
+  "TTK": { "no": 6102, "tertip": 5, "ad": "Türk Ticaret Kanunu" },
+  "TCK": { "no": 5237, "tertip": 5, "ad": "Türk Ceza Kanunu" },
+  "CMK": { "no": 5271, "tertip": 5, "ad": "Ceza Muhakemesi Kanunu" },
+  "KMK": { "no": 634, "tertip": 5, "ad": "Kat Mülkiyeti Kanunu" },
+  "KTK": { "no": 2918, "tertip": 5, "ad": "Karayolları Trafik Kanunu" },
+  "KVKK": { "no": 6698, "tertip": 5, "ad": "Kişisel Verilerin Korunması Kanunu" },
+  "İş K.": { "no": 4857, "tertip": 5, "ad": "İş Kanunu" },
+  "1475 s. K.": { "no": 1475, "tertip": 5, "ad": "İş Kanunu" },
+  "HUAK": { "no": 6325, "tertip": 5, "ad": "Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu" },
+  "7036 s. K.": { "no": 7036, "tertip": 5, "ad": "İş Mahkemeleri Kanunu" },
+  "6284 s. K.": { "no": 6284, "tertip": 5, "ad": "Ailenin Korunması ve Kadına Karşı Şiddetin Önlenmesine Dair Kanun" },
+  "5510 s. K.": { "no": 5510, "tertip": 5, "ad": "Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu" },
+  "6306 s. K.": { "no": 6306, "tertip": 5, "ad": "Afet Riski Altındaki Alanların Dönüştürülmesi Hakkında Kanun" },
+  "Noterlik K.": { "no": 1512, "tertip": 5, "ad": "Noterlik Kanunu" }
+}

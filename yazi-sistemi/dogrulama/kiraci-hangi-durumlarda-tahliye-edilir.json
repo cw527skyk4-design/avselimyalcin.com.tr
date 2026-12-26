@@ -1,0 +1,105 @@
+{
+ "iddialar": [
+  {
+   "iddia": "Süre bitimi ev sahibine tahliye hakkı vermez; 15 gün önce bildirim yoksa bir yıl uzar",
+   "kanun": "TBK",
+   "madde": "347",
+   "alinti": [
+    "süresinin bitiminden en az onbeş gün önce bildirimde bulunmadıkça, sözleşme aynı koşullarla bir yıl için uzatılmış sayılır",
+    "Kiraya veren, sözleşme süresinin bitimine dayanarak sözleşmeyi sona erdiremez"
+   ]
+  },
+  {
+   "iddia": "On yıllık uzama süresi sonunda üç ay önce bildirimle sebepsiz fesih",
+   "kanun": "TBK",
+   "madde": "347",
+   "alinti": [
+    "on yıllık uzama süresi sonunda kiraya veren, bu süreyi izleyen her uzama yılının bitiminden en az üç ay önce bildirimde bulunmak koşuluyla, herhangi bir sebep göstermeksizin sözleşmeye son verebilir"
+   ]
+  },
+  {
+   "iddia": "Fesih bildirimi yazılı olmalı",
+   "kanun": "TBK",
+   "madde": "348",
+   "alinti": [
+    "fesih bildiriminin geçerliliği, yazılı şekilde yapılmasına bağlıdır"
+   ]
+  },
+  {
+   "iddia": "İhtiyaç, yeniden inşa ve esaslı onarım; bir ay içinde dava",
+   "kanun": "TBK",
+   "madde": "350",
+   "alinti": [
+    "Kiralananı kendisi, eşi, altsoyu, üstsoyu veya kanun gereği bakmakla yükümlü olduğu diğer kişiler için konut ya da işyeri gereksinimi sebebiyle kullanma zorunluluğu varsa",
+    "Kiralananın yeniden inşası veya imarı amacıyla esaslı onarımı, genişletilmesi ya da değiştirilmesi gerekli ve bu işler sırasında kiralananın kullanımı imkânsız ise",
+    "belirli süreli sözleşmelerde sürenin sonunda",
+    "tarihten başlayarak bir ay içinde açacağı dava ile sona erdirebilir"
+   ]
+  },
+  {
+   "iddia": "Yeni malikin ihtiyacı: bir ay içinde yazılı bildirim, altı ay sonra dava",
+   "kanun": "TBK",
+   "madde": "351",
+   "alinti": [
+    "edinme tarihinden başlayarak bir ay içinde durumu kiracıya yazılı olarak bildirmek koşuluyla, kira sözleşmesini altı ay sonra açacağı bir davayla sona erdirebilir",
+    "sözleşme süresinin bitiminden başlayarak bir ay içinde açacağı dava yoluyla da kullanabilir"
+   ]
+  },
+  {
+   "iddia": "Tahliye taahhüdü, iki haklı ihtar ve kiracının başka konutu",
+   "kanun": "TBK",
+   "madde": "352",
+   "alinti": [
+    "kiralananın teslim edilmesinden sonra, kiraya verene karşı, kiralananı belli bir tarihte boşaltmayı yazılı olarak üstlendiği hâlde boşaltmamışsa",
+    "bu tarihten başlayarak bir ay içinde icraya başvurmak veya dava açmak suretiyle",
+    "kendisine yazılı olarak iki haklı ihtarda bulunulmasına sebep olmuşsa",
+    "ihtarların yapıldığı kira yılının bitiminden başlayarak bir ay içinde, dava yoluyla",
+    "aynı ilçe veya belde belediye sınırları içinde oturmaya elverişli bir konutu bulunması durumunda"
+   ]
+  },
+  {
+   "iddia": "Ödememe hâlinde yazılı süre; konut ve çatılı işyerinde en az otuz gün",
+   "kanun": "TBK",
+   "madde": "315",
+   "alinti": [
+    "kiraya veren kiracıya yazılı olarak bir süre verip, bu sürede de ifa etmeme durumunda, sözleşmeyi feshedeceğini bildirebilir",
+    "konut ve çatılı işyeri kiralarında ise en az otuz gündür"
+   ]
+  },
+  {
+   "iddia": "Yazılı bildirimle dava süresi bir kira yılı uzar",
+   "kanun": "TBK",
+   "madde": "353",
+   "alinti": [
+    "en geç davanın açılması için öngörülen sürede dava açacağını kiracıya yazılı olarak bildirmişse, dava açma süresi bir kira yılı için uzamış sayılır"
+   ]
+  },
+  {
+   "iddia": "Dava sebepleri kiracı aleyhine değiştirilemez",
+   "kanun": "TBK",
+   "madde": "354",
+   "alinti": [
+    "Dava yoluyla kira sözleşmesinin sona erdirilmesine ilişkin hükümler, kiracı aleyhine değiştirilemez"
+   ]
+  },
+  {
+   "iddia": "Üç yıl yeniden kiralama yasağı ve tazminat",
+   "kanun": "TBK",
+   "madde": "355",
+   "alinti": [
+    "haklı sebep olmaksızın, kiralananı üç yıl geçmedikçe eski kiracısından başkasına kiralayamaz",
+    "son kira yılında ödenmiş olan bir yıllık kira bedelinden az olmamak üzere tazminat ödemekle yükümlüdür"
+   ]
+  },
+  {
+   "iddia": "Kira uyuşmazlıklarında arabuluculuk dava şartı; ilamsız tahliye hükümleri hariç",
+   "kanun": "HUAK",
+   "madde": "18/B",
+   "alinti": [
+    "dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır",
+    "Kiralanan taşınmazların 2004 sayılı Kanuna göre ilamsız icra yoluyla tahliyesine ilişkin hükümler hariç olmak üzere, kira ilişkisinden kaynaklanan uyuşmazlıklar"
+   ]
+  }
+ ],
+ "kararlar": []
+}

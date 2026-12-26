@@ -4,6 +4,7 @@ import './globals.css';
 import SiteProvider from '@/components/Site';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import { yazilar } from '@/lib/yazilar';
 
 // Yazı tipleri derleme sırasında siteye eklenir; ziyaretçi başka sunucuya bağlanmaz.
 const serif = Fraunces({ subsets: ['latin', 'latin-ext'], axes: ['opsz'], style: ['normal', 'italic'], variable: '--font-serif', display: 'swap' });
@@ -19,6 +20,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = { width: 'device-width', initialScale: 1 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
+  const articles = yazilar().length > 0;
   return (
     <html lang="tr" data-mode="light" className={`${serif.variable} ${sans.variable} ${mono.variable}`}>
       <body>
@@ -26,9 +28,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <style>{'.reveal{opacity:1!important;transform:none!important}'}</style>
         </noscript>
         <SiteProvider>
-          <Header />
+          <Header articles={articles} />
           <main>{children}</main>
-          <Footer />
+          <Footer articles={articles} />
         </SiteProvider>
       </body>
     </html>

@@ -1,0 +1,69 @@
+{
+ "iddialar": [
+  {
+   "iddia": "İşçi ücretinin dörtte birinden fazlası haczedilemez; aile üyeleri ve nafaka",
+   "kanun": "İş K.",
+   "madde": "35",
+   "alinti": [
+    "İşçilerin aylık ücretlerinin dörtte birinden fazlası haczedilemez",
+    "işçinin bakmak zorunda olduğu aile üyeleri için hakim tarafından takdir edilecek miktar bu paraya dahil değildir",
+    "Nafaka borcu alacaklılarının hakları saklıdır"
+   ]
+  },
+  {
+   "iddia": "Haciz dörtte birden az olamaz; geçim için gerekli miktar ayrılır; hacizler sıraya konur",
+   "kanun": "İİK",
+   "madde": "83",
+   "alinti": [
+    "borçlu ve ailesinin geçinmeleri için icra memurunca lüzumlu olarak takdir edilen miktar tenzil edildikten sonra haczolunabilir",
+    "haczolunacak miktar bunların dörtte birinden az olamaz",
+    "Sırada önde olan haczin kesintisi bitmedikçe sonraki haciz için kesintiye geçilemez"
+   ]
+  },
+  {
+   "iddia": "Önceden yapılan haciz anlaşması geçersiz",
+   "kanun": "İİK",
+   "madde": "83/a",
+   "alinti": [
+    "82 ve 83 üncü maddelerde yazılı mal ve hakların haczolunabileceğine dair önceden yapılan anlaşmalar muteber değildir"
+   ]
+  },
+  {
+   "iddia": "Emekli aylığı kural olarak haczedilemez; istisnalar ve icra müdürünün reddi",
+   "kanun": "5510 s. K.",
+   "madde": "93",
+   "alinti": [
+    "Gelir, aylık ve ödenekler; 88 inci maddeye göre takip ve tahsili gereken alacaklar ile nafaka borçları dışında haczedilemez",
+    "borçlunun muvafakati bulunmaması halinde, icra müdürü tarafından reddedilir"
+   ]
+  },
+  {
+   "iddia": "İşverenin bildirim ve kesinti yükümlülüğü",
+   "kanun": "İİK",
+   "madde": "355",
+   "alinti": [
+    "haczin icra edildiğini ve borçlunun maaş ve ücreti miktarını nihayet bir hafta içinde bildirmeğe ve borç bitinceye kadar",
+    "hizmetine nihayet verildiği takdirde bu keyfiyeti de"
+   ]
+  },
+  {
+   "iddia": "Kesmeyen veya göndermeyen işverenin sorumluluğu ve rücu",
+   "kanun": "İİK",
+   "madde": "356",
+   "alinti": [
+    "ayrıca mahkemeden hüküm alınmasına hacet kalmaksızın icra dairesince maaşlarından veya sair mallarından alınır",
+    "Bunların borçluya kanun hükümleri dairesinde rücu hakkı vardır"
+   ]
+  },
+  {
+   "iddia": "İcra mahkemesine şikâyet, yedi gün",
+   "kanun": "İİK",
+   "madde": "16",
+   "alinti": [
+    "icra mahkemesine şikayet olunabilir",
+    "öğrenildiği tarihten yedi gün içinde yapılır"
+   ]
+  }
+ ],
+ "kararlar": []
+}

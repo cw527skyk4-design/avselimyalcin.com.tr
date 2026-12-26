@@ -5,7 +5,7 @@ import { CONTACT } from '@/content/site';
 import { Brand } from './Header';
 import { useSite } from './Site';
 
-export default function Footer() {
+export default function Footer({ articles }: { articles: boolean }) {
   const { lang, t } = useSite();
   return (
     <footer className="site-footer">
@@ -18,6 +18,7 @@ export default function Footer() {
             <li><Link href="/ozgecmis/">{t.nav.cv}</Link></li>
             <li><Link href="/arabuluculuk/">{t.nav.mediation}</Link></li>
             <li><Link href="/avukatlik/">{t.nav.law}</Link></li>
+            {articles && <li><Link href="/yazilar/">{t.nav.articles}</Link></li>}
             <li><Link href="/iletisim/">{t.nav.contact}</Link></li>
           </ul>
           <ul>

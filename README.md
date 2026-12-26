@@ -13,6 +13,7 @@ Telefon ve kayıtlı e-posta (KEP) adresi aynı dosyanın başındaki `CONTACT` 
 | Ne | Nerede |
 |----|--------|
 | Metinler | `content/site.ts` |
+| Yazılar | `content/yazilar/`, işleyişi: `yazi-sistemi/README.md` |
 | Sayfa düzenleri | `components/pages.tsx` |
 | Üst ve alt bölüm | `components/Header.tsx`, `components/Footer.tsx` |
 | Renkler ve görünüm | `app/globals.css` |

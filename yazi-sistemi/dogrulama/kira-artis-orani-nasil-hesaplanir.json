@@ -1,0 +1,78 @@
+{
+ "iddialar": [
+  {
+   "iddia": "Artışın üst sınırı TÜFE on iki aylık ortalama; bir yıldan uzun sözleşmelerde de",
+   "kanun": "TBK",
+   "madde": "344",
+   "alinti": [
+    "bir önceki kira yılında tüketici fiyat endeksindeki oniki aylık ortalamalara göre değişim oranını geçmemek koşuluyla geçerlidir",
+    "Bu kural, bir yıldan daha uzun süreli kira sözleşmelerinde de uygulanır"
+   ]
+  },
+  {
+   "iddia": "Anlaşma yoksa hâkim aynı sınırla belirler",
+   "kanun": "TBK",
+   "madde": "344",
+   "alinti": [
+    "Taraflarca bu konuda bir anlaşma yapılmamışsa, kira bedeli, bir önceki kira yılının",
+    "hâkim tarafından, kiralananın durumu göz önüne alınarak hakkaniyete göre belirlenir"
+   ]
+  },
+  {
+   "iddia": "Beş yıl kuralı ve emsal kira",
+   "kanun": "TBK",
+   "madde": "344",
+   "alinti": [
+    "beş yıldan uzun süreli veya beş yıldan sonra yenilenen kira sözleşmelerinde ve bundan sonraki her beş yılın sonunda",
+    "kiralananın durumu ve emsal kira bedelleri göz önünde tutularak hakkaniyete uygun biçimde belirlenir"
+   ]
+  },
+  {
+   "iddia": "Yabancı para kira: beş yıl değişiklik yapılamaz",
+   "kanun": "TBK",
+   "madde": "344",
+   "alinti": [
+    "beş yıl geçmedikçe kira bedelinde değişiklik yapılamaz"
+   ]
+  },
+  {
+   "iddia": "Yüzde 25 sınırı 1 Temmuz 2024 dahil yenilenen dönemler için",
+   "kanun": "TBK",
+   "madde": "geçici 2",
+   "alinti": [
+    "2/7/2023 ilâ 1/7/2024 (bu tarihler dâhil) tarihleri arasında yenilenen kira dönemlerinde",
+    "yüzde yirmi beşini geçmemek koşuluyla geçerlidir"
+   ]
+  },
+  {
+   "iddia": "Dava her zaman açılabilir; yeni dönemin başından geçerlilik koşulları",
+   "kanun": "TBK",
+   "madde": "345",
+   "alinti": [
+    "Kira bedelinin belirlenmesine ilişkin dava her zaman açılabilir",
+    "yeni dönemin başlangıcından en geç otuz gün önceki bir tarihte açıldığı",
+    "kiracıya yazılı bildirimde bulunulmuş olması koşuluyla, izleyen yeni kira dönemi sonuna kadar açıldığı takdirde",
+    "yeni kira döneminin sonuna kadar açılacak davada mahkemece belirlenecek kira bedeli de, bu yeni dönemin başlangıcından itibaren geçerli olur"
+   ]
+  },
+  {
+   "iddia": "Kira ve yan gider dışında ödeme istenemez; ceza koşulu ve muacceliyet anlaşması geçersiz",
+   "kanun": "TBK",
+   "madde": "346",
+   "alinti": [
+    "Kiracıya, kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemez",
+    "ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmalar geçersizdir"
+   ]
+  },
+  {
+   "iddia": "Kira uyuşmazlıklarında arabuluculuk dava şartı; ilamsız tahliye hükümleri hariç",
+   "kanun": "HUAK",
+   "madde": "18/B",
+   "alinti": [
+    "dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır",
+    "Kiralanan taşınmazların 2004 sayılı Kanuna göre ilamsız icra yoluyla tahliyesine ilişkin hükümler hariç olmak üzere, kira ilişkisinden kaynaklanan uyuşmazlıklar"
+   ]
+  }
+ ],
+ "kararlar": []
+}

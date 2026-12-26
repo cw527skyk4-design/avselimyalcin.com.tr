@@ -17,7 +17,7 @@ export function Brand() {
   );
 }
 
-export default function Header() {
+export default function Header({ articles }: { articles: boolean }) {
   const { lang, setLang, mode, setMode, t } = useSite();
   const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
@@ -30,15 +30,18 @@ export default function Header() {
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
+  const isActive = (href: string) => (href === '/' ? pathname === '/' : pathname.startsWith(href));
+
   const links = [
     ['/', t.nav.home],
     ['/ozgecmis/', t.nav.cv],
     ['/arabuluculuk/', t.nav.mediation],
     ['/avukatlik/', t.nav.law],
+    ...(articles ? [['/yazilar/', t.nav.articles]] : []),
     ['/iletisim/', t.nav.contact],
   ].map(([href, label]) => (
     <li key={href}>
-      <Link href={href} className={pathname === href ? 'active' : undefined} aria-current={pathname === href ? 'page' : undefined}>
+      <Link href={href} className={isActive(href) ? 'active' : undefined} aria-current={pathname === href ? 'page' : undefined}>
         {label}
       </Link>
     </li>
