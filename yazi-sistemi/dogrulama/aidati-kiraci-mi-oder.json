@@ -1,0 +1,87 @@
+{
+ "yazan": "yaz-kira",
+ "iddialar": [
+  {
+   "iddia": "Isıtma, aydınlatma, su gibi kullanma giderleri kiracıda; belge verme",
+   "kanun": "TBK",
+   "madde": "341",
+   "alinti": [
+    "sözleşmede aksi öngörülmemişse veya aksine yerel âdet yoksa, ısıtma, aydınlatma ve su gibi kullanma giderlerine katlanmakla yükümlüdür",
+    "bu giderleri ispat edici belgelerin birer örneğini, istem üzerine diğer tarafa vermek zorundadır"
+   ]
+  },
+  {
+   "iddia": "Olağan temizlik ve bakım gideri kiracıda",
+   "kanun": "TBK",
+   "madde": "317",
+   "alinti": [
+    "Kiracı, kiralananın olağan kullanımı için gerekli temizlik ve bakım giderlerini ödemekle yükümlüdür. Bu konuda yerel âdete de bakılır"
+   ]
+  },
+  {
+   "iddia": "Zorunlu sigorta ve vergi kiraya verene ait, aksi kararlaştırılabilir",
+   "kanun": "TBK",
+   "madde": "302",
+   "alinti": [
+    "Kiralananla ilgili zorunlu sigorta, vergi ve benzeri yükümlülüklere, aksi kararlaştırılmamış veya kanunda öngörülmemiş ise, kiraya veren katlanır"
+   ]
+  },
+  {
+   "iddia": "Kiraya veren evi elverişli durumda teslim eder ve öyle bulundurur; kiracı aleyhine değiştirilemez",
+   "kanun": "TBK",
+   "madde": "301",
+   "alinti": [
+    "sözleşmede amaçlanan kullanıma elverişli bir durumda teslim etmek ve sözleşme süresince bu durumda bulundurmakla yükümlüdür",
+    "konut ve çatılı işyeri kiralarında kiracı aleyhine değiştirilemez"
+   ]
+  },
+  {
+   "iddia": "Ortak giderlere katılma payı kat malikinin borcu; dava, takip, gecikme tazminatı",
+   "kanun": "KMK",
+   "madde": "20",
+   "alinti": [
+    "Kat maliklerinden her biri aralarında başka türlü anlaşma olmadıkça",
+    "Kapıcı, kaloriferci, bahçıvan ve bekçi giderlerine ve bunlar için toplanacak avansa eşit olarak",
+    "kendi arsa payı oranında",
+    "Gider veya avans payını ödemeyen kat maliki hakkında, diğer kat maliklerinden her biri veya yönetici tarafından"
+   ]
+  },
+  {
+   "iddia": "Kiracının müteselsil sorumluluğu, kira miktarıyla sınırlı, kiradan düşülür",
+   "kanun": "KMK",
+   "madde": "22",
+   "alinti": [
+    "devamlı bir şekilde faydalananlar da müştereken ve müteselsilen sorumludur",
+    "kiracının sorumluluğu ödemekle yükümlü olduğu kira miktarı ile sınırlı olup, yaptığı ödeme kira borcundan düşülür"
+   ]
+  },
+  {
+   "iddia": "Ödememede yazılı süre; konut ve çatılı işyerinde en az otuz gün; başlangıcı",
+   "kanun": "TBK",
+   "madde": "315",
+   "alinti": [
+    "muaccel olan kira bedelini veya yan gideri ödeme borcunu ifa etmezse, kiraya veren kiracıya yazılı olarak bir süre verip",
+    "konut ve çatılı işyeri kiralarında ise en az otuz gündür",
+    "kiracıya yazılı bildirimin yapıldığı tarihi izleyen günden itibaren işlemeye başlar"
+   ]
+  },
+  {
+   "iddia": "Kira uyuşmazlıklarında arabuluculuk dava şartı; ilamsız tahliye hükümleri hariç",
+   "kanun": "HUAK",
+   "madde": "18/B",
+   "alinti": [
+    "dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır",
+    "Kiralanan taşınmazların 2004 sayılı Kanuna göre ilamsız icra yoluyla tahliyesine ilişkin hükümler hariç olmak üzere, kira ilişkisinden kaynaklanan uyuşmazlıklar"
+   ]
+  },
+  {
+   "iddia": "Kat mülkiyeti uyuşmazlıklarında da arabuluculuk dava şartı",
+   "kanun": "HUAK",
+   "madde": "18/B",
+   "alinti": [
+    "sayılı Kat Mülkiyeti Kanunundan kaynaklanan uyuşmazlıklar"
+   ]
+  }
+ ],
+ "kararlar": []
+}

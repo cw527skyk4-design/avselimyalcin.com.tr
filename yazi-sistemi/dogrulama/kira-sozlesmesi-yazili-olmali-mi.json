@@ -1,0 +1,171 @@
+{
+ "yazan": "yaz-kira",
+ "iddialar": [
+  {
+   "iddia": "Kanunda aksi yoksa sözleşme şekle bağlı değildir",
+   "kanun": "TBK",
+   "madde": "12",
+   "alinti": [
+    "Sözleşmelerin geçerliliği, kanunda aksi öngörülmedikçe, hiçbir şekle bağlı değildir"
+   ]
+  },
+  {
+   "iddia": "Kira sözleşmesinin tanımı",
+   "kanun": "TBK",
+   "madde": "299",
+   "alinti": [
+    "bir şeyin kullanılmasını veya kullanmayla birlikte ondan yararlanılmasını kiracıya bırakmayı, kiracının da buna karşılık kararlaştırılan kira bedelini ödemeyi üstlendiği sözleşmedir"
+   ]
+  },
+  {
+   "iddia": "Uzama; süre bitimi kiraya verene hak vermez; on yıllık uzama; belirsiz süreli sözleşme",
+   "kanun": "TBK",
+   "madde": "347",
+   "alinti": [
+    "süresinin bitiminden en az onbeş gün önce bildirimde bulunmadıkça, sözleşme aynı koşullarla bir yıl için uzatılmış sayılır",
+    "Kiraya veren, sözleşme süresinin bitimine dayanarak sözleşmeyi sona erdiremez",
+    "on yıllık uzama süresi sonunda kiraya veren, bu süreyi izleyen her uzama yılının bitiminden en az üç ay önce bildirimde bulunmak koşuluyla, herhangi bir sebep göstermeksizin sözleşmeye son verebilir",
+    "kiracı her zaman, kiraya veren ise kiranın başlangıcından on yıl geçtikten sonra, genel hükümlere göre fesih bildirimiyle"
+   ]
+  },
+  {
+   "iddia": "Kira ve yan gider dışında ödeme istenemez; ceza koşulu ve muacceliyet anlaşması geçersiz",
+   "kanun": "TBK",
+   "madde": "346",
+   "alinti": [
+    "Kiracıya, kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemez",
+    "ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmalar geçersizdir"
+   ]
+  },
+  {
+   "iddia": "Süre açık veya örtülü belirlenebilir",
+   "kanun": "TBK",
+   "madde": "327",
+   "alinti": [
+    "Açık veya örtülü biçimde bir süre belirlenmişse"
+   ]
+  },
+  {
+   "iddia": "Belirli ve belirsiz süreli kira",
+   "kanun": "TBK",
+   "madde": "300",
+   "alinti": [
+    "Kararlaştırılan sürenin geçmesiyle herhangi bir bildirim olmaksızın sona erecek kira sözleşmesi belirli sürelidir; diğer kira sözleşmeleri belirli olmayan bir süre için yapılmış sayılır"
+   ]
+  },
+  {
+   "iddia": "Belirli tutarı aşan işlemler senetle ispatlanır; açık muvafakatle tanık",
+   "kanun": "HMK",
+   "madde": "200",
+   "alinti": [
+    "Türk Lirasını geçtiği takdirde senetle ispat olunması gerekir",
+    "karşı tarafın açık muvafakati hâlinde tanık dinlenebilir"
+   ]
+  },
+  {
+   "iddia": "Senetle ispat sınırı her yıl artırılır",
+   "kanun": "HMK",
+   "madde": "ek 1",
+   "alinti": [
+    "parasal sınırlar her takvim yılı başından geçerli olmak üzere"
+   ]
+  },
+  {
+   "iddia": "İhtarlı ödeme emri; yedi gün itiraz; açık reddedilmeyen sözleşme kabul edilmiş sayılır",
+   "kanun": "İİK",
+   "madde": "269",
+   "alinti": [
+    "borçlu, yedi gün içinde, itiraz sebeplerini",
+    "kira akdini ve varsa buna ait mukavelenamedeki imzasını açık ve kesin olarak reddetmezse,akdi kabul etmiş sayılır",
+    "İtiraz takibi durdurur",
+    "kanuni müddet geçtikten sonra icra mahkemesinden borçlunun kiralanan şeyden çıkarılması istenebileceği"
+   ]
+  },
+  {
+   "iddia": "Sözleşme inkâr edilirse noterlikçe düzenlenmiş veya imzası onaylı sözleşme aranır",
+   "kanun": "İİK",
+   "madde": "269/b",
+   "alinti": [
+    "mukavelenameye istinat ediyorsa icra mahkemesinden",
+    "alacaklı umumi hükümler dairesinde dava açmaya mecbur kalırsa"
+   ]
+  },
+  {
+   "iddia": "Fesih bildirimi yazılı",
+   "kanun": "TBK",
+   "madde": "348",
+   "alinti": [
+    "fesih bildiriminin geçerliliği, yazılı şekilde yapılmasına bağlıdır"
+   ]
+  },
+  {
+   "iddia": "Tahliye taahhüdü: teslimden sonra, yazılı, belli tarih; bir ay içinde icra veya dava",
+   "kanun": "TBK",
+   "madde": "352",
+   "alinti": [
+    "kiralananın teslim edilmesinden sonra, kiraya verene karşı, kiralananı belli bir tarihte boşaltmayı yazılı olarak üstlendiği hâlde boşaltmamışsa",
+    "bu tarihten başlayarak bir ay içinde icraya başvurmak veya dava açmak suretiyle"
+   ]
+  },
+  {
+   "iddia": "Ödememede yazılı süre; konut ve çatılı işyerinde en az otuz gün; başlangıcı",
+   "kanun": "TBK",
+   "madde": "315",
+   "alinti": [
+    "muaccel olan kira bedelini veya yan gideri ödeme borcunu ifa etmezse, kiraya veren kiracıya yazılı olarak bir süre verip",
+    "konut ve çatılı işyeri kiralarında ise en az otuz gündür",
+    "kiracıya yazılı bildirimin yapıldığı tarihi izleyen günden itibaren işlemeye başlar"
+   ]
+  },
+  {
+   "iddia": "Kiracının değişiklik yapması yazılı rızaya bağlı",
+   "kanun": "TBK",
+   "madde": "321",
+   "alinti": [
+    "Kiracı, kiraya verenin yazılı rızasıyla kiralananda yenilik ve değişiklikler yapabilir",
+    "yazılı olarak kararlaştırılmış olmadıkça, kiralananın eski durumuyla geri verilmesini isteyemez",
+    "aksine yazılı bir anlaşma yoksa, kiraya verenin rızasıyla yaptığı yenilik ve değişiklikler sebebiyle kiralananda ortaya çıkan değer artışının karşılığını isteyemez"
+   ]
+  },
+  {
+   "iddia": "Alt kira ve kullanım hakkının devri; konutta yazılı rıza; alt kiracının farklı kullanımı",
+   "kanun": "TBK",
+   "madde": "322",
+   "alinti": [
+    "kiraya verene zarar verecek bir değişikliğe yol açmamak koşuluyla, kiralananı tamamen veya kısmen başkasına kiraya verebileceği",
+    "konut ve çatılı işyeri kiralarında, kiraya verenin yazılı rızası olmadıkça, kiralananı başkasına kiralayamayacağı gibi, kullanım hakkını da devredemez",
+    "Alt kiracı, kiralananı kiracıya tanınandan başka biçimde kullandığı takdirde kiracı, kiraya verene karşı sorumlu olur",
+    "kiracısına karşı sahip olduğu hakları alt kiracıya veya kullanım hakkını devralana karşı da kullanabilir"
+   ]
+  },
+  {
+   "iddia": "Kira ilişkisinin devri",
+   "kanun": "TBK",
+   "madde": "323",
+   "alinti": [
+    "kiraya verenin yazılı rızasını almadıkça, kira ilişkisini başkasına devredemez",
+    "işyeri kiralarında haklı sebep olmadıkça bu rızayı vermekten kaçınamaz",
+    "kira sözleşmesinde kiracının yerine geçer ve devreden kiracı, kiraya verene karşı borçlarından kurtulur",
+    "kira sözleşmesinin bitimine kadar ve en fazla iki yıl süreyle devralanla birlikte müteselsilen sorumlu olur"
+   ]
+  },
+  {
+   "iddia": "Kefalet yazılı şekle ve el yazısı kayıtlara bağlı",
+   "kanun": "TBK",
+   "madde": "583",
+   "alinti": [
+    "Kefalet sözleşmesi, yazılı şekilde yapılmadıkça ve kefilin sorumlu olacağı azamî miktar ile kefalet tarihi belirtilmedikçe geçerli olmaz",
+    "kefalet sözleşmesinde kendi el yazısıyla belirtmesi şarttır"
+   ]
+  },
+  {
+   "iddia": "Kira bedeli dışında kiracı aleyhine değişiklik yapılamaz",
+   "kanun": "TBK",
+   "madde": "343",
+   "alinti": [
+    "kira bedelinin belirlenmesi dışında, kiracı aleyhine değişiklik yapılamaz"
+   ]
+  }
+ ],
+ "kararlar": []
+}

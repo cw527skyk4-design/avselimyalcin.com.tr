@@ -1,0 +1,95 @@
+{
+ "yazan": "yaz-kira",
+ "iddialar": [
+  {
+   "iddia": "Kiraya veren evi elverişli durumda teslim eder ve öyle bulundurur; kiracı aleyhine değiştirilemez",
+   "kanun": "TBK",
+   "madde": "301",
+   "alinti": [
+    "sözleşmede amaçlanan kullanıma elverişli bir durumda teslim etmek ve sözleşme süresince bu durumda bulundurmakla yükümlüdür",
+    "konut ve çatılı işyeri kiralarında kiracı aleyhine değiştirilemez"
+   ]
+  },
+  {
+   "iddia": "Olağan temizlik ve bakım gideri kiracıda",
+   "kanun": "TBK",
+   "madde": "317",
+   "alinti": [
+    "Kiracı, kiralananın olağan kullanımı için gerekli temizlik ve bakım giderlerini ödemekle yükümlüdür. Bu konuda yerel âdete de bakılır"
+   ]
+  },
+  {
+   "iddia": "Teslim alındığı durumda geri verme; olağan eskime; tazminat taahhüdü geçersiz",
+   "kanun": "TBK",
+   "madde": "334",
+   "alinti": [
+    "ne durumda teslim almışsa, kira sözleşmesinin bitiminde o durumda geri vermekle yükümlüdür",
+    "sözleşmeye uygun kullanma dolayısıyla kiralananda meydana gelen eskimelerden ve bozulmalardan sorumlu değildir",
+    "sözleşmeye aykırı kullanmadan doğacak zararları giderme dışında, başkaca bir tazminat ödeyeceğini önceden taahhüt etmesine ilişkin anlaşmalar geçersizdir"
+   ]
+  },
+  {
+   "iddia": "Ayıbı gecikmeksizin bildirme",
+   "kanun": "TBK",
+   "madde": "318",
+   "alinti": [
+    "kendisinin gidermekle yükümlü olmadığı ayıpları kiraya verene gecikmeksizin bildirmekle yükümlüdür; aksi takdirde bundan doğan zarardan sorumludur"
+   ]
+  },
+  {
+   "iddia": "Sonradan ayıpta kiracının seçimlik hakları",
+   "kanun": "TBK",
+   "madde": "305",
+   "alinti": [
+    "ayıpların giderilmesini veya kira bedelinden ayıpla orantılı bir indirim yapılmasını ya da zararının giderilmesini isteyebilir",
+    "Önemli ayıp durumunda kiracının sözleşmeyi fesih hakkı saklıdır"
+   ]
+  },
+  {
+   "iddia": "İndirim, ayıbın öğrenilmesinden giderilmesine kadar",
+   "kanun": "TBK",
+   "madde": "307",
+   "alinti": [
+    "kiraya veren tarafından öğrenilmesinden ayıbın giderilmesine kadar geçen süre için, kira bedelinden ayıpla orantılı bir indirim"
+   ]
+  },
+  {
+   "iddia": "Ayıptan doğan zararda kusursuzluğu kiraya veren ispatlar",
+   "kanun": "TBK",
+   "madde": "308",
+   "alinti": [
+    "kusuru olmadığını ispat etmedikçe, kiralananın ayıplı olmasından doğan zararları kiracıya ödemekle yükümlüdür"
+   ]
+  },
+  {
+   "iddia": "Uygun sürede giderilmeyen ayıpta kiraya veren hesabına onarım ve fesih",
+   "kanun": "TBK",
+   "madde": "306",
+   "alinti": [
+    "kiralanandaki ayıbın uygun bir sürede giderilmesini isteyebilir; bu sürede ayıp giderilmezse kiracı, ayıbı kiraya veren hesabına gidertebilir ve bundan doğan alacağını kira bedelinden indirebilir",
+    "öngörülen kullanıma elverişliliğini ortadan kaldırması ya da önemli ölçüde engellemesi ve verilen sürede giderilmemesi hâlinde kiracı, sözleşmeyi feshedebilir"
+   ]
+  },
+  {
+   "iddia": "Onarıma ve gezmeye katlanma, önceden bildirim",
+   "kanun": "TBK",
+   "madde": "319",
+   "alinti": [
+    "kiralananın ayıplarının giderilmesine ya da zararların önlenmesine yönelik çalışmalara katlanmakla yükümlüdür",
+    "bakım, satış ya da sonraki kiralama için zorunlu olduğu ölçüde",
+    "kiralananın gezilip görüleceğini uygun bir süre önce kiracıya bildirmek"
+   ]
+  },
+  {
+   "iddia": "Kiracının değişiklik yapması yazılı rızaya bağlı",
+   "kanun": "TBK",
+   "madde": "321",
+   "alinti": [
+    "Kiracı, kiraya verenin yazılı rızasıyla kiralananda yenilik ve değişiklikler yapabilir",
+    "yazılı olarak kararlaştırılmış olmadıkça, kiralananın eski durumuyla geri verilmesini isteyemez",
+    "aksine yazılı bir anlaşma yoksa, kiraya verenin rızasıyla yaptığı yenilik ve değişiklikler sebebiyle kiralananda ortaya çıkan değer artışının karşılığını isteyemez"
+   ]
+  }
+ ],
+ "kararlar": []
+}
