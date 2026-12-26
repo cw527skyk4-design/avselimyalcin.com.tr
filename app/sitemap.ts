@@ -9,10 +9,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/arabuluculuk',
     '/avukatlik',
     '/ucret-hesaplama',
-    '/uygulamalar',
-    '/uygulamalar/arabulucu-ofis',
-    '/uygulamalar/arabulucu-hesap',
-    '/uygulamalar/smm-hesap',
     '/blog',
     '/iletisim',
   ];

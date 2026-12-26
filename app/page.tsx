@@ -10,10 +10,9 @@ export const metadata: Metadata = {
 const SERVICES = [
   { n: '01', t: 'Arabuluculuk', d: 'Mahkeme öncesi hızlı, gizli ve bağlayıcı çözümler.', href: '/arabuluculuk' },
   { n: '02', t: 'Avukatlık', d: 'Bireysel ve kurumsal müvekkiller için kapsamlı dava ve danışmanlık.', href: '/avukatlik' },
-  { n: '03', t: 'Hukuk Teknolojileri', d: 'Arabulucu Ofis, Arabulucu Hesap ve SMM Hesaplama ile dijital iş akışları.', href: '/uygulamalar' },
-  { n: '04', t: 'İş & Ticaret Hukuku', d: 'Sözleşme yönetimi, iş uyuşmazlıkları, ticari alacak ve şirket danışmanlığı.', href: '/avukatlik' },
-  { n: '05', t: 'Aile Hukuku', d: 'Boşanma, velayet, nafaka ve mal rejimi davalarında temsil.', href: '/avukatlik' },
-  { n: '06', t: 'Tüketici Uyuşmazlıkları', d: 'Tüketici hakemleri, tüketici mahkemeleri ve çözüm süreçleri.', href: '/avukatlik' },
+  { n: '03', t: 'İş & Ticaret Hukuku', d: 'Sözleşme yönetimi, iş uyuşmazlıkları, ticari alacak ve şirket danışmanlığı.', href: '/avukatlik' },
+  { n: '04', t: 'Aile Hukuku', d: 'Boşanma, velayet, nafaka ve mal rejimi davalarında temsil.', href: '/avukatlik' },
+  { n: '05', t: 'Tüketici Uyuşmazlıkları', d: 'Tüketici hakemleri, tüketici mahkemeleri ve çözüm süreçleri.', href: '/avukatlik' },
 ];
 
 const STEPS = [
@@ -71,7 +70,7 @@ export default function HomePage() {
         <div className="flex items-baseline justify-between gap-6 border-b border-ink-300 pb-6">
           <h2 className="h-display text-4xl md:text-5xl">Hizmet Alanları</h2>
           <span className="text-sm font-semibold uppercase tracking-[0.16em] text-accent-600">
-            06 Uzmanlık
+            05 Alan
           </span>
         </div>
         <div className="grid grid-cols-1 border-l border-ink-200 sm:grid-cols-2 lg:grid-cols-3">

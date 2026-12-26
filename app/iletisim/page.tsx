@@ -96,7 +96,6 @@ export default function IletisimPage() {
                 >
                   <option>Arabuluculuk</option>
                   <option>Avukatlık</option>
-                  <option>Uygulamalar</option>
                   <option>Diğer</option>
                 </select>
               </div>

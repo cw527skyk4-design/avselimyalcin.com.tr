@@ -22,7 +22,6 @@ export default function Footer() {
               <li><Link href="/arabuluculuk" className="transition-colors hover:text-[#f4efe4]">Arabuluculuk</Link></li>
               <li><Link href="/avukatlik" className="transition-colors hover:text-[#f4efe4]">Avukatlık</Link></li>
               <li><Link href="/ucret-hesaplama" className="transition-colors hover:text-[#f4efe4]">Ücret Hesaplama</Link></li>
-              <li><Link href="/uygulamalar" className="transition-colors hover:text-[#f4efe4]">Uygulamalar</Link></li>
             </ul>
           </div>
 

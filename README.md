@@ -49,7 +49,7 @@ Build sonrası oluşan **`out/`** klasörünün içeriğini (tüm dosyalar) sunu
 
 ## Sayfalar
 `/` · `/ozgecmis` · `/arabuluculuk` · `/avukatlik` · `/ucret-hesaplama` ·
-`/uygulamalar` (+ alt sayfalar) · `/blog` · `/iletisim` · 404
+`/blog` · `/iletisim` · 404
 
 > Not: Google Analytics ölçüm kimliği `app/layout.tsx` içindedir (`GA_ID`).
 > İletişim formu `mailto:` ile çalışır; sunucu tarafı gerektirmez.
