@@ -14,9 +14,6 @@ export const CONTACT = {
   },
 };
 
-const BAR_NO = '46524';
-const MEDIATOR_NO = '26722';
-
 const tr = {
   nav: {
     home: 'Ana Sayfa',
@@ -32,9 +29,10 @@ const tr = {
   language: 'Dil',
 
   registry: [
-    ['Avukat', `İstanbul Barosu · Sicil No ${BAR_NO}`],
-    ['Arabulucu', `Arabulucular Sicili · Sicil No ${MEDIATOR_NO}`],
+    ['Avukat', 'İstanbul Barosu'],
+    ['Arabulucu', 'Arabulucular Sicili'],
   ],
+  registered: "İstanbul Barosu'na ve Arabulucular Siciline kayıtlıdır.",
 
   home: {
     location: ['Konum', 'Kartal / İstanbul'],
@@ -70,7 +68,8 @@ const tr = {
       ['Koç Üniversitesi', 'Özel Hukuk Tezli Yüksek Lisans', '2018'],
       ['Koç Üniversitesi', 'Hukuk Fakültesi', '2012'],
     ],
-    registryTitle: 'Sicil bilgileri',
+    certificatesTitle: 'Sertifikalar',
+    certificates: ['Ticaret Hukuku', 'Ceza Hukuku', 'Aile Hukuku', 'Borçlar Hukuku', 'İcra-İflas Hukuku'],
     areasTitle: 'Faaliyet alanları',
     areas: [
       'Ticaret Hukuku',
@@ -89,7 +88,7 @@ const tr = {
   mediation: {
     eyebrow: 'Faaliyet alanı',
     title: 'Arabuluculuk',
-    lede: `Arabulucular Sicili · Sicil No ${MEDIATOR_NO}`,
+    lede: 'Arabulucular Siciline kayıtlı arabulucu',
     listTitle: 'Uyuşmazlık türleri',
     rows: [
       ['Ticari Uyuşmazlıklar', 'Şirketler arası alacak, sözleşme ve ticari iş uyuşmazlıkları.'],
@@ -104,7 +103,7 @@ const tr = {
   law: {
     eyebrow: 'Faaliyet alanı',
     title: 'Avukatlık',
-    lede: `İstanbul Barosu · Sicil No ${BAR_NO}`,
+    lede: "İstanbul Barosu'na kayıtlı avukat",
     listTitle: 'Çalışma alanları',
     rows: [
       ['Aile Hukuku', 'Boşanma, velayet, nafaka, mal rejimi, evlat edinme.'],
@@ -175,9 +174,10 @@ const en: Texts = {
   language: 'Language',
 
   registry: [
-    ['Attorney', `Istanbul Bar Association · No. ${BAR_NO}`],
-    ['Mediator', `Registry of Mediators · No. ${MEDIATOR_NO}`],
+    ['Attorney', 'Istanbul Bar Association'],
+    ['Mediator', 'Registry of Mediators'],
   ],
+  registered: 'Registered with the Istanbul Bar Association and the Registry of Mediators.',
 
   home: {
     location: ['Located', 'Kartal / Istanbul'],
@@ -213,7 +213,8 @@ const en: Texts = {
       ['Koç University', 'LL.M. in Private Law (with thesis)', '2018'],
       ['Koç University', 'Faculty of Law', '2012'],
     ],
-    registryTitle: 'Registration',
+    certificatesTitle: 'Certificates',
+    certificates: ['Commercial Law', 'Criminal Law', 'Family Law', 'Law of Obligations', 'Enforcement and Bankruptcy Law'],
     areasTitle: 'Areas of practice',
     areas: [
       'Commercial Law',
@@ -232,7 +233,7 @@ const en: Texts = {
   mediation: {
     eyebrow: 'Area of practice',
     title: 'Mediation',
-    lede: `Registry of Mediators · No. ${MEDIATOR_NO}`,
+    lede: 'Mediator registered in the Registry of Mediators',
     listTitle: 'Types of dispute',
     rows: [
       ['Commercial Disputes', 'Receivables, contract and other commercial disputes between companies.'],
@@ -247,7 +248,7 @@ const en: Texts = {
   law: {
     eyebrow: 'Area of practice',
     title: 'Legal Practice',
-    lede: `Istanbul Bar Association · No. ${BAR_NO}`,
+    lede: 'Attorney registered with the Istanbul Bar Association',
     listTitle: 'Fields',
     rows: [
       ['Family Law', 'Divorce, custody, alimony, marital regime, adoption.'],

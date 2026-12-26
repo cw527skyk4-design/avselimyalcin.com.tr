@@ -28,7 +28,7 @@ export default function Footer() {
         </div>
         <div className="colophon">
           <span>© Selim Yalçın</span>
-          <span>{t.registry.map(([, value]) => value).join(' — ')}</span>
+          <span>{t.registered}</span>
           <Link href="/aydinlatma-metni/">{t.nav.notice}</Link>
         </div>
       </div>

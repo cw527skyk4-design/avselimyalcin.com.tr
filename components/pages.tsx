@@ -58,7 +58,7 @@ export function HomePage() {
 export function CVPage() {
   const { t } = useSite();
   const { cv } = t;
-  const titles = [cv.aboutTitle, cv.educationTitle, cv.registryTitle, cv.areasTitle];
+  const titles = [cv.aboutTitle, cv.educationTitle, cv.certificatesTitle, cv.areasTitle];
   const [active, setActive] = useState(0);
   const blocks = useRef<(HTMLElement | null)[]>([]);
 
@@ -121,7 +121,7 @@ export function CVPage() {
             ))}
             {block(2, (
               <ul className="cv-rows">
-                {t.registry.map(([, value]) => <li key={value} className="cv-item">{value}</li>)}
+                {cv.certificates.map((item) => <li key={item} className="cv-item">{item}</li>)}
               </ul>
             ))}
             {block(3, (
