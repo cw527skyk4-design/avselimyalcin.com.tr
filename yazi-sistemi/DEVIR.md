@@ -13,3 +13,4 @@ Her oturum bu dosyayı okuyarak başlar, güncelleyerek bitirir. En yeni kayıt 
 - Sistem kuruldu, 100 konu sıralandı.
 - Taslak yazılanlar: 1 (kiracı tahliyesi), 2 (maaş haczi), 5 (kira artışı). Üçü de ikinci okuma bekliyor.
 - Sıradaki yeni konular: 3 ve 4.
+- Anayasa Mahkemesi kararı için `https://kararlarbilgibankasi.anayasa.gov.tr/BB/<başvuru no>` adresi arama sayfasına yönleniyor, karar metni oradan bir adım daha istiyor. Bir yazı gerçekten karar gerektirdiğinde çözülmeli; o zamana kadar yazılar kanuna dayanır.

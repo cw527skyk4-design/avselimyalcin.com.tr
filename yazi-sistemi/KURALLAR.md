@@ -11,6 +11,8 @@ Bu dosya yazı yazan her oturum için bağlayıcıdır.
 3. Yazıda geçen her madde için `dogrulama/<slug>.json` dosyasına iddia ve resmî metinden **aynen** alınmış alıntı girilir. Denetim, alıntıyı resmî metinle karşılaştırır.
 4. Emin olunmayan cümle yazılmaz. Uygulamada farklı görüş varsa bu söylenir ya da konu dışarıda bırakılır.
 5. Yargı kararı yalnızca resmî kaynakta (Yargıtay Karar Arama, Anayasa Mahkemesi Kararlar Bilgi Bankası, Resmî Gazete) tam metni okunduysa yazılır. Esas ve karar numarası hafızadan yazılmaz. Kayıt: `{"mahkeme","esas","karar","tarih","kaynak","alinti","okunma"}`. Karar okunamadıysa yazı yalnızca kanuna dayanır.
+   - Yargıtay Karar Arama doğrulama kodu (captcha) istiyor. Kodu aşmaya çalışma. Yargıtay kararı yalnızca Resmî Gazete'de yayımlanmışsa (içtihadı birleştirme kararları) ya da site sahibi karar metnini verdiyse kullanılır.
+   - Anayasa Mahkemesi bilgi bankası normal tarayıcıyla açılıyor; Playwright ile sayfa ziyaret edilerek okunabilir. Arka plan servisine doğrudan istek atma, yetki istiyor.
 6. Her yıl değişen tutar, oran ve sınırlar (parasal sınırlar, harçlar, tavanlar) yazılmaz; "her yıl yeniden belirlenir" denir.
 7. Hesap örneğindeki sayının örnek olduğu açıkça söylenir.
 
