@@ -1,17 +1,7 @@
 /** @type {import('next').NextConfig} */
-const nextConfig = {
+module.exports = {
   reactStrictMode: true,
-  poweredByHeader: false,
-  compress: true,
-  // Statik dışa aktarım: `npm run build` sonrası `out/` klasörü oluşur.
-  // Bu klasörü herhangi bir statik sunucuya (Netlify, cPanel, GitHub Pages,
-  // Vercel) doğrudan yükleyebilirsiniz.
+  // `npm run build` sonrası `out/` klasöründe saf HTML/CSS/JS oluşur.
   output: 'export',
   trailingSlash: true,
-  images: {
-    unoptimized: true,
-    formats: ['image/avif', 'image/webp'],
-  },
 };
-
-module.exports = nextConfig;
