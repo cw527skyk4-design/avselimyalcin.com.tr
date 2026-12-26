@@ -43,17 +43,42 @@ Bu dosya yazı yazan her oturum için bağlayıcıdır.
 - Atıf biçimi yalnızca `(TBK m. 350, 352)`, `(HUAK m. 18/B)`, `(TBK geçici m. 2)`, birden fazla kanun için `(İİK m. 83; İş K. m. 35)`. Kısaltmalar `kanunlar.json` anahtarlarıdır. "352. madde" yazılmaz.
 - Örnek olarak `kiraci-hangi-durumlarda-tahliye-edilir` yazısına ve doğrulama dosyasına bak.
 
-## Oturum akışı
+## Yazarken sık düşülen hatalar
 
-1. Dalı güncelle, `DEVIR.md` dosyasını oku, `npm install` ve `node yazi-sistemi/sistem.mjs durum` çalıştır.
-2. **Sınır kontrolü.** `get_session` ile oturum kimliğini al; `list_events` aracını bu kimlik, `kinds: ["rate_limit_event"]` ve `limit: 100` ile çağır. En yeni kayıttaki `unifiedWindows.five_hour.utilization` 0,70'e veya `seven_day.utilization` 0,80'e ulaştıysa yeni yazıya başlama, 5. adıma geç. Bu kontrolü her yazıdan önce yinele. Değer okunamıyorsa oturumda en fazla iki yazı yaz.
-3. **İkinci okuma.** Durumu `taslak` olan yazıları yazan oturum sen değilsen, her birini maddelerin resmî metniyle satır satır yeniden karşılaştır. Yanlış, eksik veya abartılı cümleyi düzelt. `kontrol` komutu temizse `konular.json` içinde durumunu `hazir` yap. Kendi yazdığın yazıyı `hazir` yapma.
-4. **Yeni yazı.** `konular.json` sırasıyla en fazla dört yazı yaz. Her yazıdan sonra `kontrol` komutunu temiz çıkana kadar çalıştır, durumunu `taslak` yap, commit'le ve dala gönder.
-5. `TASLAK=1 npx next build` ile derlemenin geçtiğini gör. `DEVIR.md` dosyasını güncelle, commit'le, gönder ve oturumu bitir.
+- Maddede olmayan uygulama bilgisi eklemek ("mahkemeler genellikle…", "uygulamada…"). Okunan metin söylemiyorsa yazılmaz.
+- Kuralı yazıp istisnasını atlamak. Maddenin sonraki fıkraları ve atıf yaptığı maddeler de okunur.
+- Sürenin başlangıcını yanlış yazmak (öğrenme, tebliğ, sözleşme bitimi, kesinleşme). Başlangıç, maddedeki ifadeyle aynı olur.
+- "Yapabilir" ile "yapmak zorundadır"ı, "en az" ile "en çok"u karıştırmak.
+- Yürürlükten kalkmış veya iptal edilmiş hükmü anlatmak. Dipnotlar, "mülga" ve "iptal" notları okunur.
+- Aynı paketteki iki yazıda aynı kuralı farklı anlatmak.
+
+Konu, resmî metne dayanılarak yazılamıyorsa (kural yalnızca içtihattan doğuyorsa) yazma. Devir notunda gerekçesini belirt ve paketindeki `yedek` konulardan birini yaz.
+
+## Oturumun görevi
+
+Oturumu başlatan mesaj görevi (`yaz` veya `oku`), paketi ve oturum etiketini verir.
+
+**Hazırlık.** `git fetch`, dalın güncel hâline geç, `npm install --silent --no-audit --no-fund`, `node yazi-sistemi/sistem.mjs durum <paket>`.
+
+**Görev `yaz`.** Paketteki `sira` durumundaki konuları yaz.
+1. Paketin gerektirdiği maddeleri toplu oku (`madde TBK 344,345,346`). Aynı maddeyi yeniden okuma.
+2. Yazıları iki üç tanesi bir arada olacak şekilde yaz. Doğrulama dosyası `{"yazan": "<etiket>", "iddialar": [...], "kararlar": []}` biçimindedir.
+3. `node yazi-sistemi/sistem.mjs kontrol <slug>…` temiz çıkana kadar düzelt.
+4. Her üç dört yazıda bir gönder.
+
+**Görev `oku`.** Paketteki `taslak` yazıların her birini, atıf yaptığı maddelerin resmî metniyle cümle cümle karşılaştır. Yazıya güvenme; önce maddeyi oku, sonra cümleyi. Yanlış, eksik, abartılı, belirsiz veya maddede karşılığı olmayan cümleyi düzelt ya da sil; gerekiyorsa doğrulama dosyasını tamamla. Aynı paketteki yazılar arasında çelişki olmadığına bak. Bittiğinde `node yazi-sistemi/sistem.mjs ikinci-okuma <etiket> <slug>…` çalıştır. Düzeltemediğin yazıyı geçirme, nota yaz.
+
+**Gönderme.** Yalnızca kendi yazılarını, doğrulama dosyalarını ve kendi notunu ekle. `git pull --rebase origin <dal>` ve `git push origin HEAD:<dal>`; reddedilirse üç kez yinele. `konular.json`, `kanunlar.json`, `DEVIR.md` ve kural dosyalarını değiştirme (yeni kanun gerekiyorsa kısaltmayı nota yaz, o konuyu yedekle değiştir).
+
+**Sınır.** Her gönderimden sonra `get_session` ile oturum kimliğini alıp `list_events` (`kinds: ["rate_limit_event"]`, `limit: 100`) ile en yeni kaydı oku. `five_hour.utilization` 0,93'e veya `seven_day.utilization` 0,80'e ulaştıysa yeni yazıya başlama; eldekini gönder ve bitir.
+
+**Devir notu.** `yazi-sistemi/devir/<etiket>.md`: yapılanlar, atlanan konular ve gerekçesi, kararsız kalınan noktalar. En fazla 20 satır.
+
+**Bitiş.** `send_message` ile `session_id: "@parent"` adresine tek cümle gönder: etiket, tamamlanan ve kalan yazı sayısı, sorun varsa adı. Site sahibine soru sorma, onay isteme.
 
 ## Kesin sınırlar
 
 - `content/yazilar/onay.json` dosyasına dokunma ve `onayla` komutunu çalıştırma. Onayı yalnızca site sahibi verir.
 - `main` dalına hiçbir şey gönderme.
-- Onaylanmış bir yazıyı değiştirme. Hata görürsen `DEVIR.md` içinde "Onaylı yazıda düzeltme gerekiyor" başlığı altına yaz.
-- Commit mesajları kısa ve nötr olur ("Yazı ekle: …", "İkinci okuma: …").
+- Onaylanmış bir yazıyı değiştirme; hatayı notuna yaz.
+- Commit mesajları kısa ve nötr olur ("Yazılar: kira paketi", "İkinci okuma: kira paketi").

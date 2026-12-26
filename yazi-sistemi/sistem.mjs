@@ -1,8 +1,9 @@
 #!/usr/bin/env node
 // Yazı sistemi. Kullanım:
-//   node yazi-sistemi/sistem.mjs durum              sıradaki konular ve onay bekleyenler
+//   node yazi-sistemi/sistem.mjs durum [paket]      paketlerin durumu; paket adıyla tek tek konular
 //   node yazi-sistemi/sistem.mjs madde TBK 352      maddenin resmî metni (mevzuat.gov.tr)
 //   node yazi-sistemi/sistem.mjs kontrol [slug…]    yazıları denetler
+//   node yazi-sistemi/sistem.mjs ikinci-okuma <okuyan> slug…   yazıyı baştan kontrol eden, yazmayan oturum
 //   node yazi-sistemi/sistem.mjs onayla slug…       YALNIZCA site sahibi açıkça onayladığında
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
@@ -100,6 +101,7 @@ function denetle(slug) {
   const { bilgi, govde } = oku(slug);
   const konu = json(KONULAR).find((k) => k.slug === slug);
   if (!konu) hata.push('konular.json içinde yok');
+  else if (konu.kategori !== bilgi?.kategori) hata.push(`kategori "${konu.kategori}" olmalı`);
   if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug)) hata.push('dosya adı küçük harf, rakam ve tire olmalı');
   for (const alan of ['baslik', 'ozet', 'kategori', 'kontrol']) if (!bilgi?.[alan]) hata.push(`üst bilgide "${alan}" yok`);
   if (bilgi?.baslik?.length > 70) hata.push(`başlık uzun (${bilgi.baslik.length})`);
@@ -114,7 +116,8 @@ function denetle(slug) {
 
   const dosya = yol('yazi-sistemi/dogrulama', `${slug}.json`);
   if (!fs.existsSync(dosya)) return [...hata, 'doğrulama dosyası yok'];
-  const { iddialar = [], kararlar = [] } = json(dosya);
+  const { yazan, iddialar = [], kararlar = [] } = json(dosya);
+  if (!yazan) hata.push('doğrulama dosyasında "yazan" yok');
   const kanitli = new Set();
   for (const [i, d] of iddialar.entries()) {
     const yer = `iddia ${i + 1} (${d.kanun} m. ${d.madde})`;
@@ -144,41 +147,65 @@ function denetle(slug) {
 
 const slugler = () => fs.readdirSync(YAZILAR).filter((f) => f.endsWith('.md')).map((f) => f.slice(0, -3)).sort();
 const onaylar = () => (fs.existsSync(ONAY) ? json(ONAY) : {});
+const dogrulamaYolu = (slug) => yol('yazi-sistemi/dogrulama', `${slug}.json`);
+
+// Durum dosyalardan türetilir: sira → taslak → hazir (ikinci okuma tamam) → onayli
+function durumu(slug) {
+  if (!fs.existsSync(path.join(YAZILAR, `${slug}.md`))) return 'sira';
+  const ozet = ozetle(oku(slug).ham);
+  if (onaylar()[slug]?.ozet === ozet) return 'onayli';
+  const d = fs.existsSync(dogrulamaYolu(slug)) ? json(dogrulamaYolu(slug)) : {};
+  return d.ikinciOkuma?.ozet === ozet ? 'hazir' : 'taslak';
+}
+
+function rapor(slug) {
+  let h;
+  try { h = denetle(slug); } catch (e) { h = [e.message]; }
+  if (h.length) { console.log(`✗ ${slug}\n   - ${h.join('\n   - ')}`); process.exitCode = 1; }
+  return !h.length;
+}
 
 // ---- Komutlar ----
 const [komut, ...arg] = process.argv.slice(2);
 if (komut === 'madde') {
   const gecici = ['geçici', 'ek'].includes(arg.at(-2)) ? `${arg.at(-2)} ` : '';
-  const [kisa, ...maddeler] = [arg.slice(0, gecici ? -2 : -1).join(' '), arg.at(-1)];
-  for (const m of maddeler.flatMap((x) => x.split(','))) console.log(maddeMetni(kisa, gecici + m)?.replace(/[ \t]+/g, ' ') ?? `${kisa} m. ${m} bulunamadı`, '\n');
+  const kisa = arg.slice(0, gecici ? -2 : -1).join(' ');
+  for (const m of arg.at(-1).split(',')) console.log(maddeMetni(kisa, gecici + m)?.replace(/[ \t]+/g, ' ').replace(/\n\s*\n+/g, '\n') ?? `${kisa} m. ${m} bulunamadı`, '\n');
 } else if (komut === 'kontrol') {
-  let kotu = 0;
-  for (const s of arg.length ? arg : slugler()) {
-    let h;
-    try { h = denetle(s); } catch (e) { h = [e.message]; }
-    if (h.length) kotu++;
-    console.log(h.length ? `✗ ${s}\n   - ${h.join('\n   - ')}` : `✓ ${s}`);
+  const liste = arg.length ? arg : slugler();
+  const temiz = liste.filter(rapor);
+  console.log(`${temiz.length}/${liste.length} yazı temiz`);
+} else if (komut === 'ikinci-okuma') {
+  const [okuyan, ...liste] = arg;
+  for (const s of liste) {
+    if (!rapor(s)) continue;
+    const d = json(dogrulamaYolu(s));
+    if (!d.yazan || d.yazan === okuyan) { console.log(`✗ ${s}: yazan oturum kendi yazısını okuyamaz (yazan: ${d.yazan ?? 'yazılmamış'})`); process.exitCode = 1; continue; }
+    d.ikinciOkuma = { okuyan, tarih: new Date().toISOString().slice(0, 10), ozet: ozetle(oku(s).ham) };
+    fs.writeFileSync(dogrulamaYolu(s), JSON.stringify(d, null, 1) + '\n');
+    console.log(`✓ ${s} ikinci okumadan geçti`);
   }
-  process.exitCode = kotu ? 1 : 0;
 } else if (komut === 'onayla') {
   const o = onaylar();
   for (const s of arg) {
-    const h = denetle(s);
-    if (h.length) { console.log(`✗ ${s} onaylanmadı:\n   - ${h.join('\n   - ')}`); process.exitCode = 1; continue; }
+    if (!rapor(s)) continue;
+    if (durumu(s) !== 'hazir') { console.log(`✗ ${s} onaylanmadı: durumu "${durumu(s)}"`); process.exitCode = 1; continue; }
     o[s] = { tarih: new Date().toISOString().slice(0, 10), ozet: ozetle(oku(s).ham) };
     console.log(`✓ ${s} onaylandı`);
   }
   fs.writeFileSync(ONAY, JSON.stringify(o, null, 2) + '\n');
-  const k = json(KONULAR);
-  for (const x of k) if (o[x.slug]) x.durum = 'onayli';
-  fs.writeFileSync(KONULAR, '[\n' + k.map((x) => '  ' + JSON.stringify(x)).join(',\n') + '\n]\n');
 } else if (komut === 'durum') {
-  const k = json(KONULAR), o = onaylar();
-  const say = (d) => k.filter((x) => x.durum === d);
-  console.log(`Toplam ${k.length} · sırada ${say('sira').length} · ikinci okuma bekleyen ${say('taslak').length} · onay bekleyen ${say('hazir').length} · onaylı ${say('onayli').length}`);
-  for (const [ad, d] of [['İkinci okuma bekleyen', 'taslak'], ['Onay bekleyen', 'hazir']]) for (const x of say(d)) console.log(`  ${ad}: ${x.no}. ${x.baslik} (${x.slug})`);
-  for (const x of say('sira').slice(0, 5)) console.log(`  Sıradaki: ${x.no}. ${x.baslik} (${x.slug})`);
-  for (const s of Object.keys(o)) if (!fs.existsSync(path.join(YAZILAR, `${s}.md`)) || ozetle(oku(s).ham) !== o[s].ozet) console.log(`  DİKKAT: ${s} onaydan sonra değişmiş, yeniden onaylanana kadar yayımlanmaz`);
+  const k = json(KONULAR).map((x) => ({ ...x, durum: durumu(x.slug) }));
+  const say = (l, d) => l.filter((x) => x.durum === d).length;
+  const satir = (ad, l) => `${ad}: sırada ${say(l, 'sira')} · ikinci okuma bekleyen ${say(l, 'taslak')} · onay bekleyen ${say(l, 'hazir')} · onaylı ${say(l, 'onayli')}`;
+  const asil = k.filter((x) => !x.yedek && !x.disarida);
+  if (arg[0]) for (const x of k.filter((x) => x.paket === arg[0])) console.log(`${x.durum.padEnd(6)} ${x.no}. ${x.slug} | ${x.baslik} | ${x.kategori}${x.yedek ? ' | yedek' : ''}${x.disarida ? ` | dışarıda: ${x.disarida}` : ''}`);
+  else {
+    console.log(satir('TOPLAM', asil), `· yazılan yedek ${k.filter((x) => x.yedek && x.durum !== 'sira').length}`);
+    for (const p of [...new Set(asil.map((x) => x.paket))].sort()) console.log(' ', satir(p, asil.filter((x) => x.paket === p)));
+    const o = onaylar();
+    for (const s of Object.keys(o)) if (durumu(s) !== 'onayli') console.log(`  DİKKAT: ${s} onaydan sonra değişmiş, yeniden onaylanana kadar yayımlanmaz`);
+  }
 } else if (komut) {
-  console.log('Komutlar: durum, madde, kontrol, onayla');
+  console.log('Komutlar: durum, madde, kontrol, ikinci-okuma, onayla');
 }
