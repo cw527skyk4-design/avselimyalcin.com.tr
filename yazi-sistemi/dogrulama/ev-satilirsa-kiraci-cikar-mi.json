@@ -1,0 +1,95 @@
+{
+ "yazan": "yaz-kira",
+ "iddialar": [
+  {
+   "iddia": "El değiştirmede yeni malik taraf olur; kamulaştırma saklı",
+   "kanun": "TBK",
+   "madde": "310",
+   "alinti": [
+    "kiralanan herhangi bir sebeple el değiştirirse, yeni malik kira sözleşmesinin tarafı olur",
+    "Kamulaştırmaya ilişkin hükümler saklıdır"
+   ]
+  },
+  {
+   "iddia": "Kira bedeli dışında kiracı aleyhine değişiklik yapılamaz",
+   "kanun": "TBK",
+   "madde": "343",
+   "alinti": [
+    "kira bedelinin belirlenmesi dışında, kiracı aleyhine değişiklik yapılamaz"
+   ]
+  },
+  {
+   "iddia": "Artışın üst sınırı; anlaşma yoksa hâkim; beş yıl sonrası; yabancı para",
+   "kanun": "TBK",
+   "madde": "344",
+   "alinti": [
+    "bir önceki kira yılında tüketici fiyat endeksindeki oniki aylık ortalamalara göre değişim oranını geçmemek koşuluyla geçerlidir",
+    "hâkim tarafından, kiralananın durumu göz önüne alınarak hakkaniyete göre belirlenir",
+    "Taraflarca bu konuda bir anlaşma yapılıp yapılmadığına bakılmaksızın, beş yıldan uzun süreli veya beş yıldan sonra yenilenen kira sözleşmelerinde ve bundan sonraki her beş yılın sonunda",
+    "kiralananın durumu ve emsal kira bedelleri göz önünde tutularak hakkaniyete uygun biçimde belirlenir",
+    "Her beş yıldan sonraki kira yılında bu biçimde belirlenen kira bedeli, önceki fıkralarda yer alan ilkelere göre değiştirilebilir",
+    "beş yıl geçmedikçe kira bedelinde değişiklik yapılamaz",
+    "Aşırı ifa güçlüğü",
+    "yabancı paranın değerindeki değişiklikler de göz önünde tutularak"
+   ]
+  },
+  {
+   "iddia": "Yeni malikin ihtiyacı: iki yol",
+   "kanun": "TBK",
+   "madde": "351",
+   "alinti": [
+    "edinme tarihinden başlayarak bir ay içinde durumu kiracıya yazılı olarak bildirmek koşuluyla, kira sözleşmesini altı ay sonra açacağı bir davayla sona erdirebilir",
+    "sözleşme süresinin bitiminden başlayarak bir ay içinde açacağı dava yoluyla da kullanabilir"
+   ]
+  },
+  {
+   "iddia": "Mülkiyet tescille, mirasta tescilden önce kazanılır",
+   "kanun": "TMK",
+   "madde": "705",
+   "alinti": [
+    "Taşınmaz mülkiyetinin kazanılması, tescille olur",
+    "Miras, mahkeme kararı, cebrî icra, işgal, kamulaştırma hâlleri ile kanunda öngörülen diğer hâllerde, mülkiyet tescilden önce kazanılır"
+   ]
+  },
+  {
+   "iddia": "Uzama; süre bitimi kiraya verene hak vermez; on yıllık uzama; belirsiz süreli sözleşme",
+   "kanun": "TBK",
+   "madde": "347",
+   "alinti": [
+    "süresinin bitiminden en az onbeş gün önce bildirimde bulunmadıkça, sözleşme aynı koşullarla bir yıl için uzatılmış sayılır",
+    "Kiraya veren, sözleşme süresinin bitimine dayanarak sözleşmeyi sona erdiremez",
+    "on yıllık uzama süresi sonunda kiraya veren, bu süreyi izleyen her uzama yılının bitiminden en az üç ay önce bildirimde bulunmak koşuluyla, herhangi bir sebep göstermeksizin sözleşmeye son verebilir",
+    "kiracı her zaman, kiraya veren ise kiranın başlangıcından on yıl geçtikten sonra, genel hükümlere göre fesih bildirimiyle"
+   ]
+  },
+  {
+   "iddia": "Onarıma ve gezmeye katlanma, önceden bildirim",
+   "kanun": "TBK",
+   "madde": "319",
+   "alinti": [
+    "kiralananın ayıplarının giderilmesine ya da zararların önlenmesine yönelik çalışmalara katlanmakla yükümlüdür",
+    "bakım, satış ya da sonraki kiralama için zorunlu olduğu ölçüde",
+    "kiralananın gezilip görüleceğini uygun bir süre önce kiracıya bildirmek"
+   ]
+  },
+  {
+   "iddia": "Kira uyuşmazlıklarında arabuluculuk dava şartı; ilamsız tahliye hükümleri hariç",
+   "kanun": "HUAK",
+   "madde": "18/B",
+   "alinti": [
+    "dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır",
+    "Kiralanan taşınmazların 2004 sayılı Kanuna göre ilamsız icra yoluyla tahliyesine ilişkin hükümler hariç olmak üzere, kira ilişkisinden kaynaklanan uyuşmazlıklar"
+   ]
+  },
+  {
+   "iddia": "Üç yıl yeniden kiralama yasağı ve tazminat",
+   "kanun": "TBK",
+   "madde": "355",
+   "alinti": [
+    "haklı sebep olmaksızın, kiralananı üç yıl geçmedikçe eski kiracısından başkasına kiralayamaz",
+    "son kira yılında ödenmiş olan bir yıllık kira bedelinden az olmamak üzere tazminat ödemekle yükümlüdür"
+   ]
+  }
+ ],
+ "kararlar": []
+}

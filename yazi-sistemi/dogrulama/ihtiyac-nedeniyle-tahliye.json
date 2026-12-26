@@ -1,0 +1,104 @@
+{
+ "yazan": "yaz-kira",
+ "iddialar": [
+  {
+   "iddia": "İhtiyaç, yeniden inşa ve esaslı onarım; bir ay içinde dava",
+   "kanun": "TBK",
+   "madde": "350",
+   "alinti": [
+    "Kiralananı kendisi, eşi, altsoyu, üstsoyu veya kanun gereği bakmakla yükümlü olduğu diğer kişiler için konut ya da işyeri gereksinimi sebebiyle kullanma zorunluluğu varsa",
+    "belirli süreli sözleşmelerde sürenin sonunda, belirsiz süreli sözleşmelerde kiraya ilişkin genel hükümlere göre fesih dönemine ve fesih bildirimi için öngörülen sürelere uyularak belirlenecek tarihten başlayarak bir ay içinde açacağı dava ile sona erdirebilir"
+   ]
+  },
+  {
+   "iddia": "Uzama; süre bitimi kiraya verene hak vermez; on yıllık uzama; belirsiz süreli sözleşme",
+   "kanun": "TBK",
+   "madde": "347",
+   "alinti": [
+    "süresinin bitiminden en az onbeş gün önce bildirimde bulunmadıkça, sözleşme aynı koşullarla bir yıl için uzatılmış sayılır",
+    "Kiraya veren, sözleşme süresinin bitimine dayanarak sözleşmeyi sona erdiremez",
+    "on yıllık uzama süresi sonunda kiraya veren, bu süreyi izleyen her uzama yılının bitiminden en az üç ay önce bildirimde bulunmak koşuluyla, herhangi bir sebep göstermeksizin sözleşmeye son verebilir",
+    "kiracı her zaman, kiraya veren ise kiranın başlangıcından on yıl geçtikten sonra, genel hükümlere göre fesih bildirimiyle"
+   ]
+  },
+  {
+   "iddia": "Taşınmazda altı aylık dönem ve üç aylık bildirim süresi, yerel âdet önceliği",
+   "kanun": "TBK",
+   "madde": "329",
+   "alinti": [
+    "yerel âdette belirlenen kira döneminin sonu için veya böyle bir âdetin bulunmaması durumunda, altı aylık kira döneminin sonu için, üç aylık fesih bildirim süresine uyarak feshedebilir"
+   ]
+  },
+  {
+   "iddia": "Belirsiz süreli sözleşmede dönem ve süreye uyma; hesap başlangıcı; geç bildirim",
+   "kanun": "TBK",
+   "madde": "328",
+   "alinti": [
+    "yasal fesih dönemlerine ve fesih bildirim sürelerine uyarak sözleşmeyi feshedebilir",
+    "kira sözleşmesinin başlangıç tarihi esas alınır",
+    "bildirim bir sonraki fesih dönemi için geçerli olur"
+   ]
+  },
+  {
+   "iddia": "Yazılı bildirimle dava süresi bir kira yılı uzar",
+   "kanun": "TBK",
+   "madde": "353",
+   "alinti": [
+    "en geç davanın açılması için öngörülen sürede dava açacağını kiracıya yazılı olarak bildirmişse, dava açma süresi bir kira yılı için uzamış sayılır"
+   ]
+  },
+  {
+   "iddia": "Yeni malikin ihtiyacı: iki yol",
+   "kanun": "TBK",
+   "madde": "351",
+   "alinti": [
+    "edinme tarihinden başlayarak bir ay içinde durumu kiracıya yazılı olarak bildirmek koşuluyla, kira sözleşmesini altı ay sonra açacağı bir davayla sona erdirebilir",
+    "sözleşme süresinin bitiminden başlayarak bir ay içinde açacağı dava yoluyla da kullanabilir"
+   ]
+  },
+  {
+   "iddia": "Dava sebepleri kiracı aleyhine değiştirilemez",
+   "kanun": "TBK",
+   "madde": "354",
+   "alinti": [
+    "Dava yoluyla kira sözleşmesinin sona erdirilmesine ilişkin hükümler, kiracı aleyhine değiştirilemez"
+   ]
+  },
+  {
+   "iddia": "Kira davalarında sulh hukuk mahkemesi görevli",
+   "kanun": "HMK",
+   "madde": "4",
+   "alinti": [
+    "Sulh hukuk mahkemeleri, dava konusunun değer veya tutarına bakılmaksızın",
+    "kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar"
+   ]
+  },
+  {
+   "iddia": "Kira uyuşmazlıklarında arabuluculuk dava şartı; ilamsız tahliye hükümleri hariç",
+   "kanun": "HUAK",
+   "madde": "18/B",
+   "alinti": [
+    "dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır",
+    "Kiralanan taşınmazların 2004 sayılı Kanuna göre ilamsız icra yoluyla tahliyesine ilişkin hükümler hariç olmak üzere, kira ilişkisinden kaynaklanan uyuşmazlıklar"
+   ]
+  },
+  {
+   "iddia": "Arabuluculukta geçen sürede hak düşürücü süre işlemez",
+   "kanun": "HUAK",
+   "madde": "18/A",
+   "alinti": [
+    "başvurulmasından son tutanağın düzenlendiği tarihe kadar geçen sürede zamanaşımı durur ve hak düşürücü süre işlemez"
+   ]
+  },
+  {
+   "iddia": "Üç yıl yeniden kiralama yasağı ve tazminat",
+   "kanun": "TBK",
+   "madde": "355",
+   "alinti": [
+    "haklı sebep olmaksızın, kiralananı üç yıl geçmedikçe eski kiracısından başkasına kiralayamaz",
+    "son kira yılında ödenmiş olan bir yıllık kira bedelinden az olmamak üzere tazminat ödemekle yükümlüdür"
+   ]
+  }
+ ],
+ "kararlar": []
+}

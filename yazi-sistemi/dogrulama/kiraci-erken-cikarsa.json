@@ -1,0 +1,116 @@
+{
+ "yazan": "yaz-kira",
+ "iddialar": [
+  {
+   "iddia": "Erken geri vermede makul süre, yeni kiracı ve indirim",
+   "kanun": "TBK",
+   "madde": "325",
+   "alinti": [
+    "kiralananın benzer koşullarla kiraya verilebileceği makul bir süre için devam eder",
+    "kabul etmesi beklenebilecek, ödeme gücüne sahip ve kira ilişkisini devralmaya hazır yeni bir kiracı bulması hâlinde",
+    "yapmaktan kurtulduğu giderler ile kiralananı başka biçimde kullanmakla elde ettiği veya elde etmekten kasten kaçındığı yararları kira bedelinden indirmekle yükümlüdür"
+   ]
+  },
+  {
+   "iddia": "Kullanılmasa da kira ödenir",
+   "kanun": "TBK",
+   "madde": "324",
+   "alinti": [
+    "kiracının kendisinden kaynaklanan bir sebeple kullanılmasa veya sınırlı olarak kullanılsa bile kiracı, kira bedelini ödemekle yükümlüdür"
+   ]
+  },
+  {
+   "iddia": "Uzama; süre bitimi kiraya verene hak vermez; on yıllık uzama; belirsiz süreli sözleşme",
+   "kanun": "TBK",
+   "madde": "347",
+   "alinti": [
+    "süresinin bitiminden en az onbeş gün önce bildirimde bulunmadıkça, sözleşme aynı koşullarla bir yıl için uzatılmış sayılır",
+    "Kiraya veren, sözleşme süresinin bitimine dayanarak sözleşmeyi sona erdiremez",
+    "on yıllık uzama süresi sonunda kiraya veren, bu süreyi izleyen her uzama yılının bitiminden en az üç ay önce bildirimde bulunmak koşuluyla, herhangi bir sebep göstermeksizin sözleşmeye son verebilir",
+    "kiracı her zaman, kiraya veren ise kiranın başlangıcından on yıl geçtikten sonra, genel hükümlere göre fesih bildirimiyle"
+   ]
+  },
+  {
+   "iddia": "Fesih bildirimi yazılı",
+   "kanun": "TBK",
+   "madde": "348",
+   "alinti": [
+    "fesih bildiriminin geçerliliği, yazılı şekilde yapılmasına bağlıdır"
+   ]
+  },
+  {
+   "iddia": "Taşınmazda altı aylık dönem ve üç aylık bildirim süresi, yerel âdet önceliği",
+   "kanun": "TBK",
+   "madde": "329",
+   "alinti": [
+    "yerel âdette belirlenen kira döneminin sonu için veya böyle bir âdetin bulunmaması durumunda, altı aylık kira döneminin sonu için, üç aylık fesih bildirim süresine uyarak feshedebilir"
+   ]
+  },
+  {
+   "iddia": "Uygun sürede giderilmeyen ayıpta kiraya veren hesabına onarım ve fesih",
+   "kanun": "TBK",
+   "madde": "306",
+   "alinti": [
+    "kiralanandaki ayıbın uygun bir sürede giderilmesini isteyebilir; bu sürede ayıp giderilmezse kiracı, ayıbı kiraya veren hesabına gidertebilir ve bundan doğan alacağını kira bedelinden indirebilir",
+    "öngörülen kullanıma elverişliliğini ortadan kaldırması ya da önemli ölçüde engellemesi ve verilen sürede giderilmemesi hâlinde kiracı, sözleşmeyi feshedebilir"
+   ]
+  },
+  {
+   "iddia": "Çekilmezlik hâlinde önemli sebeple fesih; parasal sonuçları hâkim belirler",
+   "kanun": "TBK",
+   "madde": "331",
+   "alinti": [
+    "kira ilişkisinin devamını kendisi için çekilmez hâle getiren önemli sebeplerin varlığı durumunda, sözleşmeyi yasal fesih bildirim süresine uyarak her zaman feshedebilir",
+    "olağanüstü fesih bildiriminin parasal sonuçlarını karara bağlar"
+   ]
+  },
+  {
+   "iddia": "Teslim alındığı durumda geri verme; olağan eskime; tazminat taahhüdü geçersiz",
+   "kanun": "TBK",
+   "madde": "334",
+   "alinti": [
+    "ne durumda teslim almışsa, kira sözleşmesinin bitiminde o durumda geri vermekle yükümlüdür",
+    "sözleşmeye uygun kullanma dolayısıyla kiralananda meydana gelen eskimelerden ve bozulmalardan sorumlu değildir",
+    "sözleşmeye aykırı kullanmadan doğacak zararları giderme dışında, başkaca bir tazminat ödeyeceğini önceden taahhüt etmesine ilişkin anlaşmalar geçersizdir"
+   ]
+  },
+  {
+   "iddia": "Kira ve yan gider dışında ödeme istenemez; ceza koşulu ve muacceliyet anlaşması geçersiz",
+   "kanun": "TBK",
+   "madde": "346",
+   "alinti": [
+    "Kiracıya, kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemez",
+    "ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmalar geçersizdir"
+   ]
+  },
+  {
+   "iddia": "Aile konutunda eşin açık rızası; taraf olan eşe ayrı bildirim",
+   "kanun": "TBK",
+   "madde": "349",
+   "alinti": [
+    "eşinin açık rızası olmadıkça kira sözleşmesini feshedemez",
+    "eş haklı sebep olmaksızın rızasını vermekten kaçınırsa kiracı, hâkimden bu konuda bir karar vermesini isteyebilir",
+    "fesih bildirimi ile fesih ihtarına bağlı bir ödeme süresini kiracıya ve eşine ayrı ayrı bildirmek zorundadır"
+   ]
+  },
+  {
+   "iddia": "Kira davalarında sulh hukuk mahkemesi görevli",
+   "kanun": "HMK",
+   "madde": "4",
+   "alinti": [
+    "Sulh hukuk mahkemeleri, dava konusunun değer veya tutarına bakılmaksızın",
+    "kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar"
+   ]
+  },
+  {
+   "iddia": "Kira uyuşmazlıklarında arabuluculuk dava şartı; ilamsız tahliye hükümleri hariç",
+   "kanun": "HUAK",
+   "madde": "18/B",
+   "alinti": [
+    "dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır",
+    "Kiralanan taşınmazların 2004 sayılı Kanuna göre ilamsız icra yoluyla tahliyesine ilişkin hükümler hariç olmak üzere, kira ilişkisinden kaynaklanan uyuşmazlıklar"
+   ]
+  }
+ ],
+ "kararlar": []
+}

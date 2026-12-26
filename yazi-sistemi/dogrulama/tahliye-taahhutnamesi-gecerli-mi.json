@@ -1,0 +1,104 @@
+{
+ "yazan": "yaz-kira",
+ "iddialar": [
+  {
+   "iddia": "Tahliye taahhüdü: teslimden sonra, yazılı, belli tarih; bir ay içinde icra veya dava",
+   "kanun": "TBK",
+   "madde": "352",
+   "alinti": [
+    "kiralananın teslim edilmesinden sonra, kiraya verene karşı, kiralananı belli bir tarihte boşaltmayı yazılı olarak üstlendiği hâlde boşaltmamışsa",
+    "bu tarihten başlayarak bir ay içinde icraya başvurmak veya dava açmak suretiyle"
+   ]
+  },
+  {
+   "iddia": "Yazılı şekilde borç altına girenin imzası gerekir",
+   "kanun": "TBK",
+   "madde": "14",
+   "alinti": [
+    "borç altına girenlerin imzalarının bulunması zorunludur"
+   ]
+  },
+  {
+   "iddia": "İmza el yazısıyla atılır; güvenli elektronik imza aynı sonucu doğurur",
+   "kanun": "TBK",
+   "madde": "15",
+   "alinti": [
+    "İmzanın, borç altına girenin el yazısıyla atılması zorunludur",
+    "Güvenli elektronik imza da, el yazısıyla atılmış imzanın bütün hukuki sonuçlarını doğurur"
+   ]
+  },
+  {
+   "iddia": "Yazılı bildirimle dava süresi bir kira yılı uzar",
+   "kanun": "TBK",
+   "madde": "353",
+   "alinti": [
+    "en geç davanın açılması için öngörülen sürede dava açacağını kiracıya yazılı olarak bildirmişse, dava açma süresi bir kira yılı için uzamış sayılır"
+   ]
+  },
+  {
+   "iddia": "Tahliye emri: on beş gün",
+   "kanun": "İİK",
+   "madde": "272",
+   "alinti": [
+    "bir tahliye emri tebliği suretiyle taşınmazın on beş gün içinde tahliye ve teslimini emreder"
+   ]
+  },
+  {
+   "iddia": "Tahliye emrine yedi gün içinde itiraz; takip durur",
+   "kanun": "İİK",
+   "madde": "274",
+   "alinti": [
+    "itirazını tahliye emrinin tebliğinden itibaren yedi gün içinde dilekçe ile veya şifahen icra dairesine bildirir",
+    "itiraz tahliye takibini durdurur"
+   ]
+  },
+  {
+   "iddia": "İtirazın kaldırılması için noter onaylı veya ikrar edilmiş belge; dava hakkı saklı",
+   "kanun": "İİK",
+   "madde": "275",
+   "alinti": [
+    "noterlikçe res’en tanzim veya tarih ve imzası tasdik edilmiş yahut ikrar olunmuş bir mukaveleye müstenit olup",
+    "Aksi takdirde itirazın kaldırılması talebi reddolunur",
+    "umumi hükümlere göre mahkemeye müracaat hakları saklıdır"
+   ]
+  },
+  {
+   "iddia": "Kira davalarında sulh hukuk mahkemesi görevli",
+   "kanun": "HMK",
+   "madde": "4",
+   "alinti": [
+    "Sulh hukuk mahkemeleri, dava konusunun değer veya tutarına bakılmaksızın",
+    "kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar"
+   ]
+  },
+  {
+   "iddia": "Kira uyuşmazlıklarında arabuluculuk dava şartı; ilamsız tahliye hükümleri hariç",
+   "kanun": "HUAK",
+   "madde": "18/B",
+   "alinti": [
+    "dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır",
+    "Kiralanan taşınmazların 2004 sayılı Kanuna göre ilamsız icra yoluyla tahliyesine ilişkin hükümler hariç olmak üzere, kira ilişkisinden kaynaklanan uyuşmazlıklar"
+   ]
+  },
+  {
+   "iddia": "Arabuluculukta geçen sürede hak düşürücü süre işlemez",
+   "kanun": "HUAK",
+   "madde": "18/A",
+   "alinti": [
+    "başvurulmasından son tutanağın düzenlendiği tarihe kadar geçen sürede zamanaşımı durur ve hak düşürücü süre işlemez"
+   ]
+  },
+  {
+   "iddia": "Uzama; süre bitimi kiraya verene hak vermez; on yıllık uzama; belirsiz süreli sözleşme",
+   "kanun": "TBK",
+   "madde": "347",
+   "alinti": [
+    "süresinin bitiminden en az onbeş gün önce bildirimde bulunmadıkça, sözleşme aynı koşullarla bir yıl için uzatılmış sayılır",
+    "Kiraya veren, sözleşme süresinin bitimine dayanarak sözleşmeyi sona erdiremez",
+    "on yıllık uzama süresi sonunda kiraya veren, bu süreyi izleyen her uzama yılının bitiminden en az üç ay önce bildirimde bulunmak koşuluyla, herhangi bir sebep göstermeksizin sözleşmeye son verebilir",
+    "kiracı her zaman, kiraya veren ise kiranın başlangıcından on yıl geçtikten sonra, genel hükümlere göre fesih bildirimiyle"
+   ]
+  }
+ ],
+ "kararlar": []
+}

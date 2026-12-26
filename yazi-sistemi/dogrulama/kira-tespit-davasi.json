@@ -1,0 +1,50 @@
+{
+ "yazan": "yaz-kira",
+ "iddialar": [
+  {
+   "iddia": "Dava her zaman açılabilir; yeni dönemden geçerlilik koşulları",
+   "kanun": "TBK",
+   "madde": "345",
+   "alinti": [
+    "Kira bedelinin belirlenmesine ilişkin dava her zaman açılabilir",
+    "yeni dönemin başlangıcından en geç otuz gün önceki bir tarihte açıldığı",
+    "kiracıya yazılı bildirimde bulunulmuş olması koşuluyla, izleyen yeni kira dönemi sonuna kadar açıldığı takdirde",
+    "yeni kira döneminin sonuna kadar açılacak davada mahkemece belirlenecek kira bedeli de, bu yeni dönemin başlangıcından itibaren geçerli olur"
+   ]
+  },
+  {
+   "iddia": "Artışın üst sınırı; anlaşma yoksa hâkim; beş yıl sonrası; yabancı para",
+   "kanun": "TBK",
+   "madde": "344",
+   "alinti": [
+    "bir önceki kira yılında tüketici fiyat endeksindeki oniki aylık ortalamalara göre değişim oranını geçmemek koşuluyla geçerlidir",
+    "hâkim tarafından, kiralananın durumu göz önüne alınarak hakkaniyete göre belirlenir",
+    "Taraflarca bu konuda bir anlaşma yapılıp yapılmadığına bakılmaksızın, beş yıldan uzun süreli veya beş yıldan sonra yenilenen kira sözleşmelerinde ve bundan sonraki her beş yılın sonunda",
+    "kiralananın durumu ve emsal kira bedelleri göz önünde tutularak hakkaniyete uygun biçimde belirlenir",
+    "Her beş yıldan sonraki kira yılında bu biçimde belirlenen kira bedeli, önceki fıkralarda yer alan ilkelere göre değiştirilebilir",
+    "beş yıl geçmedikçe kira bedelinde değişiklik yapılamaz",
+    "Aşırı ifa güçlüğü",
+    "yabancı paranın değerindeki değişiklikler de göz önünde tutularak"
+   ]
+  },
+  {
+   "iddia": "Kira davalarında sulh hukuk mahkemesi görevli",
+   "kanun": "HMK",
+   "madde": "4",
+   "alinti": [
+    "Sulh hukuk mahkemeleri, dava konusunun değer veya tutarına bakılmaksızın",
+    "kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar"
+   ]
+  },
+  {
+   "iddia": "Kira uyuşmazlıklarında arabuluculuk dava şartı; ilamsız tahliye hükümleri hariç",
+   "kanun": "HUAK",
+   "madde": "18/B",
+   "alinti": [
+    "dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır",
+    "Kiralanan taşınmazların 2004 sayılı Kanuna göre ilamsız icra yoluyla tahliyesine ilişkin hükümler hariç olmak üzere, kira ilişkisinden kaynaklanan uyuşmazlıklar"
+   ]
+  }
+ ],
+ "kararlar": []
+}

@@ -1,0 +1,109 @@
+{
+ "yazan": "yaz-kira",
+ "iddialar": [
+  {
+   "iddia": "Ödememede yazılı süre; konut ve çatılı işyerinde en az otuz gün; başlangıcı",
+   "kanun": "TBK",
+   "madde": "315",
+   "alinti": [
+    "muaccel olan kira bedelini veya yan gideri ödeme borcunu ifa etmezse, kiraya veren kiracıya yazılı olarak bir süre verip",
+    "konut ve çatılı işyeri kiralarında ise en az otuz gündür",
+    "kiracıya yazılı bildirimin yapıldığı tarihi izleyen günden itibaren işlemeye başlar"
+   ]
+  },
+  {
+   "iddia": "İki haklı ihtar",
+   "kanun": "TBK",
+   "madde": "352",
+   "alinti": [
+    "kendisine yazılı olarak iki haklı ihtarda bulunulmasına sebep olmuşsa",
+    "bir yıl ve daha uzun süreli kira sözleşmelerinde ise bir kira yılı veya bir kira yılını aşan süre içinde",
+    "ihtarların yapıldığı kira yılının bitiminden başlayarak bir ay içinde, dava yoluyla"
+   ]
+  },
+  {
+   "iddia": "İhtarlı ödeme emri; yedi gün itiraz; açık reddedilmeyen sözleşme kabul edilmiş sayılır",
+   "kanun": "İİK",
+   "madde": "269",
+   "alinti": [
+    "borçlu, yedi gün içinde, itiraz sebeplerini",
+    "kira akdini ve varsa buna ait mukavelenamedeki imzasını açık ve kesin olarak reddetmezse,akdi kabul etmiş sayılır",
+    "İtiraz takibi durdurur",
+    "kanuni müddet geçtikten sonra icra mahkemesinden borçlunun kiralanan şeyden çıkarılması istenebileceği"
+   ]
+  },
+  {
+   "iddia": "Kira, aksi yoksa her ayın sonunda ödenir",
+   "kanun": "TBK",
+   "madde": "314",
+   "alinti": [
+    "aksine sözleşme ve yerel âdet olmadıkça, kira bedelini ve gerekiyorsa yan giderleri, her ayın sonunda ve en geç kira süresinin bitiminde ödemekle"
+   ]
+  },
+  {
+   "iddia": "Aile konutunda eşin açık rızası; taraf olan eşe ayrı bildirim",
+   "kanun": "TBK",
+   "madde": "349",
+   "alinti": [
+    "eşinin açık rızası olmadıkça kira sözleşmesini feshedemez",
+    "eş haklı sebep olmaksızın rızasını vermekten kaçınırsa kiracı, hâkimden bu konuda bir karar vermesini isteyebilir",
+    "fesih bildirimi ile fesih ihtarına bağlı bir ödeme süresini kiracıya ve eşine ayrı ayrı bildirmek zorundadır"
+   ]
+  },
+  {
+   "iddia": "İtiraz ve ödeme yoksa altı ay içinde icra mahkemesinden tahliye",
+   "kanun": "İİK",
+   "madde": "269/a",
+   "alinti": [
+    "ihtar müddeti içinde kira borcunu da ödemezse ihtar müddetinin bitim tarihini takip eden altı ay içinde alacaklının talebi üzerine icra mahkemesince tahliyeye karar verilir"
+   ]
+  },
+  {
+   "iddia": "Ödeme itirazı belgeyle ispatlanır; tahliye için on gün",
+   "kanun": "İİK",
+   "madde": "269/c",
+   "alinti": [
+    "kiranın ödendiğini veya sair bir sebeple istenemiyeceğini bildirerek itiraz etmiş",
+    "imzası tasdik edilmiş veya alacaklı tarafından ikrar olunmuş bir belge",
+    "kararın borçluya tefhimi veya tebliği tarihinden itibaren ongün geçmesi lazımdır"
+   ]
+  },
+  {
+   "iddia": "Kira ve yan gider dışında ödeme istenemez; ceza koşulu ve muacceliyet anlaşması geçersiz",
+   "kanun": "TBK",
+   "madde": "346",
+   "alinti": [
+    "Kiracıya, kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemez",
+    "ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmalar geçersizdir"
+   ]
+  },
+  {
+   "iddia": "Kira davalarında sulh hukuk mahkemesi görevli",
+   "kanun": "HMK",
+   "madde": "4",
+   "alinti": [
+    "Sulh hukuk mahkemeleri, dava konusunun değer veya tutarına bakılmaksızın",
+    "kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar"
+   ]
+  },
+  {
+   "iddia": "Kira uyuşmazlıklarında arabuluculuk dava şartı; ilamsız tahliye hükümleri hariç",
+   "kanun": "HUAK",
+   "madde": "18/B",
+   "alinti": [
+    "dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır",
+    "Kiralanan taşınmazların 2004 sayılı Kanuna göre ilamsız icra yoluyla tahliyesine ilişkin hükümler hariç olmak üzere, kira ilişkisinden kaynaklanan uyuşmazlıklar"
+   ]
+  },
+  {
+   "iddia": "Kira alacağında beş yıllık zamanaşımı",
+   "kanun": "TBK",
+   "madde": "147",
+   "alinti": [
+    "Aşağıdaki alacaklar için beş yıllık zamanaşımı uygulanır",
+    "Kira bedelleri, anapara faizleri ve ücret gibi diğer dönemsel edimler"
+   ]
+  }
+ ],
+ "kararlar": []
+}

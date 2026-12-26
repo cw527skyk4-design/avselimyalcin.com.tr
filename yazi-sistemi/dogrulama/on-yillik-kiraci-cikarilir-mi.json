@@ -1,0 +1,108 @@
+{
+ "yazan": "yaz-kira",
+ "iddialar": [
+  {
+   "iddia": "Uzama; süre bitimi kiraya verene hak vermez; on yıllık uzama; belirsiz süreli sözleşme",
+   "kanun": "TBK",
+   "madde": "347",
+   "alinti": [
+    "süresinin bitiminden en az onbeş gün önce bildirimde bulunmadıkça, sözleşme aynı koşullarla bir yıl için uzatılmış sayılır",
+    "Kiraya veren, sözleşme süresinin bitimine dayanarak sözleşmeyi sona erdiremez",
+    "on yıllık uzama süresi sonunda kiraya veren, bu süreyi izleyen her uzama yılının bitiminden en az üç ay önce bildirimde bulunmak koşuluyla, herhangi bir sebep göstermeksizin sözleşmeye son verebilir",
+    "kiracı her zaman, kiraya veren ise kiranın başlangıcından on yıl geçtikten sonra, genel hükümlere göre fesih bildirimiyle"
+   ]
+  },
+  {
+   "iddia": "Taşınmazda altı aylık dönem ve üç aylık bildirim süresi, yerel âdet önceliği",
+   "kanun": "TBK",
+   "madde": "329",
+   "alinti": [
+    "yerel âdette belirlenen kira döneminin sonu için veya böyle bir âdetin bulunmaması durumunda, altı aylık kira döneminin sonu için, üç aylık fesih bildirim süresine uyarak feshedebilir"
+   ]
+  },
+  {
+   "iddia": "Belirsiz süreli sözleşmede dönem ve süreye uyma; hesap başlangıcı; geç bildirim",
+   "kanun": "TBK",
+   "madde": "328",
+   "alinti": [
+    "yasal fesih dönemlerine ve fesih bildirim sürelerine uyarak sözleşmeyi feshedebilir",
+    "kira sözleşmesinin başlangıç tarihi esas alınır",
+    "bildirim bir sonraki fesih dönemi için geçerli olur"
+   ]
+  },
+  {
+   "iddia": "Fesih bildirimi yazılı",
+   "kanun": "TBK",
+   "madde": "348",
+   "alinti": [
+    "fesih bildiriminin geçerliliği, yazılı şekilde yapılmasına bağlıdır"
+   ]
+  },
+  {
+   "iddia": "Aile konutunda eşin açık rızası; taraf olan eşe ayrı bildirim",
+   "kanun": "TBK",
+   "madde": "349",
+   "alinti": [
+    "eşinin açık rızası olmadıkça kira sözleşmesini feshedemez",
+    "eş haklı sebep olmaksızın rızasını vermekten kaçınırsa kiracı, hâkimden bu konuda bir karar vermesini isteyebilir",
+    "fesih bildirimi ile fesih ihtarına bağlı bir ödeme süresini kiracıya ve eşine ayrı ayrı bildirmek zorundadır"
+   ]
+  },
+  {
+   "iddia": "İhtiyaç, yeniden inşa ve esaslı onarım; bir ay içinde dava",
+   "kanun": "TBK",
+   "madde": "350",
+   "alinti": [
+    "Kiralananı kendisi, eşi, altsoyu, üstsoyu veya kanun gereği bakmakla yükümlü olduğu diğer kişiler için konut ya da işyeri gereksinimi sebebiyle kullanma zorunluluğu varsa",
+    "belirli süreli sözleşmelerde sürenin sonunda, belirsiz süreli sözleşmelerde kiraya ilişkin genel hükümlere göre fesih dönemine ve fesih bildirimi için öngörülen sürelere uyularak belirlenecek tarihten başlayarak bir ay içinde açacağı dava ile sona erdirebilir"
+   ]
+  },
+  {
+   "iddia": "Yeni malikin ihtiyacı: iki yol",
+   "kanun": "TBK",
+   "madde": "351",
+   "alinti": [
+    "edinme tarihinden başlayarak bir ay içinde durumu kiracıya yazılı olarak bildirmek koşuluyla, kira sözleşmesini altı ay sonra açacağı bir davayla sona erdirebilir",
+    "sözleşme süresinin bitiminden başlayarak bir ay içinde açacağı dava yoluyla da kullanabilir"
+   ]
+  },
+  {
+   "iddia": "Tahliye taahhüdü: teslimden sonra, yazılı, belli tarih; bir ay içinde icra veya dava",
+   "kanun": "TBK",
+   "madde": "352",
+   "alinti": [
+    "kiralananın teslim edilmesinden sonra, kiraya verene karşı, kiralananı belli bir tarihte boşaltmayı yazılı olarak üstlendiği hâlde boşaltmamışsa",
+    "bu tarihten başlayarak bir ay içinde icraya başvurmak veya dava açmak suretiyle"
+   ]
+  },
+  {
+   "iddia": "İki haklı ihtar",
+   "kanun": "TBK",
+   "madde": "352",
+   "alinti": [
+    "kendisine yazılı olarak iki haklı ihtarda bulunulmasına sebep olmuşsa",
+    "bir yıl ve daha uzun süreli kira sözleşmelerinde ise bir kira yılı veya bir kira yılını aşan süre içinde",
+    "ihtarların yapıldığı kira yılının bitiminden başlayarak bir ay içinde, dava yoluyla"
+   ]
+  },
+  {
+   "iddia": "Kira davalarında sulh hukuk mahkemesi görevli",
+   "kanun": "HMK",
+   "madde": "4",
+   "alinti": [
+    "Sulh hukuk mahkemeleri, dava konusunun değer veya tutarına bakılmaksızın",
+    "kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar"
+   ]
+  },
+  {
+   "iddia": "Kira uyuşmazlıklarında arabuluculuk dava şartı; ilamsız tahliye hükümleri hariç",
+   "kanun": "HUAK",
+   "madde": "18/B",
+   "alinti": [
+    "dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır",
+    "Kiralanan taşınmazların 2004 sayılı Kanuna göre ilamsız icra yoluyla tahliyesine ilişkin hükümler hariç olmak üzere, kira ilişkisinden kaynaklanan uyuşmazlıklar"
+   ]
+  }
+ ],
+ "kararlar": []
+}
