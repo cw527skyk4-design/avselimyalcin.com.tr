@@ -17,7 +17,7 @@ export const CONTACT = {
 const tr = {
   nav: {
     home: 'Ana Sayfa',
-    cv: 'Özgeçmiş',
+    cv: 'Hakkında',
     mediation: 'Arabuluculuk',
     law: 'Avukatlık',
     contact: 'İletişim',
@@ -32,21 +32,21 @@ const tr = {
     ['Avukat', 'İstanbul Barosu'],
     ['Arabulucu', 'Arabulucular Sicili'],
   ],
-  registered: "İstanbul Barosu'na ve Arabulucular Siciline kayıtlıdır.",
+  registered: 'İstanbul Barosu’na ve Arabulucular Siciline kayıtlıdır.',
 
   home: {
     location: ['Konum', 'Kartal / İstanbul'],
     first: 'Av. Selim',
     last: 'Yalçın',
-    lede: "2013'ten beri avukatlık, 2023'ten beri arabuluculuk yapıyorum.",
+    lede: 'Bireylere ve şirketlere avukatlık ve hukuki danışmanlık. Uyuşmazlıklarda tarafsız arabuluculuk.',
     office: 'Büro',
     areas: 'Faaliyet alanları',
     rows: [
       ['/arabuluculuk/', 'Arabuluculuk', 'Ticari, iş, tüketici, aile, kira ve komşuluk uyuşmazlıkları.'],
-      ['/avukatlik/', 'Avukatlık', 'Dava ve danışmanlık.'],
-      ['/avukatlik/', 'Ticaret & İş Hukuku', 'Sözleşme yönetimi, iş uyuşmazlıkları, ticari alacak takibi.'],
+      ['/avukatlik/', 'Avukatlık', 'Dava takibi ve hukuki danışmanlık.'],
+      ['/avukatlik/', 'Ticaret & İş Hukuku', 'Sözleşmeler, iş uyuşmazlıkları ve ticari alacakların takibi.'],
       ['/avukatlik/', 'Aile Hukuku', 'Boşanma, velayet, nafaka ve mal rejimi davaları.'],
-      ['/avukatlik/', 'Tüketici Uyuşmazlıkları', 'Tüketici hakem heyetleri ve tüketici mahkemeleri.'],
+      ['/avukatlik/', 'Tüketici Uyuşmazlıkları', 'Hakem heyeti başvuruları ve tüketici mahkemesi davaları.'],
     ],
   },
 
@@ -54,14 +54,12 @@ const tr = {
     title: 'Selim Yalçın',
     subtitle: 'Avukat ve arabulucu',
     contents: 'İçindekiler',
-    aboutTitle: 'Hakkımda',
+    aboutTitle: 'Profil',
     about: [
-      '2012 yılında Koç Üniversitesi Hukuk Fakültesi mezunu olup 2013 yılında avukatlık ruhsatını alarak meslek hayatına başladım.',
-      "İstanbul Barosu'na kayıtlı olarak avukatlık faaliyetlerimi sürdürmekteyim.",
-      '2018 yılında Koç Üniversitesi Özel Hukuk Tezli Yüksek Lisans programını tamamladım.',
-      'Ticaret Hukuku, Aile Hukuku, Borçlar Hukuku, İcra ve İflas Hukuku ile Ceza Hukuku alanlarında çalışmaktayım.',
-      '2023 yılı itibarıyla arabuluculuk siciline kayıtlı olup arabuluculuk faaliyetleri de yürütmekteyim.',
-      'İleri düzeyde İngilizce ve başlangıç seviyesinde Almanca bilmekteyim.',
+      'Avukat Selim Yalçın, Koç Üniversitesi Hukuk Fakültesi mezunudur; özel hukuk alanındaki tezli yüksek lisansını aynı üniversitede tamamlamıştır.',
+      'İstanbul Barosu’na kayıtlı olarak ticaret, aile, borçlar, icra ve iflas ile ceza hukuku alanlarında dava ve danışmanlık yürütür.',
+      'Arabulucular Siciline kayıtlı arabulucu olarak ticari, iş, tüketici, aile, kira ve komşuluk uyuşmazlıklarında görev alır.',
+      'Türkçe ve İngilizce çalışır.',
     ],
     educationTitle: 'Eğitim',
     education: [
@@ -82,13 +80,13 @@ const tr = {
       'Arabuluculuk',
     ],
     languagesTitle: 'Yabancı dil',
-    languages: ['İngilizce · İleri', 'Almanca · Başlangıç'],
+    languages: ['İngilizce'],
   },
 
   mediation: {
     eyebrow: 'Faaliyet alanı',
     title: 'Arabuluculuk',
-    lede: 'Arabulucular Siciline kayıtlı arabulucu',
+    lede: 'Arabulucular Siciline kayıtlı arabulucu Selim Yalçın’ın görev aldığı uyuşmazlıklar.',
     listTitle: 'Uyuşmazlık türleri',
     rows: [
       ['Ticari Uyuşmazlıklar', 'Şirketler arası alacak, sözleşme ve ticari iş uyuşmazlıkları.'],
@@ -103,8 +101,8 @@ const tr = {
   law: {
     eyebrow: 'Faaliyet alanı',
     title: 'Avukatlık',
-    lede: "İstanbul Barosu'na kayıtlı avukat",
-    listTitle: 'Çalışma alanları',
+    lede: 'İstanbul Barosu’na kayıtlı avukat Selim Yalçın’ın dava ve danışmanlık yürüttüğü alanlar.',
+    listTitle: 'Hukuk alanları',
     rows: [
       ['Aile Hukuku', 'Boşanma, velayet, nafaka, mal rejimi, evlat edinme.'],
       ['İş Hukuku', 'İşçi-işveren uyuşmazlıkları, fesih, kıdem ve ihbar tazminatı.'],
@@ -124,7 +122,7 @@ const tr = {
     email: 'E-posta',
     phone: 'Telefon',
     kep: 'Kayıtlı e-posta (KEP)',
-    notice: 'Kişisel verilerinizin nasıl işlendiğini aydınlatma metninde okuyabilirsiniz.',
+    notice: 'Kişisel verilerin işlenmesine ilişkin aydınlatma metni',
   },
 
   notice: {
@@ -141,9 +139,9 @@ const tr = {
         'Sayfalar Vercel Inc. (ABD) sunucularından sunulur. Bağlantı sırasında IP adresiniz ve tarayıcı bilginiz, sayfanın gösterilmesi ve güvenliğin sağlanması amacıyla bu sunucularda otomatik olarak işlenir. Hukuki sebep, Kanun’un 5. maddesinin ikinci fıkrasının (f) bendidir.',
       ],
       [
-        'Benimle iletişime geçtiğinizde',
-        'Adınız, iletişim bilgileriniz ve ilettikleriniz; size yanıt vermek, işi üstlenip üstlenemeyeceğimi değerlendirmek ve yasal yükümlülüklerimi yerine getirmek için işlenir. Hukuki sebepler, Kanun’un 5. maddesinin ikinci fıkrasının (c), (ç), (e) ve (f) bentleridir.',
-        'E-postalar Google’ın Gmail hizmetinde tutulur; bu hizmetin sunucuları yurt dışındadır. Sağlık bilgisi, kimlik belgesi veya dava evrakı gibi belgeleri e-postayla göndermeyin, büroda teslim edin.',
+        'Büroyla iletişime geçtiğinizde',
+        'Adınız, iletişim bilgileriniz ve ilettiğiniz bilgiler; talebinizi yanıtlamak, işin üstlenilip üstlenilemeyeceğini değerlendirmek ve yasal yükümlülükleri yerine getirmek amacıyla işlenir. Hukuki sebepler, Kanun’un 5. maddesinin ikinci fıkrasının (c), (ç), (e) ve (f) bentleridir.',
+        'E-postalar Google’ın Gmail hizmetinde tutulur; bu hizmetin sunucuları yurt dışındadır. Sağlık bilgisi, kimlik belgesi veya dava evrakı gibi belgelerin e-postayla gönderilmemesi, büroda teslim edilmesi gerekir.',
         'Bu aşamada verileriniz, sayılan hizmet sağlayıcılar ve kanunen yetkili merciler dışında kimseye aktarılmaz.',
       ],
       [
@@ -162,7 +160,7 @@ export type Texts = typeof tr;
 const en: Texts = {
   nav: {
     home: 'Home',
-    cv: 'Profile',
+    cv: 'About',
     mediation: 'Mediation',
     law: 'Legal Practice',
     contact: 'Contact',
@@ -183,15 +181,15 @@ const en: Texts = {
     location: ['Located', 'Kartal / Istanbul'],
     first: 'Av. Selim',
     last: 'Yalçın',
-    lede: 'Practising as an attorney since 2013 and as a mediator since 2023.',
+    lede: 'Legal representation and counsel for individuals and companies. Impartial mediation in disputes.',
     office: 'Office',
     areas: 'Areas of practice',
     rows: [
       ['/arabuluculuk/', 'Mediation', 'Commercial, employment, consumer, family, tenancy and neighbour disputes.'],
-      ['/avukatlik/', 'Legal Practice', 'Litigation and advisory.'],
-      ['/avukatlik/', 'Commercial & Employment', 'Contracts, employment disputes, commercial collection.'],
+      ['/avukatlik/', 'Legal Practice', 'Litigation and legal counsel.'],
+      ['/avukatlik/', 'Commercial & Employment', 'Contracts, employment disputes and recovery of commercial receivables.'],
       ['/avukatlik/', 'Family Law', 'Divorce, custody, alimony and marital regime cases.'],
-      ['/avukatlik/', 'Consumer Disputes', 'Consumer arbitration committees and consumer courts.'],
+      ['/avukatlik/', 'Consumer Disputes', 'Arbitration committee applications and consumer court cases.'],
     ],
   },
 
@@ -199,14 +197,12 @@ const en: Texts = {
     title: 'Selim Yalçın',
     subtitle: 'Attorney and mediator',
     contents: 'Contents',
-    aboutTitle: 'About',
+    aboutTitle: 'Profile',
     about: [
-      'Graduated from Koç University Law School in 2012; admitted to the bar in 2013.',
-      'Registered with the Istanbul Bar Association.',
-      'Completed the LL.M. in Private Law (with thesis) at Koç University in 2018.',
-      'Works in Commercial, Family, Obligations, Enforcement and Bankruptcy, and Criminal Law.',
-      'Registered in the Registry of Mediators since 2023.',
-      'Fluent in English; basic German.',
+      'Attorney Selim Yalçın is a graduate of Koç University Law School and holds an LL.M. with thesis in private law from the same university.',
+      'Registered with the Istanbul Bar Association, Selim Yalçın handles litigation and advisory work in commercial, family, obligations, enforcement and bankruptcy, and criminal law.',
+      'As a mediator registered in the Registry of Mediators, Selim Yalçın takes on commercial, employment, consumer, family, tenancy and neighbour disputes.',
+      'Works in Turkish and English.',
     ],
     educationTitle: 'Education',
     education: [
@@ -227,13 +223,13 @@ const en: Texts = {
       'Mediation',
     ],
     languagesTitle: 'Languages',
-    languages: ['English · Fluent', 'German · Basic'],
+    languages: ['English'],
   },
 
   mediation: {
     eyebrow: 'Area of practice',
     title: 'Mediation',
-    lede: 'Mediator registered in the Registry of Mediators',
+    lede: 'Disputes taken on by Selim Yalçın, mediator registered in the Registry of Mediators.',
     listTitle: 'Types of dispute',
     rows: [
       ['Commercial Disputes', 'Receivables, contract and other commercial disputes between companies.'],
@@ -248,8 +244,8 @@ const en: Texts = {
   law: {
     eyebrow: 'Area of practice',
     title: 'Legal Practice',
-    lede: 'Attorney registered with the Istanbul Bar Association',
-    listTitle: 'Fields',
+    lede: 'Fields of litigation and counsel of Selim Yalçın, attorney registered with the Istanbul Bar Association.',
+    listTitle: 'Fields of law',
     rows: [
       ['Family Law', 'Divorce, custody, alimony, marital regime, adoption.'],
       ['Employment Law', 'Employee–employer disputes, termination, severance and notice.'],
@@ -269,7 +265,7 @@ const en: Texts = {
     email: 'Email',
     phone: 'Phone',
     kep: 'Registered email (KEP)',
-    notice: 'The privacy notice explains how your personal data is processed.',
+    notice: 'Privacy notice on the processing of personal data',
   },
 
   notice: {
@@ -286,9 +282,9 @@ const en: Texts = {
         'Pages are served from the servers of Vercel Inc. (USA). When you connect, your IP address and browser details are processed automatically on those servers in order to display the page and keep it secure. The legal basis is Article 5(2)(f) of the Law.',
       ],
       [
-        'When you contact me',
-        'Your name, contact details and what you tell me are processed in order to reply to you, to assess whether I can take on the matter and to meet my legal obligations. The legal bases are Article 5(2)(c), (ç), (e) and (f) of the Law.',
-        'Emails are kept in Google’s Gmail service, whose servers are outside Türkiye. Please do not send health information, identity documents or case files by email; hand them over at the office.',
+        'When you contact the office',
+        'Your name, contact details and the information you provide are processed in order to reply to your request, to assess whether the matter can be taken on and to meet legal obligations. The legal bases are Article 5(2)(c), (ç), (e) and (f) of the Law.',
+        'Emails are kept in Google’s Gmail service, whose servers are outside Türkiye. Health information, identity documents and case files should not be sent by email; they should be handed over at the office.',
         'At this stage your data is not passed to anyone other than the service providers named above and legally authorised authorities.',
       ],
       [
