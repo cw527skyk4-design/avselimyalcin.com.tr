@@ -22,7 +22,7 @@ Sınır her takvim yılı başından itibaren yeniden değerleme oranında artı
 | Uyuşmazlığın değeri | İzlenecek yol |
 |---|---|
 | Parasal sınırın altında | Tüketici hakem heyeti |
-| Parasal sınırın üzerinde | Arabuluculuk, anlaşma olmazsa tüketici mahkemesi |
+| Parasal sınırın üzerinde | Kural olarak arabuluculuk, anlaşma olmazsa tüketici mahkemesi |
 
 Hakem heyetinin görevine giren uyuşmazlıklarda dava şartı arabuluculuk uygulanmaz (TKHK m. 73/A).
 

@@ -91,7 +91,8 @@
    "madde": "23",
    "alinti": [
     "teslim sırasında açıkça belli ise alıcı iki gün içinde durumu satıcıya ihbar etmelidir",
-    "teslim aldıktan sonra sekiz gün içinde"
+    "teslim aldıktan sonra sekiz gün içinde",
+    "223 üncü maddesinin ikinci fıkrası uygulanır"
    ]
   },
   {
@@ -100,7 +101,8 @@
    "madde": "231",
    "alinti": [
     "satılanın alıcıya devrinden başlayarak iki yıl geçmekle zamanaşımına uğrar",
-    "ağır kusurlu ise, iki yıllık zamanaşımı süresinden yararlanamaz"
+    "ağır kusurlu ise, iki yıllık zamanaşımı süresinden yararlanamaz",
+    "Satıcı daha uzun bir süre için üstlenmiş olmadıkça"
    ]
   },
   {
@@ -126,7 +128,8 @@
    "madde": "229",
    "alinti": [
     "ondan elde ettiği yararları ile birlikte satıcıya geri vermekle yükümlüdür",
-    "Ödemiş olduğu satış bedelinin, faiziyle birlikte geri verilmesi"
+    "Ödemiş olduğu satış bedelinin, faiziyle birlikte geri verilmesi",
+    "Ayıplı maldan doğan doğrudan zararının giderilmesi"
    ]
   },
   {
@@ -176,7 +179,21 @@
    "alinti": [
     "aksine bir düzenleme bulunmadıkça asliye hukuk mahkemesidir"
    ]
+  },
+  {
+   "iddia": "Aracı devreden alıcı yalnızca indirim isteyebilir",
+   "kanun": "TBK",
+   "madde": "228",
+   "alinti": [
+    "alıcı onu başkasına devretmişse",
+    "ancak değerindeki eksiklik karşılığının satış bedelinden indirilmesini isteyebilir"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-tuketici",
+  "tarih": "2026-12-27",
+  "ozet": "bfc494a47a86a8b3d68ef5c9c36605d040d180e90ee01d1a0e4b0d736de472a8"
+ }
 }

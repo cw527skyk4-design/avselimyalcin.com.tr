@@ -33,7 +33,7 @@ Tüketici, cayma süresi içinde ürünün mutat (alışılmış, olağan) kulla
 
 Satıcı adına sözleşme kurulmasına aracılık eden site, tüketicinin talep ve bildirimlerini iletebileceği ve takip edebileceği bir sistemi kurmak ve açık tutmak zorundadır (TKHK m. 48).
 
-Site bedeli satıcı adına tahsil ediyorsa, teslim ve cayma hakkına ilişkin yükümlülüklerden satıcıyla birlikte müteselsilen (her biri borcun tamamından) sorumludur. Kanun, ürün teslim edildikten sonra bedelin satıcıya aktarıldığı durumu bu sorumluluğun dışında tutar (TKHK m. 48).
+Site bedeli satıcı adına tahsil ediyorsa, teslim ve cayma hakkına ilişkin yükümlülüklerden satıcıyla birlikte müteselsilen (her biri borcun tamamından) sorumludur. Kanun iki durumu bu sorumluluğun dışında tutar: bedelin, ürün teslim edildikten sonra satıcıya aktarılması ve ayıplı mal haklarının kullanılması. Ayıplı mala ilişkin istisna iptal edilmiştir; iptal 2 Mart 2027'de yürürlüğe girer (TKHK m. 48).
 
 ## Ürün hiç gelmezse veya geç gelirse
 
@@ -45,4 +45,4 @@ Hayır. Cayma hakkı ile ayıplı mal hakları birbirinden ayrıdır. Ürün ay�
 
 ## Satıcı iadeyi kabul etmezse
 
-Uyuşmazlığın değeri kanundaki parasal sınırın altındaysa tüketici hakem heyetine başvurmak zorunludur. Sınır her yıl yeniden belirlenir (TKHK m. 68). Sınırın altında kalmayan uyuşmazlıklarda tüketici mahkemesi görevlidir (TKHK m. 73). Dava açmadan önce arabulucuya başvurmak gerekir (TKHK m. 73/A).
+Uyuşmazlığın değeri kanundaki parasal sınırın altındaysa tüketici hakem heyetine başvurmak zorunludur. Sınır her yıl yeniden belirlenir (TKHK m. 68). Sınırın altında kalmayan uyuşmazlıklarda tüketici mahkemesi görevlidir (TKHK m. 73). Kural olarak dava açmadan önce arabulucuya başvurmak gerekir (TKHK m. 73/A).

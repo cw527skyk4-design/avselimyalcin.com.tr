@@ -23,7 +23,7 @@ Buna karşılık alıcının iki yükümlülüğü vardır. Alıcı, aracı imk�
 
 Satıcı ağır kusurluysa bildirimin süresinde yapılmadığını ileri sürerek sorumluluktan kurtulamaz. Aynı kural, satıcılığı meslek edinmiş kişilerin bilmesi gereken ayıplar için de geçerlidir (TBK m. 225).
 
-Alıcı ve satıcının ikisi de tacirse ayıp için daha kısa bildirim süreleri vardır: teslimde açıkça belli olan ayıpta iki gün, diğer hâllerde inceleme ve bildirim için teslimden sonra sekiz gün (TTK m. 23).
+Alıcı ve satıcının ikisi de tacirse ayıp için daha kısa bildirim süreleri vardır: teslimde açıkça belli olan ayıpta iki gün, açıkça belli değilse inceleme ve bildirim için teslimden sonra sekiz gün. Bu incelemeyle ortaya çıkarılamayan ayıp, sonradan anlaşıldığında hemen bildirilir (TTK m. 23; TBK m. 223).
 
 ## İki durum arasındaki farklar
 
@@ -33,7 +33,7 @@ Alıcı ve satıcının ikisi de tacirse ayıp için daha kısa bildirim sürele
 | İspat | İlk altı ayda çıkan ayıp için satıcıda | Kanunun ayıp hükümlerinde benzer bir kabul yok |
 | Uyuşmazlık | Hakem heyeti veya tüketici mahkemesi | Genel mahkeme |
 
-İki yıllık süre, ayıp daha sonra ortaya çıksa bile devirden başlar. Satıcı ağır kusurluysa bu süreden yararlanamaz (TBK m. 231).
+İki yıllık süre, ayıp daha sonra ortaya çıksa bile devirden başlar. Satıcı daha uzun bir süre üstlenmişse o süre geçerlidir. Satıcı ağır kusurluysa bu süreden yararlanamaz (TBK m. 231).
 
 ## "Aracı bu hâliyle kabul ettim" kaydı ne anlama gelir?
 
@@ -45,7 +45,7 @@ Tüketici satışında da sözleşme sırasında bilinen veya bilinmesi beklenen
 
 Bireysel satışta alıcı dönme hakkını kullanır, fakat durum bunu haklı göstermezse hâkim onarıma veya bedelin indirilmesine karar verebilir. Araçtaki değer eksikliği satış bedeline çok yakınsa alıcı yalnızca dönme veya değişim isteyebilir (TBK m. 227).
 
-Dönme hâlinde alıcı aracı ve ondan elde ettiği yararları geri verir. Satıcı da ödenen bedeli faiziyle iade eder; yargılama giderlerini ve araç için yapılan giderleri de öder (TBK m. 229).
+Dönme hâlinde alıcı aracı ve ondan elde ettiği yararları geri verir. Satıcı da ödenen bedeli faiziyle iade eder; yargılama giderlerini ve araç için yapılan giderleri öder, ayıplı araçtan doğan doğrudan zararı da giderir (TBK m. 229). Alıcı aracı başkasına devretmişse artık dönemez; yalnızca bedelden indirim isteyebilir (TBK m. 228).
 
 ## Ayıp nasıl belgelenir?
 

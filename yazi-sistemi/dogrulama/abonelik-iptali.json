@@ -22,7 +22,8 @@
     "Süresi bir yıldan az olan belirli süreli abonelik sözleşmesinde",
     "daha ağır koşullar içeren bir yöntem belirleyemez",
     "mal veya hizmetten yararlanılmış olsa dahi, tüketiciden herhangi bir bedel talep edilemez",
-    "on beş gün içinde tüketici tarafından ödenmiş olan ücretin geri kalan kısmını kesinti yapmaksızın iade etmekle yükümlüdür"
+    "on beş gün içinde tüketici tarafından ödenmiş olan ücretin geri kalan kısmını kesinti yapmaksızın iade etmekle yükümlüdür",
+    "tüketici ile satıcı ve sağlayıcının hak ve yükümlülükleri ile diğer uygulama usul ve esasları yönetmelikle belirlenir"
    ]
   },
   {
@@ -85,5 +86,10 @@
    ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-tuketici",
+  "tarih": "2026-12-27",
+  "ozet": "2c321992f01910978c4ba93834af62ebe51b2b2e4f8cf1ddf41d54f2867e57e8"
+ }
 }

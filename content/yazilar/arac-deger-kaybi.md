@@ -5,11 +5,11 @@ kategori: Trafik
 kontrol: 2026-12-27
 ---
 
-Kazada zarar gören aracın değer kaybı, kusuru bulunan karşı tarafın zorunlu mali sorumluluk (trafik) sigortasından istenebilir. Dava açmadan önce sigorta şirketine yazılı başvuru yapmak gerekir (KTK m. 97). Talep, sürücüye ve aracın işletenine de yöneltilebilir (TBK m. 49; KTK m. 85, 88).
+Kazada zarar gören aracın değer kaybı, kusuru bulunan karşı tarafın zorunlu mali sorumluluk (trafik) sigortasından istenebilir (KTK m. 85, 91). Dava açmadan önce sigorta şirketine yazılı başvuru yapmak gerekir (KTK m. 97). Talep, sürücüye ve aracın işletenine de yöneltilebilir (TBK m. 49; KTK m. 85, 88).
 
 ## Değer kaybı nedir?
 
-Değer kaybı, onarılan aracın kazadan önceki değeri ile onarımdan sonraki değeri arasındaki farktır. Onarım bedelinden ayrı bir zarar kalemidir. Kusurlu ve hukuka aykırı bir fiille başkasına zarar veren, bu zararı gidermekle yükümlüdür (TBK m. 49).
+Kanun değer kaybını tanımlamaz. Bu yazıda, aracın kazadan önceki değeri ile onarımdan sonraki değeri arasındaki fark anlamında kullanılmıştır. Onarım bedeli bundan ayrıdır. Kusurlu ve hukuka aykırı bir fiille başkasına zarar veren, bu zararı gidermekle yükümlüdür (TBK m. 49).
 
 ## Kimler sorumludur?
 
@@ -26,6 +26,8 @@ Hak sahibinin kendi kusuruna denk gelen kısım trafik sigortasının kapsamı d
 ## Hangi durumlarda sigortadan istenemez?
 
 Kaza nedeniyle trafikten çekme veya hurdaya çıkarma işlemi görmüş araçların değer kaybı trafik sigortası kapsamında değildir. Kanun, kapsam dışı hâlleri sayarken değer kaybını yalnızca bu araçlar için anar. Aracın kullanılamamasından doğan gelir kaybı, kâr kaybı ve kira mahrumiyeti gibi dolaylı zararlar da kapsam dışındadır (KTK m. 92).
+
+Kazaya yol açan aracın işleteninin eşi, altsoyu, üstsoyu, evlatlık ilişkisiyle bağlı olduğu kişiler ve birlikte yaşadığı kardeşleri de mallarına gelen zararı bu sigortadan isteyemez (KTK m. 92).
 
 Bu istisnalar sigorta teminatıyla ilgilidir. Sigortanın karşılamadığı bir zararın sorumlu kişiden istenip istenemeyeceği, haksız fiil hükümlerine göre ayrıca değerlendirilir (KTK m. 90; TBK m. 49, 50).
 
@@ -49,7 +51,7 @@ Onarım, aracın hasarlı durumunu ortadan kaldırır. Delilin kaybolma ihtimali
 
 Dava, sigortacının şubesinin veya poliçeyi düzenleyen acentenin bulunduğu yerde ya da kazanın olduğu yerde açılabilir (KTK m. 110).
 
-Türk Ticaret Kanunu'nda öngörülen hususlardan doğan davalar ticari davadır ve asliye ticaret mahkemesinde görülür (TTK m. 4, 5). Konusu para olan ticari davalarda önce arabulucuya başvurmak zorunludur (TTK m. 5/A). Aksine düzenleme bulunmayan davalarda ise asliye hukuk mahkemesi görevlidir (HMK m. 2).
+Görevli mahkeme, davanın kime açıldığına göre değişebilir. Zarar görenin sigortacıya doğrudan başvurma hakkı Türk Ticaret Kanunu'nda düzenlenmiştir (TTK m. 1478). Bu Kanun'da öngörülen hususlardan doğan davalar ticari davadır ve kural olarak asliye ticaret mahkemesinde görülür (TTK m. 4, 5). Konusu para olan tazminat davası ticari davaysa önce arabulucuya başvurmak zorunludur (TTK m. 5/A). Haksız fiile dayanarak yalnızca sürücüye veya işletene açılan davada, aksine düzenleme yoksa asliye hukuk mahkemesi görevlidir (HMK m. 2).
 
 ## Sigortayla anlaşma imzalandıysa
 

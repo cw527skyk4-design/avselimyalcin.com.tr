@@ -30,7 +30,9 @@ Manevi tazminat, zorunlu trafik sigortasının kapsamı dışındadır (KTK m. 9
 
 ## Kimler sorumludur?
 
-Sürücü kendi kusurundan sorumludur (TBK m. 49). Aracın işleteni, kural olarak araç sahibi, aracın işletilmesinin yol açtığı ölüm, yaralanma ve eşya zararından sorumlu tutulur ve sürücünün kusurundan kendi kusuru gibi sorumludur (KTK m. 3, 85). Birden fazla sorumlu varsa zarar görene karşı müteselsilen, yani her biri tamamından sorumludur (KTK m. 88).
+Sürücü kendi kusurundan sorumludur (TBK m. 49). Aracın işleteni, kural olarak araç sahibi, aracın işletilmesinin yol açtığı ölüm, yaralanma ve eşya zararından sorumlu tutulur ve sürücünün kusurundan kendi kusuru gibi sorumludur (KTK m. 3, 85). Araç bir teşebbüsün unvanı altında veya onun kestiği biletle işletiliyorsa teşebbüs sahibi de birlikte sorumludur (KTK m. 85). Birden fazla sorumlu varsa zarar gören üçüncü kişiye karşı müteselsilen, yani her biri tamamından sorumludur (KTK m. 88).
+
+İşleten, kazanın mücbir sebepten veya zarar görenin ya da üçüncü bir kişinin ağır kusurundan ileri geldiğini ispat ederse sorumluluktan kurtulur. Bunun için kendisinin ve eylemlerinden sorumlu olduğu kişilerin kusuru bulunmamalı, araçtaki bir bozukluk da kazayı etkilememiş olmalıdır (KTK m. 86).
 
 İşletenlerin bu sorumluluğu karşılamak üzere sigorta yaptırması zorunludur (KTK m. 91). Sigorta, poliçedeki sınırlar içinde ödeme yapar.
 
@@ -45,7 +47,7 @@ Tablodaki istisnalar kanunda sayılmıştır (KTK m. 92).
 
 ## Tazminat hangi hâllerde azalır?
 
-İşleten, kazada zarar görenin de kusuru bulunduğunu ispat ederse hâkim tazminatı indirebilir (KTK m. 86). Zarar gören, zararın doğmasında veya artmasında etkili olmuşsa tazminat indirilebilir veya tamamen kaldırılabilir (TBK m. 52). Hak sahibinin kendi kusuruna denk gelen kısım trafik sigortasından istenemez (KTK m. 92).
+İşleten, kazada zarar görenin de kusuru bulunduğunu ispat ederse hâkim tazminatı indirebilir (KTK m. 86). Zarar gören, zararın doğmasında veya artmasında etkili olmuşsa tazminat indirilebilir veya tamamen kaldırılabilir (TBK m. 52). Hak sahibinin kendi kusuruna denk gelen kısım trafik sigortasından istenemez. Destekten yoksun kalanlar da ölenin kusuruna denk gelen kısmı bu sigortadan isteyemez (KTK m. 92).
 
 Hatır için karşılıksız taşınan yolcunun yaralanmasında veya ölümünde işletenin sorumluluğu genel hükümlere tabidir (KTK m. 87).
 
@@ -59,11 +61,11 @@ Dava, sigortacının şubesinin veya poliçeyi düzenleyen acentenin bulunduğu 
 
 Maddi tazminat için süre, zararın ve tazminat yükümlüsünün öğrenilmesinden başlayarak iki yıldır; her durumda kaza gününden başlayarak on yılda dolar (KTK m. 109). Manevi tazminat istemi de haksız fiil hükümlerindeki aynı uzunluktaki sürelere tabidir (KTK m. 90; TBK m. 72).
 
-Kaza aynı zamanda suç oluşturuyor ve ceza kanunu daha uzun bir süre öngörüyorsa o süre uygulanır (KTK m. 109; TBK m. 72). Taksirle yaralamada, hapis cezasının üst sınırı beş yılı aşmadığı için ceza zamanaşımı sekiz yıldır. Taksirle ölüme neden olmada bu süre on beş yıldır (TCK m. 66, 85, 89). Ceza zamanaşımı, suçun işlendiği günden işlemeye başlar (TCK m. 66).
+Kaza aynı zamanda suç oluşturuyor ve ceza kanunu daha uzun bir süre öngörüyorsa o süre uygulanır (KTK m. 109; TBK m. 72). Kural olarak ceza zamanaşımı taksirle yaralamada sekiz yıl, taksirle ölüme neden olmada on beş yıldır; süre, suç için öngörülen cezanın üst sınırına göre belirlenir (TCK m. 66, 85, 89). Ceza zamanaşımı, suçun işlendiği günden işlemeye başlar (TCK m. 66).
 
 ## Faiz nereden itibaren işler?
 
-Çalışma gücü kaybı ve destekten yoksun kalma tazminatı iki döneme ayrılır. Kazancın bilindiği döneme ait tutara olay tarihinden, bilinemediği döneme ait tutara karar tarihinden itibaren kanuni faiz işler (TBK m. 55).
+Çalışma gücü kaybı ve destekten yoksun kalma tazminatı iki döneme ayrılır. Kazancın bilindiği döneme ait tutara olay tarihinden, bilinemediği döneme ait tutara karar tarihinden itibaren kanuni faiz işler (TBK m. 55). Bu kural kanuna 2026 yılında eklenmiştir.
 
 ## Sigortayla imzalanan anlaşma bağlayıcı mı?
 

@@ -13,7 +13,8 @@
     "mal satışlarında bu süre her hâlükârda otuz günü geçemez",
     "Satıcı veya sağlayıcı adına bedel tahsil etmesi hâlinde",
     "malın mutat kullanımı sebebiyle meydana gelen değişiklik ve bozulmalardan sorumlu değildir",
-    "kapsam dışı sözleşmeler"
+    "kapsam dışı sözleşmeler",
+    "11 inci ve 15 inci maddelerde yer alan hakların kullanımı hariç olmak üzere"
    ]
   },
   {
@@ -81,7 +82,21 @@
     "Tüketici hakem heyetinin görevi kapsamında olan uyuşmazlıklar",
     "Tüketici hakem heyeti kararlarına yapılan itirazlar"
    ]
+  },
+  {
+   "iddia": "48/6-d'deki ayıplı mal istisnasının iptali (dipnot 14, resmî metinde bu maddenin sayfasında)",
+   "kanun": "TKHK",
+   "madde": "49",
+   "alinti": [
+    "yer alan “…ile 11 inci…” ibaresi iptal edilmiştir",
+    "(2/3/2027) yürürlüğe gireceği hüküm altına alınmıştır"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-tuketici",
+  "tarih": "2026-12-27",
+  "ozet": "f8e989f4b8730b0ca640c81a00f9c5f8949f2c88b9419323c25661b7d4484be7"
+ }
 }

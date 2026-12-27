@@ -44,7 +44,8 @@
    "madde": "85",
    "alinti": [
     "bir kimsenin ölümüne veya yaralanmasına yahut bir şeyin zarara uğramasına sebep olursa",
-    "aracın sürücüsünün veya aracın kullanılmasına katılan yardımcı kişilerin kusurundan kendi kusuru gibi sorumludur"
+    "aracın sürücüsünün veya aracın kullanılmasına katılan yardımcı kişilerin kusurundan kendi kusuru gibi sorumludur",
+    "bu teşebbüs tarafından kesilen biletle işletilmesi halinde"
    ]
   },
   {
@@ -64,7 +65,8 @@
     "Manevi tazminata ilişkin talepler",
     "Hak sahibinin kendi kusuruna denk gelen tazminat talepleri",
     "Gelir kaybı, kâr kaybı, iş durması ve kira mahrumiyeti gibi dolaylı zararlar",
-    "hurdaya çıkarılma işlemi görmüş araçların değer kaybı tazminatı talepleri"
+    "hurdaya çıkarılma işlemi görmüş araçların değer kaybı tazminatı talepleri",
+    "destek şahsının kusuruna denk gelen tazminat talepleri"
    ]
   },
   {
@@ -96,7 +98,8 @@
    "kanun": "KTK",
    "madde": "86",
    "alinti": [
-    "zarar görenin kusurunun bulunduğunu ispat ederse, hakim, durum ve şartlara göre tazminat miktarını indirebilir"
+    "zarar görenin kusurunun bulunduğunu ispat ederse, hakim, durum ve şartlara göre tazminat miktarını indirebilir",
+    "kazanın bir mücbir sebepten veya zarar görenin veya bir üçüncü kişinin ağır kusurundan ileri geldiğini ispat ederse sorumluluktan kurtulur"
    ]
   },
   {
@@ -168,7 +171,8 @@
    "alinti": [
     "Beş yıldan fazla ve yirmi yıldan az hapis cezasını gerektiren suçlarda onbeş yıl",
     "Beş yıldan fazla olmamak üzere hapis veya adlî para cezasını gerektiren suçlarda sekiz yıl",
-    "suçun işlendiği günden"
+    "suçun işlendiği günden",
+    "cezasının yukarı sınırı göz önünde bulundurulur"
    ]
   },
   {
@@ -193,7 +197,8 @@
    "kanun": "TBK",
    "madde": "55",
    "alinti": [
-    "olayın meydana geldiği tarihten; zarar görenin veya destekte bulunan kişinin kazancının bilinemediği döneme ilişkin hesaplanan tazminat miktarının toplamına ise karar tarihinden itibaren kanuni faiz işletilir"
+    "olayın meydana geldiği tarihten; zarar görenin veya destekte bulunan kişinin kazancının bilinemediği döneme ilişkin hesaplanan tazminat miktarının toplamına ise karar tarihinden itibaren kanuni faiz işletilir",
+    "(Ek fıkra:16/7/2026-7589/18 md.)"
    ]
   },
   {
@@ -215,5 +220,10 @@
    ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-tuketici",
+  "tarih": "2026-12-27",
+  "ozet": "045afde832833f1bae090ebf483c77c78e9cfed0dbb64620ac8b7c305807bddf"
+ }
 }

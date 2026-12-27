@@ -77,7 +77,8 @@
     "Manevi tazminata ilişkin talepler",
     "Hak sahibinin kendi kusuruna denk gelen tazminat talepleri",
     "Gelir kaybı, kâr kaybı, iş durması ve kira mahrumiyeti gibi dolaylı zararlar",
-    "hurdaya çıkarılma işlemi görmüş araçların değer kaybı tazminatı talepleri"
+    "hurdaya çıkarılma işlemi görmüş araçların değer kaybı tazminatı talepleri",
+    "eşinin, usul ve füruunun, kendisine evlat edinme ilişkisi ile bağlı olanların ve birlikte yaşadığı kardeşlerinin mallarına gelen zararlar"
    ]
   },
   {
@@ -176,5 +177,10 @@
    ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-tuketici",
+  "tarih": "2026-12-27",
+  "ozet": "4ca637a513bf61cf5e411ab13a41dbb7ce58642d086bb83d94df212e13f9532b"
+ }
 }

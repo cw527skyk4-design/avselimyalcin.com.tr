@@ -41,6 +41,10 @@ Belirli süreli abonelik sözleşmesine, sürenin sonunda sözleşmenin aynı s�
 
 Fesih bildiriminin hüküm ifade etmesinden itibaren on beş gün içinde şirket, ödenmiş ücretin geri kalan kısmını kesinti yapmadan iade eder (TKHK m. 52). Örneğin iki yıllık ücret peşin ödenmiş ve abonelik ilk yılın sonunda sona ermişse, kullanılmayan döneme düşen ücret bu kapsamdadır.
 
+## Taahhüt karşılığı verilen indirim geri istenebilir mi?
+
+Kanun, fesih için cezai şart istenemeyeceğini belirtir; belirli bir süre abone kalma sözüne karşılık yapılan indirimlerin geri istenip istenemeyeceğini açıkça düzenlemez. Tarafların hak ve yükümlülüklerine ilişkin ayrıntılar yönetmelikle belirlenir (TKHK m. 52).
+
 ## Abonelik yeni başladıysa cayma hakkı var mı?
 
 İnternet veya telefon gibi araçlarla, uzaktan kurulan sözleşmelerde tüketici on dört gün içinde gerekçe göstermeden cayabilir (TKHK m. 48). Aynı süre, iş yeri dışında kurulan sözleşmeler için de geçerlidir (TKHK m. 47). Bu kuralların kapsamı dışında kalan sözleşmeler yönetmelikle belirlenir (TKHK m. 47, 48).

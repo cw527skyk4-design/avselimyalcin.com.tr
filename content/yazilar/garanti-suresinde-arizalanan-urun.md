@@ -41,7 +41,7 @@ Bu durumlardan birinde tüketici değişim, bedelden indirim veya sözleşmeden 
 
 ## Arıza kullanıcıdan mı kaynaklanıyor?
 
-Satıcının veya servisin arızayı kullanıcıya bağlaması tartışmayı tek başına bitirmez. Teslimden itibaren altı ay içinde ortaya çıkan ayıbın teslimde var olduğu kabul edilir ve malın ayıplı olmadığını satıcı ispat eder. Malın veya ayıbın niteliğiyle bağdaşmıyorsa bu kabul uygulanmaz (TKHK m. 10).
+Bu tartışmada ispat yükü, arızanın ne zaman ortaya çıktığına göre değişir. Teslimden itibaren altı ay içinde ortaya çıkan ayıbın teslimde var olduğu kabul edilir ve malın ayıplı olmadığını satıcı ispat eder. Malın veya ayıbın niteliğiyle bağdaşmıyorsa bu kabul uygulanmaz. Altı aydan sonra ortaya çıkan ayıplar için kanun böyle bir kabul öngörmez (TKHK m. 10).
 
 ## Ek garanti alındıysa
 

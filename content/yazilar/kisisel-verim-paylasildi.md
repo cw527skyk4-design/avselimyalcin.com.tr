@@ -5,7 +5,7 @@ kategori: Kişisel Veriler
 kontrol: 2026-12-27
 ---
 
-Kişisel verisi izinsiz paylaşılan kişi, veriyi paylaşan kurum veya şirkete başvurabilir, sonuç alamazsa Kişisel Verileri Koruma Kuruluna şikâyette bulunabilir (KVKK m. 11, 13, 14). Veriyi hukuka aykırı olarak başkasına vermek veya yaymak ayrıca suçtur (TCK m. 136). Zarar için tazminat da istenebilir (KVKK m. 14; TBK m. 49, 58).
+Kişisel verisi izinsiz paylaşılan kişi, veriyi paylaşan veri sorumlusuna, örneğin bir kurum veya şirkete başvurabilir, sonuç alamazsa Kişisel Verileri Koruma Kuruluna şikâyette bulunabilir (KVKK m. 11, 13, 14). Veriyi hukuka aykırı olarak başkasına vermek veya yaymak ayrıca suçtur (TCK m. 136). Zarar için tazminat da istenebilir (KVKK m. 14; TBK m. 49, 58).
 
 ## Hangi bilgi kişisel veridir?
 
@@ -15,7 +15,7 @@ Kimliği belirli veya belirlenebilir bir gerçek kişiye ilişkin her türlü bi
 
 Hayır. Kural, kişisel verinin ilgili kişinin açık rızası olmadan aktarılamamasıdır (KVKK m. 8). Ancak kanunda açıkça öngörülmesi, bir sözleşmenin ifası için gerekli olması, hukuki yükümlülüğün yerine getirilmesi veya bir hakkın korunması için zorunlu olması gibi hâllerde rıza aranmaz (KVKK m. 5, 8).
 
-Kanunun hiç uygulanmadığı alanlar da vardır. Yargı makamlarının yargılama işlemleri bunlardandır. Kişinin yalnızca kendisi veya aynı konutta yaşayan aile fertleriyle ilgili faaliyetleri de kapsam dışıdır; ancak bunun için verinin üçüncü kişilere verilmemesi gerekir (KVKK m. 28).
+Kanunun hiç uygulanmadığı alanlar da vardır. Yargı makamlarının yargılama işlemleri bunlardandır. Kişinin yalnızca kendisi veya aynı konutta yaşayan aile fertleriyle ilgili faaliyetleri de kapsam dışıdır; ancak bunun için verinin üçüncü kişilere verilmemesi ve veri güvenliği yükümlülüklerine uyulması gerekir (KVKK m. 28).
 
 ## İlk adım: veri sorumlusuna başvuru
 
@@ -26,13 +26,13 @@ Veri sorumlusu, verinin hangi amaçla ve nasıl işleneceğini belirleyen kişi 
 - Şartları varsa silinmesi veya yok edilmesi ve bunun aktarılan kişilere bildirilmesi,
 - Kanuna aykırı işleme nedeniyle uğranılan zararın giderilmesi.
 
-Veri sorumlusu başvuruyu en kısa sürede ve en geç otuz gün içinde sonuçlandırır (KVKK m. 13).
+Veri sorumlusu başvuruyu en kısa sürede ve en geç otuz gün içinde, kural olarak ücretsiz sonuçlandırır (KVKK m. 13).
 
 ## İkinci adım: Kurula şikâyet
 
 Başvuru reddedilir, cevap yetersiz bulunur veya süresinde cevap verilmezse Kurula şikâyet yolu açılır. Şikâyet, cevabın öğrenildiği tarihten itibaren otuz gün ve her hâlde başvuru tarihinden itibaren altmış gün içinde yapılır. Veri sorumlusuna başvurmadan doğrudan şikâyet edilemez (KVKK m. 14).
 
-Kurul ihlal tespit ederse hukuka aykırılığın giderilmesine karar verir. Bu karar tebliğden itibaren en geç otuz gün içinde yerine getirilir. Telafisi güç zarar doğması ve açık hukuka aykırılık hâlinde Kurul, veri işlenmesini durdurabilir. Şikâyet tarihinden itibaren altmış gün içinde cevap verilmezse talep reddedilmiş sayılır (KVKK m. 15).
+Kurul ihlal tespit ederse hukuka aykırılığın giderilmesine karar verir. Bu karar tebliğden itibaren en geç otuz gün içinde yerine getirilir. Telafisi güç veya imkânsız zarar doğması ve açık hukuka aykırılık hâlinde Kurul, veri işlenmesini durdurabilir. Şikâyet tarihinden itibaren altmış gün içinde cevap verilmezse talep reddedilmiş sayılır (KVKK m. 15).
 
 ## Veriler bir sızıntıyla ele geçirildiyse
 
@@ -42,13 +42,13 @@ Kurul ihlal tespit ederse hukuka aykırılığın giderilmesine karar verir. Bu 
 
 Kişisel veriyi hukuka aykırı olarak başkasına veren, yayan veya ele geçiren kişi iki yıldan dört yıla kadar hapis cezasıyla cezalandırılır (TCK m. 136). Bu suçun soruşturulması şikâyete bağlı değildir (TCK m. 139).
 
-Paylaşılan şey kişinin özel hayatına ilişkin görüntü veya ses ise ceza iki yıldan beş yıla kadar hapistir (TCK m. 134). Bu suç şikâyete bağlıdır (TCK m. 139). Şikâyet, fiilin ve failin öğrenildiği günden başlayarak altı ay içinde yapılır (TCK m. 73).
+Paylaşılan şey kişinin özel hayatına ilişkin görüntü veya ses ise ve hukuka aykırı olarak ifşa edilmişse ceza iki yıldan beş yıla kadar hapistir (TCK m. 134). Bu suç şikâyete bağlıdır (TCK m. 139). Şikâyet, fiilin ve failin öğrenildiği günden başlayarak altı ay içinde yapılır (TCK m. 73).
 
 İhbar veya şikâyet Cumhuriyet başsavcılığına veya kolluğa, yazılı ya da tutanağa geçirilmek üzere sözlü olarak yapılabilir (CMK m. 158).
 
 ## Mahkemeden ne istenebilir?
 
-Kişilik hakkına saldırılan kişi, süren saldırıya son verilmesini, saldırı tehlikesinin önlenmesini ve etkisi devam eden saldırının hukuka aykırılığının tespitini isteyebilir (TMK m. 24, 25). Maddi zarar ve manevi tazminat da istenebilir (TMK m. 25; TBK m. 49, 58).
+Kişilik hakkına saldırılan kişi, süren saldırıya son verilmesini, saldırı tehlikesinin önlenmesini ve etkisi devam eden saldırının hukuka aykırılığının tespitini isteyebilir (TMK m. 24, 25). Maddi ve manevi tazminat da istenebilir (TMK m. 25; TBK m. 49, 58).
 
 Tazminat isteminde süre, zararın ve sorumlunun öğrenilmesinden başlayarak iki yıl, her hâlde fiilden başlayarak on yıldır. Fiil suç oluşturuyor ve ceza kanununda daha uzun bir zamanaşımı öngörülüyorsa o süre uygulanır (TBK m. 72).
 
