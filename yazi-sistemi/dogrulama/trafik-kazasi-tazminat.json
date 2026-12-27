@@ -1,0 +1,219 @@
+{
+ "yazan": "yaz-tuketici",
+ "iddialar": [
+  {
+   "iddia": "Bedensel zararlar",
+   "kanun": "TBK",
+   "madde": "54",
+   "alinti": [
+    "Tedavi giderleri",
+    "Çalışma gücünün azalmasından ya da yitirilmesinden doğan kayıplar",
+    "Ekonomik geleceğin sarsılmasından doğan kayıplar"
+   ]
+  },
+  {
+   "iddia": "Manevi tazminat; yakınların hakkı",
+   "kanun": "TBK",
+   "madde": "56",
+   "alinti": [
+    "zarar görene uygun bir miktar paranın manevi tazminat olarak ödenmesine karar verebilir",
+    "Ağır bedensel zarar veya ölüm hâlinde, zarar görenin veya ölenin yakınlarına da"
+   ]
+  },
+  {
+   "iddia": "Ölüm hâlindeki zararlar",
+   "kanun": "TBK",
+   "madde": "53",
+   "alinti": [
+    "Cenaze giderleri",
+    "Ölüm hemen gerçekleşmemişse tedavi giderleri",
+    "Ölenin desteğinden yoksun kalan kişilerin bu sebeple uğradıkları kayıplar"
+   ]
+  },
+  {
+   "iddia": "Kusurlu ve hukuka aykırı fiille verilen zarar giderilir",
+   "kanun": "TBK",
+   "madde": "49",
+   "alinti": [
+    "Kusurlu ve hukuka aykırı bir fiille başkasına zarar veren, bu zararı gidermekle yükümlüdür"
+   ]
+  },
+  {
+   "iddia": "İşletenin sorumluluğu ve sürücünün kusuru",
+   "kanun": "KTK",
+   "madde": "85",
+   "alinti": [
+    "bir kimsenin ölümüne veya yaralanmasına yahut bir şeyin zarara uğramasına sebep olursa",
+    "aracın sürücüsünün veya aracın kullanılmasına katılan yardımcı kişilerin kusurundan kendi kusuru gibi sorumludur"
+   ]
+  },
+  {
+   "iddia": "Sağlık hizmet bedellerini SGK karşılar",
+   "kanun": "KTK",
+   "madde": "98",
+   "alinti": [
+    "sosyal güvencesi olup olmadığına bakılmaksızın genel sağlık sigortalısı sayılanlar için belirlenen",
+    "Sosyal Güvenlik Kurumu tarafından karşılanır"
+   ]
+  },
+  {
+   "iddia": "Sigorta kapsamı dışındaki talepler",
+   "kanun": "KTK",
+   "madde": "92",
+   "alinti": [
+    "Manevi tazminata ilişkin talepler",
+    "Hak sahibinin kendi kusuruna denk gelen tazminat talepleri",
+    "Gelir kaybı, kâr kaybı, iş durması ve kira mahrumiyeti gibi dolaylı zararlar",
+    "hurdaya çıkarılma işlemi görmüş araçların değer kaybı tazminatı talepleri"
+   ]
+  },
+  {
+   "iddia": "İşletenin tanımı",
+   "kanun": "KTK",
+   "madde": "3",
+   "alinti": [
+    "aracın uzun süreli kiralama, ariyet veya rehni gibi hallerde kiracı, ariyet veya rehin alan kişidir"
+   ]
+  },
+  {
+   "iddia": "Birden fazla sorumlu müteselsilen sorumludur",
+   "kanun": "KTK",
+   "madde": "88",
+   "alinti": [
+    "birden fazla kişi tazminatla yükümlü bulunuyorsa, bunlar müteselsil olarak"
+   ]
+  },
+  {
+   "iddia": "Zorunlu mali sorumluluk sigortası",
+   "kanun": "KTK",
+   "madde": "91",
+   "alinti": [
+    "sorumluluklarının karşılanmasını sağlamak üzere mali sorumluluk sigortası yaptırmaları zorunludur"
+   ]
+  },
+  {
+   "iddia": "Zarar görenin kusurunda indirim",
+   "kanun": "KTK",
+   "madde": "86",
+   "alinti": [
+    "zarar görenin kusurunun bulunduğunu ispat ederse, hakim, durum ve şartlara göre tazminat miktarını indirebilir"
+   ]
+  },
+  {
+   "iddia": "Zarar görenin etkisiyle tazminatta indirim",
+   "kanun": "TBK",
+   "madde": "52",
+   "alinti": [
+    "hâkim, tazminatı indirebilir veya tamamen kaldırabilir"
+   ]
+  },
+  {
+   "iddia": "Hatır taşımasında genel hükümler",
+   "kanun": "KTK",
+   "madde": "87",
+   "alinti": [
+    "hatır için karşılıksız taşınmakta ise",
+    "genel hükümlere tabidir"
+   ]
+  },
+  {
+   "iddia": "Sigortaya yazılı başvuru, 15 gün, dava veya tahkim",
+   "kanun": "KTK",
+   "madde": "97",
+   "alinti": [
+    "dava yoluna gitmeden önce ilgili sigorta kuruluşuna yazılı başvuruda bulunması gerekir",
+    "en geç 15 gün içinde başvuruyu yazılı olarak cevaplamaması",
+    "5684 sayılı Kanun çerçevesinde tahkime başvurabilir"
+   ]
+  },
+  {
+   "iddia": "Davanın açılabileceği yerler",
+   "kanun": "KTK",
+   "madde": "110",
+   "alinti": [
+    "sigortacının şubesinin veya sigorta sözleşmesini yapan acentenin bulunduğu yer",
+    "kazanın vuku bulduğu yer mahkemesinde de açılabilir"
+   ]
+  },
+  {
+   "iddia": "İki ve on yıllık zamanaşımı; daha uzun ceza zamanaşımı",
+   "kanun": "KTK",
+   "madde": "109",
+   "alinti": [
+    "öğrendiği tarihten başlayarak iki yıl ve herhalde, kaza gününden başlayarak on yıl içinde zamanaşımına uğrar",
+    "bu süre, maddi tazminat talepleri için de geçerlidir"
+   ]
+  },
+  {
+   "iddia": "Kanunda düzenlenmeyen hususlarda haksız fiil hükümleri",
+   "kanun": "KTK",
+   "madde": "90",
+   "alinti": [
+    "Türk Borçlar Kanununun haksız fiillere ilişkin hükümleri uygulanır"
+   ]
+  },
+  {
+   "iddia": "Haksız fiilde iki ve on yıllık süre; daha uzun ceza zamanaşımı",
+   "kanun": "TBK",
+   "madde": "72",
+   "alinti": [
+    "öğrendiği tarihten başlayarak iki yılın ve her hâlde fiilin işlendiği tarihten başlayarak on yılın",
+    "bu zamanaşımı uygulanır"
+   ]
+  },
+  {
+   "iddia": "Sekiz ve on beş yıllık dava zamanaşımı; başlangıç",
+   "kanun": "TCK",
+   "madde": "66",
+   "alinti": [
+    "Beş yıldan fazla ve yirmi yıldan az hapis cezasını gerektiren suçlarda onbeş yıl",
+    "Beş yıldan fazla olmamak üzere hapis veya adlî para cezasını gerektiren suçlarda sekiz yıl",
+    "suçun işlendiği günden"
+   ]
+  },
+  {
+   "iddia": "Taksirle ölüme neden olmada ceza",
+   "kanun": "TCK",
+   "madde": "85",
+   "alinti": [
+    "iki yıldan altı yıla kadar hapis cezası ile cezalandırılır"
+   ]
+  },
+  {
+   "iddia": "Taksirle yaralamada ceza",
+   "kanun": "TCK",
+   "madde": "89",
+   "alinti": [
+    "dört aydan iki yıla kadar hapis veya adlî para cezası",
+    "dokuz aydan beş yıla kadar hapis cezasına hükmolunur"
+   ]
+  },
+  {
+   "iddia": "Kazancın bilindiği ve bilinemediği dönem için faiz başlangıcı",
+   "kanun": "TBK",
+   "madde": "55",
+   "alinti": [
+    "olayın meydana geldiği tarihten; zarar görenin veya destekte bulunan kişinin kazancının bilinemediği döneme ilişkin hesaplanan tazminat miktarının toplamına ise karar tarihinden itibaren kanuni faiz işletilir"
+   ]
+  },
+  {
+   "iddia": "Sorumluluğu daraltan anlaşma geçersiz; yetersiz anlaşma iki yılda iptal edilebilir",
+   "kanun": "KTK",
+   "madde": "111",
+   "alinti": [
+    "sorumluluğu kaldıran veya daraltan anlaşmalar geçersizdir",
+    "yapıldıkları tarihten başlayarak iki yıl içinde iptal edilebilir"
+   ]
+  },
+  {
+   "iddia": "Beraat kararı hukuk hâkimini bağlamaz",
+   "kanun": "TBK",
+   "madde": "74",
+   "alinti": [
+    "ceza hâkimi tarafından verilen beraat kararıyla da bağlı değildir",
+    "ceza hâkiminin kusurun değerlendirilmesine ve zararın belirlenmesine ilişkin kararı da, hukuk hâkimini bağlamaz"
+   ]
+  }
+ ],
+ "kararlar": []
+}

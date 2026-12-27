@@ -1,0 +1,182 @@
+{
+ "yazan": "yaz-tuketici",
+ "iddialar": [
+  {
+   "iddia": "Tüketici, satıcı, tüketici işlemi ve kalıcı veri saklayıcısı tanımları",
+   "kanun": "TKHK",
+   "madde": "3",
+   "alinti": [
+    "Ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel",
+    "ticari veya mesleki amaçlarla tüketiciye mal sunan",
+    "eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi",
+    "kısa mesaj, elektronik posta, internet, disk"
+   ]
+  },
+  {
+   "iddia": "Seçimlik haklar, sınırları, muhataplar, süre ve masraflar",
+   "kanun": "TKHK",
+   "madde": "11",
+   "alinti": [
+    "seçimlik haklarından birini kullanabilir. Satıcı, tüketicinin tercih ettiği bu talebi yerine getirmekle yükümlüdür",
+    "Aşırı bir masraf gerektirmediği takdirde, bütün masrafları satıcıya ait olmak üzere satılanın ücretsiz onarılmasını isteme",
+    "satıcı, üretici ve ithalatçı müteselsilen sorumludur",
+    "orantısız güçlükleri beraberinde getirecek olması hâlinde",
+    "azami otuz iş günü, konut ve tatil amaçlı taşınmazlarda ise altmış iş günü içinde",
+    "yönetmelikte belirlenen azami tamir süresi içinde yerine getirilir",
+    "derhâl tüketiciye iade edilir"
+   ]
+  },
+  {
+   "iddia": "Satıcının ayıptan sorumluluğu; bilmese bile sorumlu",
+   "kanun": "TBK",
+   "madde": "219",
+   "alinti": [
+    "bildirdiği niteliklerin satılanda bulunmaması sebebiyle sorumlu",
+    "Satıcı, bu ayıpların varlığını bilmese bile onlardan sorumludur"
+   ]
+  },
+  {
+   "iddia": "Alıcının seçimlik hakları ve hâkimin yetkisi",
+   "kanun": "TBK",
+   "madde": "227",
+   "alinti": [
+    "Satılanı geri vermeye hazır olduğunu bildirerek sözleşmeden dönme",
+    "hâkim, satılanın onarılmasına veya satış bedelinin indirilmesine karar verebilir",
+    "Satılanın değerindeki eksiklik satış bedeline çok yakın ise"
+   ]
+  },
+  {
+   "iddia": "Altı ay içinde çıkan ayıpta ispat yükü satıcıda; bilinen ayıp",
+   "kanun": "TKHK",
+   "madde": "10",
+   "alinti": [
+    "Teslim tarihinden itibaren altı ay içinde ortaya çıkan ayıpların, teslim tarihinde var olduğu kabul edilir",
+    "Bu karine, malın veya ayıbın niteliği ile bağdaşmıyor ise uygulanmaz",
+    "ayıptan haberdar olduğu veya haberdar olmasının kendisinden beklendiği hâllerde, sözleşmeye aykırılık söz konusu olmaz"
+   ]
+  },
+  {
+   "iddia": "İki yıl, konutta beş yıl; ikinci elde en az bir yıl; hile ve ağır kusur",
+   "kanun": "TKHK",
+   "madde": "12",
+   "alinti": [
+    "malın tüketiciye teslim tarihinden itibaren iki yıllık zamanaşımına tabidir",
+    "taşınmazın teslim tarihinden itibaren beş yıldır",
+    "satıcının ayıplı maldan sorumluluğu bir yıldan, konut veya tatil amaçlı taşınmaz mallarda ise üç yıldan az olamaz",
+    "ağır kusur ya da hile ile gizlenmişse zamanaşımı hükümleri uygulanmaz"
+   ]
+  },
+  {
+   "iddia": "Gözden geçirme ve bildirim",
+   "kanun": "TBK",
+   "madde": "223",
+   "alinti": [
+    "imkân bulunur bulunmaz gözden geçirmek",
+    "bunu uygun bir süre içinde ona bildirmek zorundadır",
+    "hemen satıcıya bildirilmelidir; bildirilmezse satılan bu ayıpla birlikte kabul edilmiş sayılır"
+   ]
+  },
+  {
+   "iddia": "Ağır kusurlu ve meslekten satıcı bildirim eksikliğine dayanamaz",
+   "kanun": "TBK",
+   "madde": "225",
+   "alinti": [
+    "süresinde bildirilmemiş olduğunu ileri sürerek sorumluluktan kısmen de olsa kurtulamaz",
+    "Satıcılığı meslek edinmiş kişilerin bilmesi gereken ayıplar bakımından da aynı hüküm geçerlidir"
+   ]
+  },
+  {
+   "iddia": "Tacirler arası satışta iki ve sekiz günlük süre",
+   "kanun": "TTK",
+   "madde": "23",
+   "alinti": [
+    "teslim sırasında açıkça belli ise alıcı iki gün içinde durumu satıcıya ihbar etmelidir",
+    "teslim aldıktan sonra sekiz gün içinde"
+   ]
+  },
+  {
+   "iddia": "Devirden başlayarak iki yıl; ağır kusur",
+   "kanun": "TBK",
+   "madde": "231",
+   "alinti": [
+    "satılanın alıcıya devrinden başlayarak iki yıl geçmekle zamanaşımına uğrar",
+    "ağır kusurlu ise, iki yıllık zamanaşımı süresinden yararlanamaz"
+   ]
+  },
+  {
+   "iddia": "Alıcının bildiği ve görebileceği ayıplar",
+   "kanun": "TBK",
+   "madde": "222",
+   "alinti": [
+    "alıcı tarafından bilinen ayıplardan sorumlu değildir",
+    "böyle bir ayıbın bulunmadığını ayrıca üstlenmişse sorumlu olur"
+   ]
+  },
+  {
+   "iddia": "Ağır kusurda sorumsuzluk anlaşması geçersiz",
+   "kanun": "TBK",
+   "madde": "221",
+   "alinti": [
+    "sorumluluğunu kaldıran veya sınırlayan her anlaşma kesin olarak hükümsüzdür"
+   ]
+  },
+  {
+   "iddia": "Dönmenin sonuçları",
+   "kanun": "TBK",
+   "madde": "229",
+   "alinti": [
+    "ondan elde ettiği yararları ile birlikte satıcıya geri vermekle yükümlüdür",
+    "Ödemiş olduğu satış bedelinin, faiziyle birlikte geri verilmesi"
+   ]
+  },
+  {
+   "iddia": "Delil tespiti",
+   "kanun": "HMK",
+   "madde": "400",
+   "alinti": [
+    "ileride açacağı davada ileri süreceği bir vakıanın tespiti amacıyla",
+    "bilirkişi incelemesi yaptırılması",
+    "kaybolacağı yahut ileri sürülmesinin önemli ölçüde zorlaşacağı ihtimal dâhilinde bulunuyorsa"
+   ]
+  },
+  {
+   "iddia": "Parasal sınırın altında heyete başvuru zorunlu; sınır her yıl artırılır; başvuru yeri",
+   "kanun": "TKHK",
+   "madde": "68",
+   "alinti": [
+    "uyuşmazlıklarda tüketici hakem heyetlerine başvuru zorunludur",
+    "uyuşmazlıklar için tüketici hakem heyetlerine başvuru yapılamaz",
+    "her takvim yılı başından itibaren geçerli",
+    "tüketicinin yerleşim yerinin bulunduğu veya tüketici işleminin yapıldığı yerdeki tüketici hakem heyetine yapılabilir"
+   ]
+  },
+  {
+   "iddia": "Tüketici mahkemesi görevli; tüketicinin yerleşim yerinde de dava açılır",
+   "kanun": "TKHK",
+   "madde": "73",
+   "alinti": [
+    "uyuşmazlıklara ilişkin davalarda tüketici mahkemeleri görevlidir",
+    "tüketicinin yerleşim yerinin bulunduğu yerdeki tüketici mahkemesinde de açılabilir"
+   ]
+  },
+  {
+   "iddia": "Tüketici davalarında arabuluculuk dava şartı ve istisnaları",
+   "kanun": "TKHK",
+   "madde": "73/A",
+   "alinti": [
+    "dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır",
+    "Tüketici hakem heyetinin görevi kapsamında olan uyuşmazlıklar",
+    "Tüketici hakem heyeti kararlarına yapılan itirazlar"
+   ]
+  },
+  {
+   "iddia": "Asliye hukuk mahkemesinin genel görevi",
+   "kanun": "HMK",
+   "madde": "2",
+   "alinti": [
+    "aksine bir düzenleme bulunmadıkça asliye hukuk mahkemesidir"
+   ]
+  }
+ ],
+ "kararlar": []
+}

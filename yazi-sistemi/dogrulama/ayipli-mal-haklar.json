@@ -1,0 +1,100 @@
+{
+ "yazan": "yaz-tuketici",
+ "iddialar": [
+  {
+   "iddia": "Seçimlik haklar, sınırları, muhataplar, süre ve masraflar",
+   "kanun": "TKHK",
+   "madde": "11",
+   "alinti": [
+    "seçimlik haklarından birini kullanabilir. Satıcı, tüketicinin tercih ettiği bu talebi yerine getirmekle yükümlüdür",
+    "Aşırı bir masraf gerektirmediği takdirde, bütün masrafları satıcıya ait olmak üzere satılanın ücretsiz onarılmasını isteme",
+    "satıcı, üretici ve ithalatçı müteselsilen sorumludur",
+    "orantısız güçlükleri beraberinde getirecek olması hâlinde",
+    "azami otuz iş günü, konut ve tatil amaçlı taşınmazlarda ise altmış iş günü içinde",
+    "yönetmelikte belirlenen azami tamir süresi içinde yerine getirilir",
+    "derhâl tüketiciye iade edilir"
+   ]
+  },
+  {
+   "iddia": "Ayıplı malın tanımı",
+   "kanun": "TKHK",
+   "madde": "8",
+   "alinti": [
+    "tüketiciye teslimi anında, taraflarca kararlaştırılmış olan örnek ya da modele uygun olmaması ya da objektif olarak sahip olması gereken özellikleri taşımaması",
+    "reklam ve ilanlarında yer alan özelliklerinden bir veya birden fazlasını taşımayan",
+    "tüketicinin makul olarak beklediği faydaları azaltan veya ortadan kaldıran"
+   ]
+  },
+  {
+   "iddia": "Satıcının kendisinden kaynaklanmayan reklamla bağlı olmadığı hâller",
+   "kanun": "TKHK",
+   "madde": "9",
+   "alinti": [
+    "kendisinden kaynaklanmayan reklam yoluyla yapılan açıklamalardan haberdar olmadığını ve haberdar olmasının da kendisinden beklenemeyeceğini"
+   ]
+  },
+  {
+   "iddia": "Altı ay içinde çıkan ayıpta ispat yükü satıcıda; bilinen ayıp",
+   "kanun": "TKHK",
+   "madde": "10",
+   "alinti": [
+    "Teslim tarihinden itibaren altı ay içinde ortaya çıkan ayıpların, teslim tarihinde var olduğu kabul edilir",
+    "Bu karine, malın veya ayıbın niteliği ile bağdaşmıyor ise uygulanmaz",
+    "ayıptan haberdar olduğu veya haberdar olmasının kendisinden beklendiği hâllerde, sözleşmeye aykırılık söz konusu olmaz"
+   ]
+  },
+  {
+   "iddia": "İki yıl, konutta beş yıl; ikinci elde en az bir yıl; hile ve ağır kusur",
+   "kanun": "TKHK",
+   "madde": "12",
+   "alinti": [
+    "malın tüketiciye teslim tarihinden itibaren iki yıllık zamanaşımına tabidir",
+    "taşınmazın teslim tarihinden itibaren beş yıldır",
+    "satıcının ayıplı maldan sorumluluğu bir yıldan, konut veya tatil amaçlı taşınmaz mallarda ise üç yıldan az olamaz",
+    "ağır kusur ya da hile ile gizlenmişse zamanaşımı hükümleri uygulanmaz"
+   ]
+  },
+  {
+   "iddia": "Bağlı kredinin tanımı, caymanın krediye etkisi ve kredi verenin sorumluluğu",
+   "kanun": "TKHK",
+   "madde": "30",
+   "alinti": [
+    "bu iki sözleşmenin objektif açıdan ekonomik birlik oluşturduğu",
+    "cayma süresi içinde ayrıca kredi verene de yöneltilmesi hâlinde",
+    "kullanılan kredi miktarı ile sınırlı olmak üzere bir yıldır",
+    "krediler bağlı kredi sayılmaz"
+   ]
+  },
+  {
+   "iddia": "Parasal sınırın altında heyete başvuru zorunlu; sınır her yıl artırılır; başvuru yeri",
+   "kanun": "TKHK",
+   "madde": "68",
+   "alinti": [
+    "uyuşmazlıklarda tüketici hakem heyetlerine başvuru zorunludur",
+    "uyuşmazlıklar için tüketici hakem heyetlerine başvuru yapılamaz",
+    "her takvim yılı başından itibaren geçerli",
+    "tüketicinin yerleşim yerinin bulunduğu veya tüketici işleminin yapıldığı yerdeki tüketici hakem heyetine yapılabilir"
+   ]
+  },
+  {
+   "iddia": "Tüketici mahkemesi görevli; tüketicinin yerleşim yerinde de dava açılır",
+   "kanun": "TKHK",
+   "madde": "73",
+   "alinti": [
+    "uyuşmazlıklara ilişkin davalarda tüketici mahkemeleri görevlidir",
+    "tüketicinin yerleşim yerinin bulunduğu yerdeki tüketici mahkemesinde de açılabilir"
+   ]
+  },
+  {
+   "iddia": "Tüketici davalarında arabuluculuk dava şartı ve istisnaları",
+   "kanun": "TKHK",
+   "madde": "73/A",
+   "alinti": [
+    "dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır",
+    "Tüketici hakem heyetinin görevi kapsamında olan uyuşmazlıklar",
+    "Tüketici hakem heyeti kararlarına yapılan itirazlar"
+   ]
+  }
+ ],
+ "kararlar": []
+}

@@ -1,0 +1,180 @@
+{
+ "yazan": "yaz-tuketici",
+ "iddialar": [
+  {
+   "iddia": "Sigortaya yazılı başvuru, 15 gün, dava veya tahkim",
+   "kanun": "KTK",
+   "madde": "97",
+   "alinti": [
+    "dava yoluna gitmeden önce ilgili sigorta kuruluşuna yazılı başvuruda bulunması gerekir",
+    "en geç 15 gün içinde başvuruyu yazılı olarak cevaplamaması",
+    "5684 sayılı Kanun çerçevesinde tahkime başvurabilir"
+   ]
+  },
+  {
+   "iddia": "Kusurlu ve hukuka aykırı fiille verilen zarar giderilir",
+   "kanun": "TBK",
+   "madde": "49",
+   "alinti": [
+    "Kusurlu ve hukuka aykırı bir fiille başkasına zarar veren, bu zararı gidermekle yükümlüdür"
+   ]
+  },
+  {
+   "iddia": "İşletenin sorumluluğu ve sürücünün kusuru",
+   "kanun": "KTK",
+   "madde": "85",
+   "alinti": [
+    "bir kimsenin ölümüne veya yaralanmasına yahut bir şeyin zarara uğramasına sebep olursa",
+    "aracın sürücüsünün veya aracın kullanılmasına katılan yardımcı kişilerin kusurundan kendi kusuru gibi sorumludur"
+   ]
+  },
+  {
+   "iddia": "Birden fazla sorumlu müteselsilen sorumludur",
+   "kanun": "KTK",
+   "madde": "88",
+   "alinti": [
+    "birden fazla kişi tazminatla yükümlü bulunuyorsa, bunlar müteselsil olarak"
+   ]
+  },
+  {
+   "iddia": "İşletenin tanımı",
+   "kanun": "KTK",
+   "madde": "3",
+   "alinti": [
+    "aracın uzun süreli kiralama, ariyet veya rehni gibi hallerde kiracı, ariyet veya rehin alan kişidir"
+   ]
+  },
+  {
+   "iddia": "Zorunlu mali sorumluluk sigortası",
+   "kanun": "KTK",
+   "madde": "91",
+   "alinti": [
+    "sorumluluklarının karşılanmasını sağlamak üzere mali sorumluluk sigortası yaptırmaları zorunludur"
+   ]
+  },
+  {
+   "iddia": "Zarar görenin sigortacıya doğrudan istemi",
+   "kanun": "TTK",
+   "madde": "1478",
+   "alinti": [
+    "sigorta bedeline kadar olan kısmının tazminini",
+    "doğrudan sigortacıdan isteyebilir"
+   ]
+  },
+  {
+   "iddia": "İşletenler arasında eşya zararında ispat",
+   "kanun": "KTK",
+   "madde": "89",
+   "alinti": [
+    "zarar verene ait araçtaki bir bozukluk yüzünden zararın vuku bulduğunu ispat etmesi halinde"
+   ]
+  },
+  {
+   "iddia": "Sigorta kapsamı dışındaki talepler",
+   "kanun": "KTK",
+   "madde": "92",
+   "alinti": [
+    "Manevi tazminata ilişkin talepler",
+    "Hak sahibinin kendi kusuruna denk gelen tazminat talepleri",
+    "Gelir kaybı, kâr kaybı, iş durması ve kira mahrumiyeti gibi dolaylı zararlar",
+    "hurdaya çıkarılma işlemi görmüş araçların değer kaybı tazminatı talepleri"
+   ]
+  },
+  {
+   "iddia": "Kanunda düzenlenmeyen hususlarda haksız fiil hükümleri",
+   "kanun": "KTK",
+   "madde": "90",
+   "alinti": [
+    "Türk Borçlar Kanununun haksız fiillere ilişkin hükümleri uygulanır"
+   ]
+  },
+  {
+   "iddia": "Zararın ve kusurun ispatı; miktarın hâkimce belirlenmesi",
+   "kanun": "TBK",
+   "madde": "50",
+   "alinti": [
+    "zararını ve zarar verenin kusurunu ispat yükü altındadır",
+    "zararın miktarını hakkaniyete uygun olarak belirler"
+   ]
+  },
+  {
+   "iddia": "Belgelerin iletilmesinden itibaren sekiz iş günü",
+   "kanun": "KTK",
+   "madde": "99",
+   "alinti": [
+    "tarihten itibaren sekiz iş günü içinde zorunlu mali sorumluluk sigortası sınırları içinde kalan miktarları hak sahibine ödemek zorundadırlar"
+   ]
+  },
+  {
+   "iddia": "İki ve on yıllık zamanaşımı; daha uzun ceza zamanaşımı",
+   "kanun": "KTK",
+   "madde": "109",
+   "alinti": [
+    "öğrendiği tarihten başlayarak iki yıl ve herhalde, kaza gününden başlayarak on yıl içinde zamanaşımına uğrar",
+    "bu süre, maddi tazminat talepleri için de geçerlidir"
+   ]
+  },
+  {
+   "iddia": "Delil tespiti",
+   "kanun": "HMK",
+   "madde": "400",
+   "alinti": [
+    "ileride açacağı davada ileri süreceği bir vakıanın tespiti amacıyla",
+    "bilirkişi incelemesi yaptırılması",
+    "kaybolacağı yahut ileri sürülmesinin önemli ölçüde zorlaşacağı ihtimal dâhilinde bulunuyorsa"
+   ]
+  },
+  {
+   "iddia": "Davanın açılabileceği yerler",
+   "kanun": "KTK",
+   "madde": "110",
+   "alinti": [
+    "sigortacının şubesinin veya sigorta sözleşmesini yapan acentenin bulunduğu yer",
+    "kazanın vuku bulduğu yer mahkemesinde de açılabilir"
+   ]
+  },
+  {
+   "iddia": "Bu Kanunda öngörülen hususlardan doğan davalar ticari davadır",
+   "kanun": "TTK",
+   "madde": "4",
+   "alinti": [
+    "tarafların tacir olup olmadıklarına bakılmaksızın",
+    "öngörülen hususlardan doğan hukuk davaları ve çekişmesiz yargı işleri ticari dava"
+   ]
+  },
+  {
+   "iddia": "Asliye ticaret mahkemesinin görevi",
+   "kanun": "TTK",
+   "madde": "5",
+   "alinti": [
+    "asliye ticaret mahkemesi tüm ticari davalar"
+   ]
+  },
+  {
+   "iddia": "Para konulu ticari davalarda arabuluculuk",
+   "kanun": "TTK",
+   "madde": "5/A",
+   "alinti": [
+    "dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır"
+   ]
+  },
+  {
+   "iddia": "Asliye hukuk mahkemesinin genel görevi",
+   "kanun": "HMK",
+   "madde": "2",
+   "alinti": [
+    "aksine bir düzenleme bulunmadıkça asliye hukuk mahkemesidir"
+   ]
+  },
+  {
+   "iddia": "Sorumluluğu daraltan anlaşma geçersiz; yetersiz anlaşma iki yılda iptal edilebilir",
+   "kanun": "KTK",
+   "madde": "111",
+   "alinti": [
+    "sorumluluğu kaldıran veya daraltan anlaşmalar geçersizdir",
+    "yapıldıkları tarihten başlayarak iki yıl içinde iptal edilebilir"
+   ]
+  }
+ ],
+ "kararlar": []
+}

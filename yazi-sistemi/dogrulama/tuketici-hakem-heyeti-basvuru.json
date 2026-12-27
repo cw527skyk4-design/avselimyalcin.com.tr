@@ -1,0 +1,77 @@
+{
+ "yazan": "yaz-tuketici",
+ "iddialar": [
+  {
+   "iddia": "Parasal sınırın altında heyete başvuru zorunlu; sınır her yıl artırılır; başvuru yeri",
+   "kanun": "TKHK",
+   "madde": "68",
+   "alinti": [
+    "uyuşmazlıklarda tüketici hakem heyetlerine başvuru zorunludur",
+    "uyuşmazlıklar için tüketici hakem heyetlerine başvuru yapılamaz",
+    "her takvim yılı başından itibaren geçerli",
+    "tüketicinin yerleşim yerinin bulunduğu veya tüketici işleminin yapıldığı yerdeki tüketici hakem heyetine yapılabilir"
+   ]
+  },
+  {
+   "iddia": "Tüketici hakem heyetlerinin görevi",
+   "kanun": "TKHK",
+   "madde": "66",
+   "alinti": [
+    "uyuşmazlıklara çözüm bulmak amacıyla tüketici hakem heyetleri oluşturmakla görevlidir"
+   ]
+  },
+  {
+   "iddia": "Tüketici, satıcı, tüketici işlemi ve kalıcı veri saklayıcısı tanımları",
+   "kanun": "TKHK",
+   "madde": "3",
+   "alinti": [
+    "Ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel",
+    "ticari veya mesleki amaçlarla tüketiciye mal sunan",
+    "eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi",
+    "kısa mesaj, elektronik posta, internet, disk"
+   ]
+  },
+  {
+   "iddia": "Tüketici davalarında arabuluculuk dava şartı ve istisnaları",
+   "kanun": "TKHK",
+   "madde": "73/A",
+   "alinti": [
+    "dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır",
+    "Tüketici hakem heyetinin görevi kapsamında olan uyuşmazlıklar",
+    "Tüketici hakem heyeti kararlarına yapılan itirazlar"
+   ]
+  },
+  {
+   "iddia": "Heyet bilgi ve belge isteyebilir",
+   "kanun": "TKHK",
+   "madde": "69",
+   "alinti": [
+    "her türlü bilgi ve belgeyi taraflardan, ilgili kurum veya kuruluşlardan isteyebilir"
+   ]
+  },
+  {
+   "iddia": "Çalışma usulü yönetmelikle belirlenir",
+   "kanun": "TKHK",
+   "madde": "72",
+   "alinti": [
+    "kurulması, çalışma usul ve esasları"
+   ]
+  },
+  {
+   "iddia": "Karar bağlayıcı ve ilam gibi icra edilir; iki haftada itiraz; vekâlet ücreti",
+   "kanun": "TKHK",
+   "madde": "70",
+   "alinti": [
+    "kararları tarafları bağlar",
+    "tebliğ tarihinden itibaren iki hafta içinde",
+    "İtiraz, tüketici hakem heyeti kararının icrasını durdurmaz",
+    "mahkemesinin vereceği karar kesindir",
+    "ilamların yerine getirilmesi hakkındaki hükümlerine göre yerine getirilir",
+    "kararın iptali durumunda tüketici aleyhine",
+    "tüketici aleyhine yargılama giderine ve vekâlet ücretine hükmedilemez",
+    "tebligat ve bilirkişi ücretleri Bakanlıkça karşılanır"
+   ]
+  }
+ ],
+ "kararlar": []
+}

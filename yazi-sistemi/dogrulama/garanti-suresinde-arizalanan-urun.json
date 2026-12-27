@@ -1,0 +1,100 @@
+{
+ "yazan": "yaz-tuketici",
+ "iddialar": [
+  {
+   "iddia": "Seçimlik haklar, sınırları, muhataplar, süre ve masraflar",
+   "kanun": "TKHK",
+   "madde": "11",
+   "alinti": [
+    "seçimlik haklarından birini kullanabilir. Satıcı, tüketicinin tercih ettiği bu talebi yerine getirmekle yükümlüdür",
+    "Aşırı bir masraf gerektirmediği takdirde, bütün masrafları satıcıya ait olmak üzere satılanın ücretsiz onarılmasını isteme",
+    "satıcı, üretici ve ithalatçı müteselsilen sorumludur",
+    "orantısız güçlükleri beraberinde getirecek olması hâlinde",
+    "azami otuz iş günü, konut ve tatil amaçlı taşınmazlarda ise altmış iş günü içinde",
+    "yönetmelikte belirlenen azami tamir süresi içinde yerine getirilir",
+    "derhâl tüketiciye iade edilir"
+   ]
+  },
+  {
+   "iddia": "En az iki yıl garanti, belge ve onarımdan sonra diğer haklar",
+   "kanun": "TKHK",
+   "madde": "56",
+   "alinti": [
+    "Garanti süresi malın teslim tarihinden itibaren başlamak üzere asgari iki yıldır",
+    "garanti süresi içinde tekrar arızalanması veya tamiri için gereken azami sürenin aşılması veya tamirinin mümkün bulunmadığının anlaşılması hâllerinde",
+    "Satıcı tüketicinin talebini reddedemez",
+    "tüketiciye verilmesi sorumluluğu satıcıya aittir"
+   ]
+  },
+  {
+   "iddia": "Yenilenmiş üründe en az bir yıl garanti",
+   "kanun": "TKHK",
+   "madde": "57/A",
+   "alinti": [
+    "tekrar satışa sunulan kullanılmış mallardır",
+    "teslim tarihinden itibaren asgari bir yıl garanti verilmesi zorunludur"
+   ]
+  },
+  {
+   "iddia": "Kullanım ömrü boyunca bakım ve onarım; azami tamir süresi",
+   "kanun": "TKHK",
+   "madde": "58",
+   "alinti": [
+    "kullanım ömrü süresince, satış sonrası bakım ve onarım hizmetlerini sağlamak zorundadır",
+    "tamir süresi, yönetmelikle belirlenen azami süreyi geçemez",
+    "tüketici zararın tazminini talep edebilir"
+   ]
+  },
+  {
+   "iddia": "Altı ay içinde çıkan ayıpta ispat yükü satıcıda; bilinen ayıp",
+   "kanun": "TKHK",
+   "madde": "10",
+   "alinti": [
+    "Teslim tarihinden itibaren altı ay içinde ortaya çıkan ayıpların, teslim tarihinde var olduğu kabul edilir",
+    "Bu karine, malın veya ayıbın niteliği ile bağdaşmıyor ise uygulanmaz",
+    "ayıptan haberdar olduğu veya haberdar olmasının kendisinden beklendiği hâllerde, sözleşmeye aykırılık söz konusu olmaz"
+   ]
+  },
+  {
+   "iddia": "İhtiyari garanti",
+   "kanun": "TKHK",
+   "madde": "57",
+   "alinti": [
+    "tüketicinin yasal hakları saklı kalmak kaydıyla",
+    "taahhüt edilen hakların kullanılması nedeniyle tüketiciden masraf talep edilemez",
+    "ilgili reklam ve ilanlarında yer alan ifadelerle de bağlıdır"
+   ]
+  },
+  {
+   "iddia": "Parasal sınırın altında heyete başvuru zorunlu; sınır her yıl artırılır; başvuru yeri",
+   "kanun": "TKHK",
+   "madde": "68",
+   "alinti": [
+    "uyuşmazlıklarda tüketici hakem heyetlerine başvuru zorunludur",
+    "uyuşmazlıklar için tüketici hakem heyetlerine başvuru yapılamaz",
+    "her takvim yılı başından itibaren geçerli",
+    "tüketicinin yerleşim yerinin bulunduğu veya tüketici işleminin yapıldığı yerdeki tüketici hakem heyetine yapılabilir"
+   ]
+  },
+  {
+   "iddia": "Tüketici mahkemesi görevli; tüketicinin yerleşim yerinde de dava açılır",
+   "kanun": "TKHK",
+   "madde": "73",
+   "alinti": [
+    "uyuşmazlıklara ilişkin davalarda tüketici mahkemeleri görevlidir",
+    "tüketicinin yerleşim yerinin bulunduğu yerdeki tüketici mahkemesinde de açılabilir"
+   ]
+  },
+  {
+   "iddia": "Tüketici davalarında arabuluculuk dava şartı ve istisnaları",
+   "kanun": "TKHK",
+   "madde": "73/A",
+   "alinti": [
+    "dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır",
+    "Tüketici hakem heyetinin görevi kapsamında olan uyuşmazlıklar",
+    "Tüketici hakem heyeti kararlarına yapılan itirazlar"
+   ]
+  }
+ ],
+ "kararlar": []
+}

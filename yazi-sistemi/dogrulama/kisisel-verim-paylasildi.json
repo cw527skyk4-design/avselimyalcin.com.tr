@@ -1,0 +1,183 @@
+{
+ "yazan": "yaz-tuketici",
+ "iddialar": [
+  {
+   "iddia": "İlgili kişinin hakları",
+   "kanun": "KVKK",
+   "madde": "11",
+   "alinti": [
+    "Yurt içinde veya yurt dışında kişisel verilerin aktarıldığı üçüncü kişileri bilme",
+    "kişisel verilerin silinmesini veya yok edilmesini isteme",
+    "zararın giderilmesini talep etme"
+   ]
+  },
+  {
+   "iddia": "Başvurunun yöntemi ve otuz günlük cevap süresi",
+   "kanun": "KVKK",
+   "madde": "13",
+   "alinti": [
+    "yazılı olarak veya Kurulun belirleyeceği diğer yöntemlerle",
+    "en geç otuz gün içinde ücretsiz olarak sonuçlandırır"
+   ]
+  },
+  {
+   "iddia": "Şikâyet süreleri, başvuru şartı ve tazminat hakkı",
+   "kanun": "KVKK",
+   "madde": "14",
+   "alinti": [
+    "öğrendiği tarihten itibaren otuz ve her hâlde başvuru tarihinden itibaren altmış gün içinde Kurula şikâyette bulunabilir",
+    "başvuru yolu tüketilmeden şikâyet yoluna başvurulamaz",
+    "genel hükümlere göre tazminat hakkı saklıdır"
+   ]
+  },
+  {
+   "iddia": "Kişisel veriyi hukuka aykırı verme, yayma, ele geçirme",
+   "kanun": "TCK",
+   "madde": "136",
+   "alinti": [
+    "bir başkasına veren, yayan veya ele geçiren kişi, iki yıldan dört yıla kadar hapis cezası ile cezalandırılır"
+   ]
+  },
+  {
+   "iddia": "Kusurlu ve hukuka aykırı fiille verilen zarar giderilir",
+   "kanun": "TBK",
+   "madde": "49",
+   "alinti": [
+    "Kusurlu ve hukuka aykırı bir fiille başkasına zarar veren, bu zararı gidermekle yükümlüdür"
+   ]
+  },
+  {
+   "iddia": "Kişilik hakkının zedelenmesinde manevi tazminat",
+   "kanun": "TBK",
+   "madde": "58",
+   "alinti": [
+    "uğradığı manevi zarara karşılık manevi tazminat adı altında bir miktar para ödenmesini isteyebilir"
+   ]
+  },
+  {
+   "iddia": "Kişisel veri ve veri sorumlusu tanımları",
+   "kanun": "KVKK",
+   "madde": "3",
+   "alinti": [
+    "Kimliği belirli veya belirlenebilir gerçek kişiye ilişkin her türlü bilgiyi",
+    "Kişisel verilerin işleme amaçlarını ve vasıtalarını belirleyen"
+   ]
+  },
+  {
+   "iddia": "Özel nitelikli kişisel veriler",
+   "kanun": "KVKK",
+   "madde": "6",
+   "alinti": [
+    "biyometrik ve genetik verileri özel nitelikli kişisel veridir"
+   ]
+  },
+  {
+   "iddia": "Aktarma için açık rıza ve istisnalar",
+   "kanun": "KVKK",
+   "madde": "8",
+   "alinti": [
+    "Kişisel veriler, ilgili kişinin açık rızası olmaksızın aktarılamaz",
+    "ilgili kişinin açık rızası aranmaksızın aktarılabilir"
+   ]
+  },
+  {
+   "iddia": "Açık rıza aranmayan hâller",
+   "kanun": "KVKK",
+   "madde": "5",
+   "alinti": [
+    "Kanunlarda açıkça öngörülmesi",
+    "hukuki yükümlülüğünü yerine getirebilmesi için zorunlu olması",
+    "Bir hakkın tesisi, kullanılması veya korunması için veri işlemenin zorunlu olması",
+    "sözleşmenin taraflarına ait kişisel verilerin işlenmesinin gerekli olması"
+   ]
+  },
+  {
+   "iddia": "Kanunun uygulanmadığı hâller",
+   "kanun": "KVKK",
+   "madde": "28",
+   "alinti": [
+    "üçüncü kişilere verilmemek ve veri güvenliğine ilişkin yükümlülüklere uyulmak kaydıyla",
+    "yargı makamları veya infaz mercileri tarafından işlenmesi"
+   ]
+  },
+  {
+   "iddia": "Kurulun incelemesi, kararın yerine getirilmesi, altmış gün",
+   "kanun": "KVKK",
+   "madde": "15",
+   "alinti": [
+    "altmış gün içinde cevap verilmezse talep reddedilmiş sayılır",
+    "en geç otuz gün içinde yerine getirilir",
+    "veri işlenmesinin veya verinin yurt dışına aktarılmasının durdurulmasına karar verebilir"
+   ]
+  },
+  {
+   "iddia": "Veri ihlalinin bildirilmesi",
+   "kanun": "KVKK",
+   "madde": "12",
+   "alinti": [
+    "veri sorumlusu bu durumu en kısa sürede ilgilisine ve Kurula bildirir"
+   ]
+  },
+  {
+   "iddia": "Şikâyete bağlılık ve istisnaları",
+   "kanun": "TCK",
+   "madde": "139",
+   "alinti": [
+    "verileri hukuka aykırı olarak verme veya ele geçirme ve verileri yok etmeme hariç, bu bölümde yer alan suçların soruşturulması ve kovuşturulması şikayete bağlıdır"
+   ]
+  },
+  {
+   "iddia": "Özel hayata ilişkin görüntü veya sesin ifşası",
+   "kanun": "TCK",
+   "madde": "134",
+   "alinti": [
+    "hukuka aykırı olarak ifşa eden kimse iki yıldan beş yıla kadar hapis cezası ile cezalandırılır"
+   ]
+  },
+  {
+   "iddia": "Şikâyet süresi altı ay; öğrenmeden başlar",
+   "kanun": "TCK",
+   "madde": "73",
+   "alinti": [
+    "altı ay içinde şikayette bulunmadığı takdirde",
+    "fiili ve failin kim olduğunu bildiği veya öğrendiği günden başlar"
+   ]
+  },
+  {
+   "iddia": "İhbar ve şikâyetin yapılacağı yer ve biçimi",
+   "kanun": "CMK",
+   "madde": "158",
+   "alinti": [
+    "Cumhuriyet Başsavcılığına veya kolluk makamlarına yapılabilir",
+    "yazılı veya tutanağa geçirilmek üzere sözlü olarak yapılabilir"
+   ]
+  },
+  {
+   "iddia": "Kişilik hakkına saldırıda koruma",
+   "kanun": "TMK",
+   "madde": "24",
+   "alinti": [
+    "saldırıda bulunanlara karşı korunmasını isteyebilir"
+   ]
+  },
+  {
+   "iddia": "Kişilik hakkı davaları",
+   "kanun": "TMK",
+   "madde": "25",
+   "alinti": [
+    "sürmekte olan saldırıya son verilmesini",
+    "maddî ve manevî tazminat istemleri"
+   ]
+  },
+  {
+   "iddia": "Haksız fiilde iki ve on yıllık süre; daha uzun ceza zamanaşımı",
+   "kanun": "TBK",
+   "madde": "72",
+   "alinti": [
+    "öğrendiği tarihten başlayarak iki yılın ve her hâlde fiilin işlendiği tarihten başlayarak on yılın",
+    "bu zamanaşımı uygulanır"
+   ]
+  }
+ ],
+ "kararlar": []
+}

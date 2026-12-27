@@ -1,0 +1,103 @@
+{
+ "yazan": "yaz-tuketici",
+ "iddialar": [
+  {
+   "iddia": "Erken ödeme hakkı ve indirim yükümlülüğü",
+   "kanun": "TKHK",
+   "madde": "27",
+   "alinti": [
+    "kredi borcunun tamamını erken ödeyebilir",
+    "erken ödenen miktara göre gerekli tüm faiz ve diğer maliyet unsurlarına ilişkin indirim yapmakla yükümlüdür"
+   ]
+  },
+  {
+   "iddia": "Konut finansmanında erken ödeme tazminatının şartları ve sınırları",
+   "kanun": "TKHK",
+   "madde": "37",
+   "alinti": [
+    "sözleşmede yer verilmek suretiyle",
+    "otuz altı ayı aşmayan kredilerde yüzde birini, kalan vadesi otuz altı ayı aşan kredilerde ise yüzde ikisini geçemez",
+    "Oranların değişken olarak belirlenmesi hâlinde tüketiciden erken ödeme tazminatı talep edilemez"
+   ]
+  },
+  {
+   "iddia": "Tüketici kredisinde cayma, erken ödemede bildirim aranmaması, faiz ve masraf",
+   "kanun": "TKHK",
+   "madde": "24",
+   "alinti": [
+    "tüketici kredisi sözleşmesinden cayma hakkına sahiptir",
+    "kredi borcunun tamamının erken ödenmesi hâlinde bildirim aranmaksızın bu madde hükümleri uygulanır",
+    "kredi verene göndermesinden sonra otuz gün içinde geri öder",
+    "ödenmiş olan masraflar dışında herhangi bir bedel talep edilemez"
+   ]
+  },
+  {
+   "iddia": "Kredi hesabı ücretsizdir ve ödemeyle kapanır",
+   "kanun": "TKHK",
+   "madde": "31",
+   "alinti": [
+    "herhangi bir isim altında ücret veya masraf talep edilemez",
+    "talebi olmaması hâlinde kredinin ödenmesi ile kapanır"
+   ]
+  },
+  {
+   "iddia": "Konut kredisi hesabı ücretsizdir ve ödemeyle kapanır",
+   "kanun": "TKHK",
+   "madde": "39",
+   "alinti": [
+    "herhangi bir isim altında ücret veya masraf talep edilemez",
+    "talebi olmaması hâlinde kredinin ödenmesi ile kapanır"
+   ]
+  },
+  {
+   "iddia": "Tüketici, satıcı, tüketici işlemi ve kalıcı veri saklayıcısı tanımları",
+   "kanun": "TKHK",
+   "madde": "3",
+   "alinti": [
+    "Ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel",
+    "ticari veya mesleki amaçlarla tüketiciye mal sunan",
+    "eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi",
+    "kısa mesaj, elektronik posta, internet, disk"
+   ]
+  },
+  {
+   "iddia": "Tüketici kredisinin tanımı",
+   "kanun": "TKHK",
+   "madde": "22",
+   "alinti": [
+    "ödünç veya benzeri finansman şekilleri aracılığıyla kredi verdiği veya kredi vermeyi taahhüt ettiği sözleşmeyi ifade eder"
+   ]
+  },
+  {
+   "iddia": "Parasal sınırın altında heyete başvuru zorunlu; sınır her yıl artırılır; başvuru yeri",
+   "kanun": "TKHK",
+   "madde": "68",
+   "alinti": [
+    "uyuşmazlıklarda tüketici hakem heyetlerine başvuru zorunludur",
+    "uyuşmazlıklar için tüketici hakem heyetlerine başvuru yapılamaz",
+    "her takvim yılı başından itibaren geçerli",
+    "tüketicinin yerleşim yerinin bulunduğu veya tüketici işleminin yapıldığı yerdeki tüketici hakem heyetine yapılabilir"
+   ]
+  },
+  {
+   "iddia": "Tüketici mahkemesi görevli; tüketicinin yerleşim yerinde de dava açılır",
+   "kanun": "TKHK",
+   "madde": "73",
+   "alinti": [
+    "uyuşmazlıklara ilişkin davalarda tüketici mahkemeleri görevlidir",
+    "tüketicinin yerleşim yerinin bulunduğu yerdeki tüketici mahkemesinde de açılabilir"
+   ]
+  },
+  {
+   "iddia": "Tüketici davalarında arabuluculuk dava şartı ve istisnaları",
+   "kanun": "TKHK",
+   "madde": "73/A",
+   "alinti": [
+    "dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır",
+    "Tüketici hakem heyetinin görevi kapsamında olan uyuşmazlıklar",
+    "Tüketici hakem heyeti kararlarına yapılan itirazlar"
+   ]
+  }
+ ],
+ "kararlar": []
+}

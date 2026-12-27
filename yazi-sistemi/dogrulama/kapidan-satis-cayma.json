@@ -1,0 +1,80 @@
+{
+ "yazan": "yaz-tuketici",
+ "iddialar": [
+  {
+   "iddia": "İş yeri dışında kurulan sözleşme, on dört gün, ödeme yasağı, şekil, bilgilendirme ve bir yıl",
+   "kanun": "TKHK",
+   "madde": "47",
+   "alinti": [
+    "iş yeri dışında, tarafların eş zamanlı fiziksel varlığında kurulan",
+    "Bakanlık tarafından yetkilendirilmiş satıcı veya sağlayıcı tarafından kurulur",
+    "yazılı olarak kurulmadıkça geçerli olmaz",
+    "on dört gün içinde herhangi bir gerekçe göstermeksizin ve cezai şart ödemeksizin sözleşmeden cayma hakkına sahiptir",
+    "borç altına sokan herhangi bir belge vermesini isteyemez",
+    "cayma süresinin bittiği tarihten itibaren bir yıl sonra sona erer",
+    "kapsam dışı sözleşmeler"
+   ]
+  },
+  {
+   "iddia": "Doğrudan satış sistemi ve otuz günlük cayma",
+   "kanun": "TKHK",
+   "madde": "47/A",
+   "alinti": [
+    "mal veya hizmet satın alan tüketici otuz gün içinde herhangi bir gerekçe göstermeksizin",
+    "doğrudan satıcıya veya doğrudan satış şirketine yöneltilmiş olması yeterlidir"
+   ]
+  },
+  {
+   "iddia": "Bağlı kredinin tanımı, caymanın krediye etkisi ve kredi verenin sorumluluğu",
+   "kanun": "TKHK",
+   "madde": "30",
+   "alinti": [
+    "bu iki sözleşmenin objektif açıdan ekonomik birlik oluşturduğu",
+    "cayma süresi içinde ayrıca kredi verene de yöneltilmesi hâlinde",
+    "kullanılan kredi miktarı ile sınırlı olmak üzere bir yıldır",
+    "krediler bağlı kredi sayılmaz"
+   ]
+  },
+  {
+   "iddia": "Sipariş edilmeyen maldan dolayı hak ileri sürülemez; saklama ve iade yükümlülüğü yok",
+   "kanun": "TKHK",
+   "madde": "7",
+   "alinti": [
+    "tüketiciye karşı herhangi bir hak ileri sürülemez",
+    "Tüketicinin malı geri göndermek veya muhafaza etmek gibi bir yükümlülüğü yoktur",
+    "sipariş edildiğini iddia eden bu iddiasını ispatla yükümlüdür"
+   ]
+  },
+  {
+   "iddia": "Parasal sınırın altında heyete başvuru zorunlu; sınır her yıl artırılır; başvuru yeri",
+   "kanun": "TKHK",
+   "madde": "68",
+   "alinti": [
+    "uyuşmazlıklarda tüketici hakem heyetlerine başvuru zorunludur",
+    "uyuşmazlıklar için tüketici hakem heyetlerine başvuru yapılamaz",
+    "her takvim yılı başından itibaren geçerli",
+    "tüketicinin yerleşim yerinin bulunduğu veya tüketici işleminin yapıldığı yerdeki tüketici hakem heyetine yapılabilir"
+   ]
+  },
+  {
+   "iddia": "Tüketici mahkemesi görevli; tüketicinin yerleşim yerinde de dava açılır",
+   "kanun": "TKHK",
+   "madde": "73",
+   "alinti": [
+    "uyuşmazlıklara ilişkin davalarda tüketici mahkemeleri görevlidir",
+    "tüketicinin yerleşim yerinin bulunduğu yerdeki tüketici mahkemesinde de açılabilir"
+   ]
+  },
+  {
+   "iddia": "Tüketici davalarında arabuluculuk dava şartı ve istisnaları",
+   "kanun": "TKHK",
+   "madde": "73/A",
+   "alinti": [
+    "dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır",
+    "Tüketici hakem heyetinin görevi kapsamında olan uyuşmazlıklar",
+    "Tüketici hakem heyeti kararlarına yapılan itirazlar"
+   ]
+  }
+ ],
+ "kararlar": []
+}

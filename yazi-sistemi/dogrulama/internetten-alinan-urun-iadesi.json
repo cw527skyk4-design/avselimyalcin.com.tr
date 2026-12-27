@@ -1,0 +1,87 @@
+{
+ "yazan": "yaz-tuketici",
+ "iddialar": [
+  {
+   "iddia": "Mesafeli sözleşme, on dört gün cayma, bilgilendirme, otuz gün teslim, aracı sorumluluğu",
+   "kanun": "TKHK",
+   "madde": "48",
+   "alinti": [
+    "uzaktan iletişim araçlarının kullanılması suretiyle kurulan sözleşmelerdir",
+    "on dört gün içinde herhangi bir gerekçe göstermeksizin ve cezai şart ödemeksizin sözleşmeden cayma hakkına sahiptir",
+    "bildirimin bu süre içinde satıcı veya sağlayıcıya yöneltilmiş olması yeterlidir",
+    "cayma süresinin bittiği tarihten itibaren bir yıl sonra sona erer",
+    "mal satışlarında bu süre her hâlükârda otuz günü geçemez",
+    "Satıcı veya sağlayıcı adına bedel tahsil etmesi hâlinde",
+    "malın mutat kullanımı sebebiyle meydana gelen değişiklik ve bozulmalardan sorumlu değildir",
+    "kapsam dışı sözleşmeler"
+   ]
+  },
+  {
+   "iddia": "Tüketici, satıcı, tüketici işlemi ve kalıcı veri saklayıcısı tanımları",
+   "kanun": "TKHK",
+   "madde": "3",
+   "alinti": [
+    "Ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel",
+    "ticari veya mesleki amaçlarla tüketiciye mal sunan",
+    "eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi",
+    "kısa mesaj, elektronik posta, internet, disk"
+   ]
+  },
+  {
+   "iddia": "Seçimlik haklar, sınırları, muhataplar, süre ve masraflar",
+   "kanun": "TKHK",
+   "madde": "11",
+   "alinti": [
+    "seçimlik haklarından birini kullanabilir. Satıcı, tüketicinin tercih ettiği bu talebi yerine getirmekle yükümlüdür",
+    "Aşırı bir masraf gerektirmediği takdirde, bütün masrafları satıcıya ait olmak üzere satılanın ücretsiz onarılmasını isteme",
+    "satıcı, üretici ve ithalatçı müteselsilen sorumludur",
+    "orantısız güçlükleri beraberinde getirecek olması hâlinde",
+    "azami otuz iş günü, konut ve tatil amaçlı taşınmazlarda ise altmış iş günü içinde",
+    "yönetmelikte belirlenen azami tamir süresi içinde yerine getirilir",
+    "derhâl tüketiciye iade edilir"
+   ]
+  },
+  {
+   "iddia": "İki yıl, konutta beş yıl; ikinci elde en az bir yıl; hile ve ağır kusur",
+   "kanun": "TKHK",
+   "madde": "12",
+   "alinti": [
+    "malın tüketiciye teslim tarihinden itibaren iki yıllık zamanaşımına tabidir",
+    "taşınmazın teslim tarihinden itibaren beş yıldır",
+    "satıcının ayıplı maldan sorumluluğu bir yıldan, konut veya tatil amaçlı taşınmaz mallarda ise üç yıldan az olamaz",
+    "ağır kusur ya da hile ile gizlenmişse zamanaşımı hükümleri uygulanmaz"
+   ]
+  },
+  {
+   "iddia": "Parasal sınırın altında heyete başvuru zorunlu; sınır her yıl artırılır; başvuru yeri",
+   "kanun": "TKHK",
+   "madde": "68",
+   "alinti": [
+    "uyuşmazlıklarda tüketici hakem heyetlerine başvuru zorunludur",
+    "uyuşmazlıklar için tüketici hakem heyetlerine başvuru yapılamaz",
+    "her takvim yılı başından itibaren geçerli",
+    "tüketicinin yerleşim yerinin bulunduğu veya tüketici işleminin yapıldığı yerdeki tüketici hakem heyetine yapılabilir"
+   ]
+  },
+  {
+   "iddia": "Tüketici mahkemesi görevli; tüketicinin yerleşim yerinde de dava açılır",
+   "kanun": "TKHK",
+   "madde": "73",
+   "alinti": [
+    "uyuşmazlıklara ilişkin davalarda tüketici mahkemeleri görevlidir",
+    "tüketicinin yerleşim yerinin bulunduğu yerdeki tüketici mahkemesinde de açılabilir"
+   ]
+  },
+  {
+   "iddia": "Tüketici davalarında arabuluculuk dava şartı ve istisnaları",
+   "kanun": "TKHK",
+   "madde": "73/A",
+   "alinti": [
+    "dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır",
+    "Tüketici hakem heyetinin görevi kapsamında olan uyuşmazlıklar",
+    "Tüketici hakem heyeti kararlarına yapılan itirazlar"
+   ]
+  }
+ ],
+ "kararlar": []
+}
