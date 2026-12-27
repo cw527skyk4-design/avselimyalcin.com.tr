@@ -1,0 +1,105 @@
+{
+ "yazan": "yaz-diger",
+ "iddialar": [
+  {
+   "iddia": "Kural olarak isteğe bağlı; süreçten vazgeçmek serbest",
+   "kanun": "HUAK",
+   "madde": "3",
+   "alinti": [
+    "Taraflar, arabulucuya başvurmak, süreci devam ettirmek, sonuçlandırmak veya bu süreçten vazgeçmek konusunda serbesttirler",
+    "dava şartı olarak arabuluculuğa ilişkin 18/A maddesi hükmü saklıdır"
+   ]
+  },
+  {
+   "iddia": "Kira, paylaştırma, kat mülkiyeti ve komşu hakkı uyuşmazlıklarında dava şartı",
+   "kanun": "HUAK",
+   "madde": "18/B",
+   "alinti": [
+    "dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır",
+    "ilamsız icra yoluyla tahliyesine ilişkin hükümler hariç olmak üzere, kira ilişkisinden kaynaklanan uyuşmazlıklar",
+    "Taşınır ve taşınmazların paylaştırılmasına ve ortaklığın giderilmesine ilişkin uyuşmazlıklar",
+    "634 sayılı Kat Mülkiyeti Kanunundan kaynaklanan uyuşmazlıklar",
+    "Komşu hakkından kaynaklanan uyuşmazlıklar"
+   ]
+  },
+  {
+   "iddia": "İşçi ve işveren alacağı, işe iade; iş kazası tazminatı hariç",
+   "kanun": "7036 s. K.",
+   "madde": "3",
+   "alinti": [
+    "işçi veya işveren alacağı ve tazminatı ile işe iade talebiyle açılan davalarda, arabulucuya başvurulmuş olması dava şartıdır",
+    "İş kazası veya meslek hastalığından kaynaklanan maddi ve manevi tazminat ile bunlarla ilgili tespit, itiraz ve rücu davaları hakkında birinci fıkra hükmü uygulanmaz"
+   ]
+  },
+  {
+   "iddia": "Konusu para olan ticari davalar",
+   "kanun": "TTK",
+   "madde": "5/A",
+   "alinti": [
+    "konusu bir miktar para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında, dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır"
+   ]
+  },
+  {
+   "iddia": "Tüketici mahkemesindeki uyuşmazlıklar, istisnalar, yaptırımın tüketiciye uygulanmaması",
+   "kanun": "TKHK",
+   "madde": "73/A",
+   "alinti": [
+    "Tüketici mahkemelerinde görülen uyuşmazlıklarda dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır",
+    "Tüketici hakem heyetinin görevi kapsamında olan uyuşmazlıklar",
+    "Tüketici hakem heyeti kararlarına yapılan itirazlar",
+    "Tüketici işlemi mahiyetinde olan ve taşınmazın aynından doğan uyuşmazlıklar",
+    "18/A maddesinin onbirinci fıkrası tüketici aleyhine uygulanmaz"
+   ]
+  },
+  {
+   "iddia": "Menfi tespit ve istirdat davalarının anlamı",
+   "kanun": "İİK",
+   "madde": "72",
+   "alinti": [
+    "borçlu bulunmadığını ispat için menfi tesbit davası açabilir",
+    "mahkemeye başvurarak paranın geriye alınmasını istiyebilir"
+   ]
+  },
+  {
+   "iddia": "İtirazın iptali davasını alacaklı açar",
+   "kanun": "İİK",
+   "madde": "67",
+   "alinti": [
+    "Takip talebine itiraz edilen alacaklı",
+    "itirazın iptalini dava edebilir"
+   ]
+  },
+  {
+   "iddia": "Başvurmamanın sonucu, tutanağın sunulması, süreler, toplantıya katılmama, tahkim",
+   "kanun": "HUAK",
+   "madde": "18/A",
+   "alinti": [
+    "son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği",
+    "Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir",
+    "kadar geçen sürede zamanaşımı durur ve hak düşürücü süre işlemez",
+    "karşı tarafın ödemekle yükümlü olduğu yargılama giderlerinin yarısından sorumlu tutulur",
+    "belirlenen vekâlet ücretinin yarısına hükmedilir",
+    "başvurma zorunluluğunun olduğu veya tahkim sözleşmesinin bulunduğu hâllerde, dava şartı"
+   ]
+  },
+  {
+   "iddia": "İsteğe bağlı başvuru ve otuz günlük cevap süresi",
+   "kanun": "HUAK",
+   "madde": "13",
+   "alinti": [
+    "Taraflar dava açılmadan önce veya davanın görülmesi sırasında arabulucuya başvurma konusunda anlaşabilirler",
+    "başvuru teklifine otuz gün içinde olumlu cevap verilmez ise bu teklif reddedilmiş sayılır"
+   ]
+  },
+  {
+   "iddia": "Elverişlilik ve aile içi şiddet istisnası",
+   "kanun": "HUAK",
+   "madde": "1",
+   "alinti": [
+    "serbestçe tasarruf edebilecekleri iş veya işlemlerden doğan özel hukuk uyuşmazlıklarının",
+    "aile içi şiddet iddiasını içeren uyuşmazlıklar arabuluculuğa elverişli değildir"
+   ]
+  }
+ ],
+ "kararlar": []
+}

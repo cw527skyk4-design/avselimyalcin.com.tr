@@ -1,0 +1,143 @@
+{
+ "yazan": "yaz-diger",
+ "iddialar": [
+  {
+   "iddia": "Süre, büro, arabulucunun belirlenmesi, ücret, son tutanak ve süreler",
+   "kanun": "HUAK",
+   "madde": "18/A",
+   "alinti": [
+    "görevlendirildiği tarihten itibaren üç hafta içinde sonuçlandırır. Bu süre zorunlu hâllerde arabulucu tarafından en fazla bir hafta uzatılabilir",
+    "Başvuru, uyuşmazlığın konusuna göre yetkili mahkemenin bulunduğu yer",
+    "Arabulucu, komisyon başkanlıklarına bildirilen listeden büro tarafından belirlenir",
+    "aksi kararlaştırılmadıkça taraflarca eşit şekilde karşılanır",
+    "iki saatlik ücret tutarı Tarifenin Birinci Kısmına göre Adalet Bakanlığı bütçesinden ödenir",
+    "iki saati aşan kısma ilişkin ücret aksi kararlaştırılmadıkça taraflarca eşit şekilde",
+    "yargılama giderlerinden sayılır",
+    "son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır",
+    "kadar geçen sürede zamanaşımı durur ve hak düşürücü süre işlemez"
+   ]
+  },
+  {
+   "iddia": "Ticari davalarda altı hafta ve iki hafta uzatma",
+   "kanun": "TTK",
+   "madde": "5/A",
+   "alinti": [
+    "altı hafta içinde sonuçlandırır. Bu süre zorunlu hâllerde arabulucu tarafından en fazla iki hafta uzatılabilir"
+   ]
+  },
+  {
+   "iddia": "İş uyuşmazlıklarında başvuru yeri",
+   "kanun": "7036 s. K.",
+   "madde": "3",
+   "alinti": [
+    "yerleşim yerindeki veya işin yapıldığı yerdeki arabuluculuk bürosuna"
+   ]
+  },
+  {
+   "iddia": "İsteğe bağlı arabuluculukta seçimi taraflar yapar",
+   "kanun": "HUAK",
+   "madde": "14",
+   "alinti": [
+    "Başkaca bir usul kararlaştırılmadıkça arabulucu veya arabulucular taraflarca seçilir"
+   ]
+  },
+  {
+   "iddia": "Arabulucunun aydınlatma yükümlülüğü",
+   "kanun": "HUAK",
+   "madde": "11",
+   "alinti": [
+    "tarafları arabuluculuğun esasları, süreci ve sonuçları hakkında gerektiği gibi aydınlatmakla yükümlüdür"
+   ]
+  },
+  {
+   "iddia": "İlk toplantı, katılım, karar verememe ve çözüm önerisi",
+   "kanun": "HUAK",
+   "madde": "15",
+   "alinti": [
+    "tarafları en kısa sürede ilk toplantıya davet eder",
+    "taraflar bizzat, kanuni temsilcileri veya avukatları aracılığıyla katılabilirler",
+    "sadece hâkim tarafından yapılabilecek işlemler arabulucu tarafından yapılamaz",
+    "arabulucu bir çözüm önerisinde bulunabilir"
+   ]
+  },
+  {
+   "iddia": "Birlikte veya ayrı görüşme",
+   "kanun": "HUAK",
+   "madde": "8",
+   "alinti": [
+    "tarafların her biri ile ayrı ayrı veya birlikte görüşebilir"
+   ]
+  },
+  {
+   "iddia": "Gizlilik",
+   "kanun": "HUAK",
+   "madde": "4",
+   "alinti": [
+    "kayıtları gizli tutmakla yükümlüdür",
+    "taraflar ve görüşmelere katılan diğer kişiler de bu konudaki gizliliğe uymak zorundadırlar"
+   ]
+  },
+  {
+   "iddia": "Beyanların delil olamaması ve bağımsız deliller",
+   "kanun": "HUAK",
+   "madde": "5",
+   "alinti": [
+    "taraflarca ileri sürülen görüşler ve teklifler",
+    "herhangi bir vakıa veya iddianın kabulü",
+    "sadece arabuluculukta sunulmaları sebebiyle kabul edilemeyecek deliller haline gelmez"
+   ]
+  },
+  {
+   "iddia": "Tüketicinin ücretinin bütçeden karşılanması",
+   "kanun": "TKHK",
+   "madde": "73/A",
+   "alinti": [
+    "tüketicinin ödemesi gereken arabuluculuk ücreti, Adalet Bakanlığı bütçesinden karşılanır",
+    "iki saatlik ücret tutarını geçemez"
+   ]
+  },
+  {
+   "iddia": "İsteğe bağlı arabuluculukta ücret eşit",
+   "kanun": "HUAK",
+   "madde": "7",
+   "alinti": [
+    "ücret ile masraf taraflarca eşit olarak karşılanır"
+   ]
+  },
+  {
+   "iddia": "Anlaşma belgesinin ilam niteliği, şerh ve dava yasağı",
+   "kanun": "HUAK",
+   "madde": "18",
+   "alinti": [
+    "Bu şerhi içeren anlaşma, ilam niteliğinde belge sayılır",
+    "taraflar ve avukatları ile arabulucunun, ticari uyuşmazlıklar bakımından ise avukatlar ile arabulucunun birlikte imzaladıkları anlaşma belgesi, icra edilebilirlik şerhi aranmaksızın ilam niteliğinde belge sayılır",
+    "üzerinde anlaşılan hususlar hakkında taraflarca dava açılamaz"
+   ]
+  },
+  {
+   "iddia": "Bu uyuşmazlıklarda şerh zorunlu",
+   "kanun": "HUAK",
+   "madde": "18/B",
+   "alinti": [
+    "Bu madde kapsamında düzenlenen anlaşma belgesinin icra edilebilirliğine ilişkin şerhin alınması zorunlu"
+   ]
+  },
+  {
+   "iddia": "Taşınmaz devrinde şerh zorunlu",
+   "kanun": "HUAK",
+   "madde": "17/B",
+   "alinti": [
+    "Anlaşma belgesinin icra edilebilirliğine ilişkin şerhin alınması zorunlu olup"
+   ]
+  },
+  {
+   "iddia": "İsteğe bağlı süreçte başlangıç",
+   "kanun": "HUAK",
+   "madde": "16",
+   "alinti": [
+    "taraflarla arabulucu arasında sürecin devam ettirilmesi konusunda anlaşmaya varılıp bu durumun bir tutanakla belgelendirildiği tarihten itibaren işlemeye başlar"
+   ]
+  }
+ ],
+ "kararlar": []
+}

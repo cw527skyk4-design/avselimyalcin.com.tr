@@ -1,0 +1,146 @@
+{
+ "yazan": "yaz-diger",
+ "iddialar": [
+  {
+   "iddia": "Paylaşma biçimleri, aynen bölme, satış ve paydaşlar arasında artırma",
+   "kanun": "TMK",
+   "madde": "699",
+   "alinti": [
+    "malın aynen bölüşülmesi veya pazarlık ya da artırmayla satılarak bedelinin bölüşülmesi biçiminde gerçekleştirilir",
+    "eksik değerdeki parçaya para eklenerek denkleştirme sağlanmasına karar verir",
+    "önemli bir değer kaybına uğramadan bölünmesine olanak yoksa, açık artırmayla satışa hükmolunur",
+    "Satışın paydaşlar arasında artırmayla yapılmasına karar verilmesi, bütün paydaşların rızasına bağlıdır"
+   ]
+  },
+  {
+   "iddia": "Her paydaşın istem hakkı ve sınırları",
+   "kanun": "TMK",
+   "madde": "698",
+   "alinti": [
+    "paydaşlardan her biri malın paylaşılmasını isteyebilir",
+    "en çok on yıllık süre ile sınırlandırılabilir",
+    "resmî şekle bağlıdır",
+    "Uygun olmayan zamanda paylaşma isteminde bulunulamaz"
+   ]
+  },
+  {
+   "iddia": "Paylı mülkiyet ve payın devri",
+   "kanun": "TMK",
+   "madde": "688",
+   "alinti": [
+    "birden çok kimse, maddî olarak bölünmüş olmayan bir şeyin tamamına belli paylarla maliktir",
+    "Pay devredilebilir"
+   ]
+  },
+  {
+   "iddia": "Mirasçının paylaşma istemi, bütün verme, erteleme",
+   "kanun": "TMK",
+   "madde": "642",
+   "alinti": [
+    "her zaman mirasın paylaşılmasını isteyebilir",
+    "olanak varsa taşınmazlardan her birinin tamamının bir mirasçıya verilmesi suretiyle paylaştırmayı yapar",
+    "paylaşılmasının ertelenmesine karar verebilir"
+   ]
+  },
+  {
+   "iddia": "Sözleşmeden doğan toplulukta paylaşma yok",
+   "kanun": "TMK",
+   "madde": "702",
+   "alinti": [
+    "Sözleşmeden doğan topluluk devam ettiği sürece, paylaşma yapılamaz"
+   ]
+  },
+  {
+   "iddia": "Elbirliğinde belirlenmiş pay yok",
+   "kanun": "TMK",
+   "madde": "701",
+   "alinti": [
+    "Elbirliği mülkiyetinde ortakların belirlenmiş payları olmayıp"
+   ]
+  },
+  {
+   "iddia": "Kat mülkiyetli binanın bütünü için istenemez, bağımsız bölüm için istenebilir",
+   "kanun": "KMK",
+   "madde": "7",
+   "alinti": [
+    "Kat mülkiyetine veya kat irtifakına tabi olan gayrimenkulde ortaklığın giderilmesi istenemez",
+    "bunlarda ortaklığın giderilmesi istenebilir"
+   ]
+  },
+  {
+   "iddia": "Kat mülkiyetine çevirerek paylaştırma",
+   "kanun": "KMK",
+   "madde": "10",
+   "alinti": [
+    "paylar denkleştirilmek suretiyle bağımsız bölümlerin ortaklara ayrı ayrı tahsisine karar verebilir"
+   ]
+  },
+  {
+   "iddia": "Yasal önalım hakkı",
+   "kanun": "TMK",
+   "madde": "732",
+   "alinti": [
+    "üçüncü kişiye satması hâlinde, diğer paydaşlar önalım hakkını kullanabilirler"
+   ]
+  },
+  {
+   "iddia": "Cebrî artırmada önalım yok",
+   "kanun": "TMK",
+   "madde": "733",
+   "alinti": [
+    "cebrî artırmayla satışlarda önalım hakkı kullanılamaz"
+   ]
+  },
+  {
+   "iddia": "Satış memuru ve İİK hükümleri",
+   "kanun": "HMK",
+   "madde": "322",
+   "alinti": [
+    "hâkim satış için bir memur görevlendirir. Taşınır ve taşınmaz malların satışı İcra ve İflas Kanunu hükümlerine göre yapılır"
+   ]
+  },
+  {
+   "iddia": "Görevli mahkeme",
+   "kanun": "HMK",
+   "madde": "4",
+   "alinti": [
+    "Taşınır ve taşınmaz mal veya hakkın paylaştırılmasına ve ortaklığın giderilmesine ilişkin davaları"
+   ]
+  },
+  {
+   "iddia": "Kesin yetki ve birden fazla taşınmaz",
+   "kanun": "HMK",
+   "madde": "12",
+   "alinti": [
+    "taşınmazın bulunduğu yer mahkemesi kesin yetkilidir",
+    "taşınmazlardan birinin bulunduğu yerde, diğerleri hakkında da açılabilir"
+   ]
+  },
+  {
+   "iddia": "Arabuluculuk dava şartı",
+   "kanun": "HUAK",
+   "madde": "18/B",
+   "alinti": [
+    "Taşınır ve taşınmazların paylaştırılmasına ve ortaklığın giderilmesine ilişkin uyuşmazlıklar"
+   ]
+  },
+  {
+   "iddia": "Kullanma şeklini hâkim belirler",
+   "kanun": "TMK",
+   "madde": "693",
+   "alinti": [
+    "Uyuşmazlık hâlinde yararlanma ve kullanma şeklini hâkim belirler",
+    "zaman veya yer itibarıyla paydaşlar arasında bölünmesi"
+   ]
+  },
+  {
+   "iddia": "Elbirliğinin paylı mülkiyete çevrilmesi",
+   "kanun": "TMK",
+   "madde": "644",
+   "alinti": [
+    "elbirliği mülkiyetinin paylı mülkiyete dönüştürülmesi isteminde bulunduğu takdirde"
+   ]
+  }
+ ],
+ "kararlar": []
+}

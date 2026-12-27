@@ -1,0 +1,108 @@
+{
+ "yazan": "yaz-diger",
+ "iddialar": [
+  {
+   "iddia": "Paylaşım, kaçınamama, takip ve dava, gecikme tazminatı",
+   "kanun": "KMK",
+   "madde": "20",
+   "alinti": [
+    "bekçi giderlerine ve bunlar için toplanacak avansa eşit olarak",
+    "kendi arsa payı oranında",
+    "bu gider ve avans payını ödemekten kaçınamaz",
+    "diğer kat maliklerinden her biri veya yönetici tarafından, yönetim planına, bu Kanuna ve genel hükümlere göre dava açılabilir, icra takibi yapılabilir",
+    "ödemede geciktiği günler için aylık yüzde beş hesabıyla gecikme tazminatı ödemekle yükümlüdür"
+   ]
+  },
+  {
+   "iddia": "İşletme projesi, geçici proje ve belge niteliği",
+   "kanun": "KMK",
+   "madde": "37",
+   "alinti": [
+    "İşletme projesi kat malikleri genel kurulunda onaylanır",
+    "onaylanıncaya kadar yönetici, gecikmeksizin geçici bir işletme projesi yapar",
+    "İcra ve İflas Kanununun 68 inci maddesinin 1 inci fıkrasında belirtilen belgelerden sayılır"
+   ]
+  },
+  {
+   "iddia": "İtirazın kaldırılması altı ay içinde",
+   "kanun": "İİK",
+   "madde": "68",
+   "alinti": [
+    "itirazın kendisine tebliği tarihinden itibaren altı ay içinde",
+    "itirazın kaldırılmasını isteyebilir"
+   ]
+  },
+  {
+   "iddia": "Yedi gün içinde itiraz",
+   "kanun": "İİK",
+   "madde": "62",
+   "alinti": [
+    "ödeme emrinin tebliği tarihinden itibaren yedi gün içinde"
+   ]
+  },
+  {
+   "iddia": "İtiraz takibi durdurur",
+   "kanun": "İİK",
+   "madde": "66",
+   "alinti": [
+    "Müddeti içinde yapılan itiraz takibi durdurur"
+   ]
+  },
+  {
+   "iddia": "İtirazın iptali bir yıl içinde",
+   "kanun": "İİK",
+   "madde": "67",
+   "alinti": [
+    "itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak"
+   ]
+  },
+  {
+   "iddia": "Kat mülkiyeti uyuşmazlıklarında arabuluculuk",
+   "kanun": "HUAK",
+   "madde": "18/B",
+   "alinti": [
+    "634 sayılı Kat Mülkiyeti Kanunundan kaynaklanan uyuşmazlıklar"
+   ]
+  },
+  {
+   "iddia": "Kiracının sorumluluğu, kanuni ipotek, öncelik",
+   "kanun": "KMK",
+   "madde": "22",
+   "alinti": [
+    "müştereken ve müteselsilen sorumludur",
+    "ödemekle yükümlü olduğu kira miktarı ile sınırlı olup, yaptığı ödeme kira borcundan düşülür",
+    "varsa yöneticinin yoksa kat maliklerinden birinin yazılı istemiyle bu borç tutarı için, diğer kat malikleri lehine kanuni ipotek hakkı tescil edilir",
+    "olan alacakları önceliklidir"
+   ]
+  },
+  {
+   "iddia": "Mülkiyetin devri davası, çekilmezlik ve süre",
+   "kanun": "KMK",
+   "madde": "25",
+   "alinti": [
+    "onlar için çekilmez hale gelecek derecede ihlal ederse",
+    "iki takvim yılı içinde üç defa icra veya dava takibi yapılmasına sebep olunması",
+    "diğer kat maliklerinin sayı ve arsa payı çoğunluğuyla karar vermesine bağlıdır",
+    "öğrenilmesi tarihinden başlayarak altı ay ve her halde dava hakkının doğumundan başlayarak beş yıl içinde kullanılmazsa veya dava sebebi ortadan kalkmışsa düşer"
+   ]
+  },
+  {
+   "iddia": "Yöneticinin takip görevi",
+   "kanun": "KMK",
+   "madde": "35",
+   "alinti": [
+    "yönetim planında aksine hüküm olmadıkça, yönetici aşağıdaki işleri görür",
+    "yerine getirmiyen kat maliklerine karşı dava ve icra takibi yapılması"
+   ]
+  },
+  {
+   "iddia": "Yönetici vekil gibi sorumlu",
+   "kanun": "KMK",
+   "madde": "38",
+   "alinti": [
+    "kat maliklerine karşı aynen bir vekil gibi sorumludur"
+   ]
+  }
+ ],
+ "kararlar": []
+}
