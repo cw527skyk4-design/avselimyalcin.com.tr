@@ -1,0 +1,103 @@
+{
+ "yazan": "yaz-is-2",
+ "iddialar": [
+  {
+   "iddia": "Bir yıllık çalışma, izin süreleri, yaş ve yer altı kuralı, mevsimlik iş, vazgeçilmezlik",
+   "kanun": "İş K.",
+   "madde": "53",
+   "alinti": [
+    "deneme süresi de içinde olmak üzere, en az bir yıl çalışmış olan işçilere yıllık ücretli izin verilir",
+    "Yıllık ücretli izin hakkından vazgeçilemez",
+    "mevsimlik veya kampanya işlerinde çalışanlara bu Kanunun yıllık ücretli izinlere ilişkin hükümleri uygulanmaz",
+    "Bir yıldan beş yıla kadar (beş yıl dahil) olanlara ondört günden",
+    "Beş yıldan fazla onbeş yıldan az olanlara yirmi günden",
+    "Onbeş yıl (dahil) ve daha fazla olanlara yirmialtı günden",
+    "yıllık ücretli izin süreleri dörder gün arttırılarak uygulanır",
+    "onsekiz ve daha küçük yaştaki işçilerle elli ve daha yukarı yaştaki işçilere verilecek yıllık ücretli izin süresi yirmi günden az olamaz",
+    "Yıllık izin süreleri iş sözleşmeleri ve toplu iş sözleşmeleri ile artırılabilir"
+   ]
+  },
+  {
+   "iddia": "Sürelerin birleştirilmesi, eksik sürenin eklenmesi, kullanma yılı",
+   "kanun": "İş K.",
+   "madde": "54",
+   "alinti": [
+    "aynı işverenin bir veya çeşitli işyerlerinde çalıştıkları süreler birleştirilerek göz önüne alınır",
+    "bu boşlukları karşılayacak kadar hizmet süresi eklenir",
+    "yıllık iznini gelecek hizmet yılı içinde kullanır"
+   ]
+  },
+  {
+   "iddia": "Çalışılmış sayılan hâller",
+   "kanun": "İş K.",
+   "madde": "55",
+   "alinti": [
+    "uğradığı kaza veya tutulduğu hastalıktan ötürü işine gidemediği günler",
+    "doğumdan önce ve sonra çalıştırılmadıkları günler",
+    "Hafta tatili, ulusal bayram, genel tatil günleri",
+    "İşveren tarafından verilen diğer izinler"
+   ]
+  },
+  {
+   "iddia": "Hastalık ve kazada bildirimsiz fesih hakkı bildirim süresini altı hafta aşınca doğar",
+   "kanun": "İş K.",
+   "madde": "25",
+   "alinti": [
+    "işçinin hastalık, kaza, doğum ve gebelik gibi hallerde işveren için iş sözleşmesini bildirimsiz fesih hakkı",
+    "17 nci maddedeki bildirim sürelerini altı hafta aşmasından sonra doğar"
+   ]
+  },
+  {
+   "iddia": "Bildirim süreleri iki ile sekiz hafta; artırılabilir; uymayan taraf tazminat öder",
+   "kanun": "İş K.",
+   "madde": "17",
+   "alinti": [
+    "İşi altı aydan az sürmüş olan işçi için, bildirimin diğer tarafa yapılmasından başlayarak iki hafta sonra",
+    "İşi üç yıldan fazla sürmüş işçi için, bildirim yapılmasından başlayarak sekiz hafta sonra",
+    "Bu süreler asgari olup sözleşmeler ile artırılabilir",
+    "Bildirim şartına uymayan taraf, bildirim süresine ilişkin ücret tutarında tazminat ödemek zorundadır"
+   ]
+  },
+  {
+   "iddia": "Bölme, mahsup yasağı, tatil günleri, yol izni, kayıt, alt işveren",
+   "kanun": "İş K.",
+   "madde": "56",
+   "alinti": [
+    "Yıllık ücretli izin işveren tarafından bölünemez",
+    "tarafların anlaşması ile bir bölümü on günden aşağı olmamak üzere bölümler hâlinde kullanılabilir",
+    "dinlenme ve hastalık izinleri yıllık izne mahsup edilemez",
+    "ulusal bayram, hafta tatili ve genel tatil günleri izin süresinden sayılmaz",
+    "toplam dört güne kadar ücretsiz izin vermek zorundadır",
+    "izin kayıt belgesi tutmak zorundadır",
+    "aynı işyerinde çalıştıkları süreler dikkate alınarak hesaplanır"
+   ]
+  },
+  {
+   "iddia": "Evlenme ve ölüm hâlinde üç gün ücretli izin",
+   "kanun": "İş K.",
+   "madde": "ek 2",
+   "alinti": [
+    "çocuğunun ölümü hâlinde üç gün",
+    "ücretli izin verilir"
+   ]
+  },
+  {
+   "iddia": "İzin ücreti peşin veya avans; tatil ücretleri ayrıca",
+   "kanun": "İş K.",
+   "madde": "57",
+   "alinti": [
+    "izine başlamasından önce peşin olarak ödemek veya avans olarak vermek zorundadır",
+    "hafta tatili, ulusal bayram ve genel tatil ücretleri ayrıca ödenir"
+   ]
+  },
+  {
+   "iddia": "İzinde ücretli çalışmanın sonucu",
+   "kanun": "İş K.",
+   "madde": "58",
+   "alinti": [
+    "kendisine ödenen ücret işveren tarafından geri alınabilir"
+   ]
+  }
+ ],
+ "kararlar": []
+}

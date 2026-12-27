@@ -1,0 +1,147 @@
+{
+ "yazan": "yaz-is-2",
+ "iddialar": [
+  {
+   "iddia": "Deneme kaydı, iki ay, dört ay, ihbarsız ve tazminatsız fesih, saklı haklar",
+   "kanun": "İş K.",
+   "madde": "15",
+   "alinti": [
+    "Taraflarca iş sözleşmesine bir deneme kaydı konulduğunda, bunun süresi en çok iki ay olabilir",
+    "toplu iş sözleşmeleriyle dört aya kadar uzatılabilir",
+    "bildirim süresine gerek olmaksızın ve tazminatsız feshedebilir. İşçinin çalıştığı günler için ücret ve diğer hakları saklıdır"
+   ]
+  },
+  {
+   "iddia": "Bildirim süreleri iki ile sekiz hafta; artırılabilir; uymayan taraf tazminat öder",
+   "kanun": "İş K.",
+   "madde": "17",
+   "alinti": [
+    "İşi altı aydan az sürmüş olan işçi için, bildirimin diğer tarafa yapılmasından başlayarak iki hafta sonra",
+    "İşi üç yıldan fazla sürmüş işçi için, bildirim yapılmasından başlayarak sekiz hafta sonra",
+    "Bu süreler asgari olup sözleşmeler ile artırılabilir",
+    "Bildirim şartına uymayan taraf, bildirim süresine ilişkin ücret tutarında tazminat ödemek zorundadır"
+   ]
+  },
+  {
+   "iddia": "Yazılı belge verme yükümlülüğü",
+   "kanun": "İş K.",
+   "madde": "8",
+   "alinti": [
+    "en geç iki ay içinde genel ve özel çalışma koşullarını",
+    "Süresi bir ayı geçmeyen belirli süreli iş sözleşmelerinde bu fıkra hükmü uygulanmaz",
+    "en geç sona erme tarihinde işçiye yazılı olarak verilmesi zorunludur"
+   ]
+  },
+  {
+   "iddia": "Genel hizmet sözleşmesinde iki ay",
+   "kanun": "TBK",
+   "madde": "433",
+   "alinti": [
+    "iki ayı aşmamak koşuluyla deneme süresi koyabilirler"
+   ]
+  },
+  {
+   "iddia": "Sigortalılığın başlangıcı",
+   "kanun": "5510 s. K.",
+   "madde": "7",
+   "alinti": [
+    "bendi kapsamında sigortalı sayılanlar için çalışmaya",
+    "göreve başladıkları tarihten"
+   ]
+  },
+  {
+   "iddia": "İşe giriş bildirgesi zamanı ve istisnalar",
+   "kanun": "5510 s. K.",
+   "madde": "8",
+   "alinti": [
+    "sigortalılık başlangıç tarihinden önce, sigortalı işe giriş bildirgesi ile Kuruma bildirmekle yükümlüdür",
+    "İnşaat, balıkçılık ve tarım işyerlerinde işe başlatılacak sigortalılar için, en geç çalışmaya başlatıldığı gün",
+    "Kuruma ilk defa işyeri bildirgesi verilecek işyerlerinde"
+   ]
+  },
+  {
+   "iddia": "Ücretin ödenme zamanı ve sona ermede tam ödeme",
+   "kanun": "İş K.",
+   "madde": "32",
+   "alinti": [
+    "Ücret en geç ayda bir ödenir",
+    "İş sözleşmelerinin sona ermesinde, işçinin ücreti ile sözleşme ve Kanundan doğan para ile ölçülmesi mümkün menfaatlerinin tam olarak ödenmesi zorunludur"
+   ]
+  },
+  {
+   "iddia": "Fazla çalışma ücreti",
+   "kanun": "İş K.",
+   "madde": "41",
+   "alinti": [
+    "haftalık kırkbeş saati aşan çalışmalardır",
+    "saat başına düşen miktarının yüzde elli yükseltilmesi suretiyle ödenir"
+   ]
+  },
+  {
+   "iddia": "Genel tatil ücreti",
+   "kanun": "İş K.",
+   "madde": "47",
+   "alinti": [
+    "o günün ücretleri tam olarak, tatil yapmayarak çalışırlarsa ayrıca çalışılan her gün için bir günlük ücreti ödenir"
+   ]
+  },
+  {
+   "iddia": "Ayrım yasağı",
+   "kanun": "İş K.",
+   "madde": "5",
+   "alinti": [
+    "din ve mezhep ve benzeri sebeplere dayalı ayrım yapılamaz"
+   ]
+  },
+  {
+   "iddia": "İş güvenliği önlemleri",
+   "kanun": "TBK",
+   "madde": "417",
+   "alinti": [
+    "iş sağlığı ve güvenliğinin sağlanması için gerekli her türlü önlemi almak, araç ve gereçleri noksansız bulundurmak"
+   ]
+  },
+  {
+   "iddia": "İş kazasında ödenek",
+   "kanun": "5510 s. K.",
+   "madde": "18",
+   "alinti": [
+    "istirahat raporu alınmış olması şartıyla",
+    "İş kazası veya meslek hastalığı nedeniyle iş göremezliğe uğrayan sigortalıya her gün için"
+   ]
+  },
+  {
+   "iddia": "Deneme süresi izin hesabına dâhil",
+   "kanun": "İş K.",
+   "madde": "53",
+   "alinti": [
+    "deneme süresi de içinde olmak üzere, en az bir yıl çalışmış olan işçilere yıllık ücretli izin verilir"
+   ]
+  },
+  {
+   "iddia": "Kıdem işe başlama tarihinden hesaplanır",
+   "kanun": "1475 s. K.",
+   "madde": "14",
+   "alinti": [
+    "işçinin işe başladığı tarihten itibaren hizmet aktinin devamı süresince"
+   ]
+  },
+  {
+   "iddia": "İşçinin derhal fesih hakkı",
+   "kanun": "İş K.",
+   "madde": "24",
+   "alinti": [
+    "bildirim süresini beklemeksizin feshedebilir"
+   ]
+  },
+  {
+   "iddia": "İşverenin derhal fesih hakkı",
+   "kanun": "İş K.",
+   "madde": "25",
+   "alinti": [
+    "bildirim süresini beklemeksizin feshedebilir"
+   ]
+  }
+ ],
+ "kararlar": []
+}

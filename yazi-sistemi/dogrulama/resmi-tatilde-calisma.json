@@ -1,0 +1,136 @@
+{
+ "yazan": "yaz-is-2",
+ "iddialar": [
+  {
+   "iddia": "Tatilde çalışmayana tam ücret, çalışana ayrıca bir günlük ücret",
+   "kanun": "İş K.",
+   "madde": "47",
+   "alinti": [
+    "o günün ücretleri tam olarak, tatil yapmayarak çalışırlarsa ayrıca çalışılan her gün için bir günlük ücreti ödenir"
+   ]
+  },
+  {
+   "iddia": "29 Ekim ve başlangıcı",
+   "kanun": "2429 s. K.",
+   "madde": "1",
+   "alinti": [
+    "Bayram 28 Ekim günü saat 13.00'ten itibaren başlar ve 29 Ekim günü devam eder"
+   ]
+  },
+  {
+   "iddia": "Genel tatil günleri; 29 Ekim'de kapanma",
+   "kanun": "2429 s. K.",
+   "madde": "2",
+   "alinti": [
+    "23 Nisan günü Ulusal Egemenlik ve Çocuk Bayramıdır",
+    "19 Mayıs günü Atatürk'ü Anma ve Gençlik ve Spor Bayramı günüdür",
+    "30 Ağustos günü Zafer Bayramıdır",
+    "Ramazan Bayramı; Arefe günü saat 13.00'ten itibaren 3,5 gündür",
+    "Kurban Bayramı; Arefe günü saat 13.00'ten itibaren 4,5 gündür",
+    "1 Ocak günü yılbaşı tatili, 1 Mayıs günü Emek ve Dayanışma Günü ve 15 Temmuz günü Demokrasi ve Milli Birlik Günü tatilidir",
+    "29 Ekim günü özel işyerlerinin kapanması zorunludur"
+   ]
+  },
+  {
+   "iddia": "Sözleşme ya da onay",
+   "kanun": "İş K.",
+   "madde": "44",
+   "alinti": [
+    "toplu iş sözleşmesi veya iş sözleşmeleri ile kararlaştırılır",
+    "söz konusu günlerde çalışılması için işçinin onayı gereklidir"
+   ]
+  },
+  {
+   "iddia": "Tatil ücretinin hesabı; aylık ücretli",
+   "kanun": "İş K.",
+   "madde": "49",
+   "alinti": [
+    "İşçinin tatil günü ücreti çalıştığı günlere göre bir güne düşen ücretidir",
+    "aynı süre içinde çalıştığı günlere bölünmesi suretiyle hesaplanır",
+    "saat ücretinin yedibuçuk katıdır",
+    "mazeretli olduğu hallerde dahi aylığı tam olarak ödenen aylık ücretli işçilere",
+    "ulusal bayram ve genel tatil günlerinde çalışanlara ayrıca çalıştığı her gün için bir günlük ücreti ödenir"
+   ]
+  },
+  {
+   "iddia": "Hesaba katılmayan ödemeler",
+   "kanun": "İş K.",
+   "madde": "50",
+   "alinti": [
+    "Fazla çalışma karşılığı olarak alınan ücretler, primler",
+    "ücretlerin tespitinde hesaba katılmaz"
+   ]
+  },
+  {
+   "iddia": "Hafta tatili ve turizm istisnası",
+   "kanun": "İş K.",
+   "madde": "46",
+   "alinti": [
+    "yedi günlük bir zaman dilimi içinde kesintisiz en az yirmidört saat dinlenme (hafta tatili) verilir",
+    "işçinin yazılı talebi veya onayı ile hak kazandığı günü takip eden dört gün içinde kullandırılabilir",
+    "Çalışılmayan hafta tatili günü için işveren tarafından bir iş karşılığı olmaksızın o günün ücreti tam olarak ödenir"
+   ]
+  },
+  {
+   "iddia": "Telafi çalışması fazla çalışma sayılmaz; dört ay; günde üç saat; tatilde yasak",
+   "kanun": "İş K.",
+   "madde": "64",
+   "alinti": [
+    "işveren dört ay içinde çalışılmayan süreler için telafi çalışması yaptırabilir",
+    "Cumhurbaşkanı bu süreyi iki katına kadar artırmaya yetkilidir",
+    "fazla çalışma veya fazla sürelerle çalışma sayılmaz",
+    "aşmamak koşulu ile günde üç saatten fazla olamaz. Tatil günlerinde telafi çalışması yaptırılamaz"
+   ]
+  },
+  {
+   "iddia": "Tatil izin süresinden sayılmaz",
+   "kanun": "İş K.",
+   "madde": "56",
+   "alinti": [
+    "ulusal bayram, hafta tatili ve genel tatil günleri izin süresinden sayılmaz"
+   ]
+  },
+  {
+   "iddia": "İzne rastlayan tatil ücreti",
+   "kanun": "İş K.",
+   "madde": "57",
+   "alinti": [
+    "hafta tatili, ulusal bayram ve genel tatil ücretleri ayrıca ödenir"
+   ]
+  },
+  {
+   "iddia": "Geçici iş göremezlikte tatil",
+   "kanun": "İş K.",
+   "madde": "48",
+   "alinti": [
+    "geçici iş göremezlik ölçüsü üzerinden ödenir"
+   ]
+  },
+  {
+   "iddia": "Hesap pusulasında ekler ayrı gösterilir",
+   "kanun": "İş K.",
+   "madde": "37",
+   "alinti": [
+    "fazla çalışma, hafta tatili, bayram ve genel tatil ücretleri gibi asıl ücrete yapılan her çeşit eklemeler tutarının"
+   ]
+  },
+  {
+   "iddia": "Ücret alacağında zamanaşımı beş yıl",
+   "kanun": "İş K.",
+   "madde": "32",
+   "alinti": [
+    "Ücret alacaklarında zamanaşımı süresi beş yıldır"
+   ]
+  },
+  {
+   "iddia": "Arabulucuya başvuru dava şartı; başvurudan son tutanağa kadar zamanaşımı durur",
+   "kanun": "7036 s. K.",
+   "madde": "3",
+   "alinti": [
+    "işçi veya işveren alacağı ve tazminatı ile işe iade talebiyle açılan davalarda, arabulucuya başvurulmuş olması dava şartıdır",
+    "Arabuluculuk bürosuna başvurulmasından son tutanağın düzenlendiği tarihe kadar geçen sürede zamanaşımı durur ve hak düşürücü süre işlemez"
+   ]
+  }
+ ],
+ "kararlar": []
+}

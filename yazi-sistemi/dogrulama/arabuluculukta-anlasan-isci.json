@@ -1,0 +1,100 @@
+{
+ "yazan": "yaz-is-2",
+ "iddialar": [
+  {
+   "iddia": "Anlaşmanın kapsamı, dava yasağı, şerh ve ilam niteliği",
+   "kanun": "HUAK",
+   "madde": "18",
+   "alinti": [
+    "anlaşmanın kapsamı taraflarca belirlenir; anlaşma belgesi düzenlenmesi hâlinde bu belge taraflar ve arabulucu tarafından imzalanır",
+    "üzerinde anlaşılan hususlar hakkında taraflarca dava açılamaz",
+    "arabulucunun görev yaptığı yer sulh hukuk mahkemesinden talep edilebilir",
+    "içeriğinin arabuluculuğa ve cebri icraya elverişli olup olmadığı hususlarıyla sınırlıdır",
+    "Kanunlarda icra edilebilirlik şerhi alınmasının zorunlu kılındığı haller hariç, taraflar ve avukatları ile arabulucunun",
+    "icra edilebilirlik şerhi aranmaksızın ilam niteliğinde belge sayılır"
+   ]
+  },
+  {
+   "iddia": "Aydınlatma yükümlülüğü",
+   "kanun": "HUAK",
+   "madde": "11",
+   "alinti": [
+    "tarafları arabuluculuğun esasları, süreci ve sonuçları hakkında gerektiği gibi aydınlatmakla yükümlüdür"
+   ]
+  },
+  {
+   "iddia": "Tutanağın sonuçlarının açıklanması",
+   "kanun": "HUAK",
+   "madde": "17",
+   "alinti": [
+    "bu tutanak ve sonuçları konusunda taraflara gerekli açıklamaları yapar"
+   ]
+  },
+  {
+   "iddia": "Sürecin serbestliği",
+   "kanun": "HUAK",
+   "madde": "3",
+   "alinti": [
+    "sonuçlandırmak veya bu süreçten vazgeçmek konusunda serbesttirler"
+   ]
+  },
+  {
+   "iddia": "Dava şartı, son tutanak, katılmama, zamanaşımı",
+   "kanun": "7036 s. K.",
+   "madde": "3",
+   "alinti": [
+    "işçi veya işveren alacağı ve tazminatı ile işe iade talebiyle açılan davalarda, arabulucuya başvurulmuş olması dava şartıdır",
+    "Arabuluculuk bürosuna başvurulmasından son tutanağın düzenlendiği tarihe kadar geçen sürede zamanaşımı durur ve hak düşürücü süre işlemez",
+    "anlaşmaya varılamadığına ilişkin son tutanağın aslını",
+    "karşı tarafın ödemekle yükümlü olduğu yargılama giderlerinin yarısından sorumlu tutulur",
+    "belirlenen vekâlet ücretinin yarısına hükmedilir"
+   ]
+  },
+  {
+   "iddia": "İşe iadede bir ay ve iki hafta",
+   "kanun": "İş K.",
+   "madde": "20",
+   "alinti": [
+    "fesih bildiriminin tebliği tarihinden itibaren bir ay içinde işe iade talebiyle",
+    "son tutanağın düzenlendiği tarihten itibaren, iki hafta içinde iş mahkemesinde dava açılabilir"
+   ]
+  },
+  {
+   "iddia": "İşe iade anlaşmasının zorunlu unsurları",
+   "kanun": "İş K.",
+   "madde": "21",
+   "alinti": [
+    "İşe başlatma tarihini",
+    "ücret ve diğer hakların parasal miktarını",
+    "tazminatın parasal miktarını",
+    "Aksi takdirde anlaşma sağlanamamış sayılır ve son tutanak buna göre düzenlenir",
+    "kararlaştırılan tarihte işe başlamaması hâlinde fesih geçerli hâle gelir"
+   ]
+  },
+  {
+   "iddia": "Aldatma",
+   "kanun": "TBK",
+   "madde": "36",
+   "alinti": [
+    "diğerinin aldatması sonucu bir sözleşme yapmışsa, yanılması esaslı olmasa bile, sözleşmeyle bağlı değildir"
+   ]
+  },
+  {
+   "iddia": "Korkutma",
+   "kanun": "TBK",
+   "madde": "37",
+   "alinti": [
+    "korkutması sonucu bir sözleşme yapmışsa, sözleşmeyle bağlı değildir"
+   ]
+  },
+  {
+   "iddia": "Bir yıllık süre",
+   "kanun": "TBK",
+   "madde": "39",
+   "alinti": [
+    "bir yıl içinde sözleşme ile bağlı olmadığını bildirmez veya verdiği şeyi geri istemezse, sözleşmeyi onamış sayılır"
+   ]
+  }
+ ],
+ "kararlar": []
+}

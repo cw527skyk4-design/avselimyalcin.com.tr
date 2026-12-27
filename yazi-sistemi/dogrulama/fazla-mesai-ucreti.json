@@ -1,0 +1,115 @@
+{
+ "yazan": "yaz-is-2",
+ "iddialar": [
+  {
+   "iddia": "Fazla çalışmanın tanımı, zam oranları, serbest zaman, onay ve yıllık sınır; gece ve yer altı yasağı",
+   "kanun": "İş K.",
+   "madde": "41",
+   "alinti": [
+    "haftalık kırkbeş saati aşan çalışmalardır",
+    "normal çalışma ücretinin saat başına düşen miktarının yüzde elli yükseltilmesi suretiyle ödenir",
+    "saat başına düşen miktarının yüzde yirmibeş yükseltilmesiyle ödenir",
+    "fazla çalıştığı her saat karşılığında bir saat otuz dakikayı, fazla sürelerle çalıştığı her saat karşılığında bir saat onbeş dakikayı serbest zaman olarak kullanabilir",
+    "İşçi hak ettiği serbest zamanı altı ay zarfında, çalışma süreleri içinde ve ücretinde bir kesinti olmadan kullanır",
+    "69 uncu maddede belirtilen gece çalışmasında fazla çalışma yapılamaz",
+    "Fazla saatlerle çalışmak için işçinin onayının alınması gerekir",
+    "Fazla çalışma süresinin toplamı bir yılda ikiyüzyetmiş saatten fazla olamaz",
+    "haftalık otuz yedi buçuk saati aşan her bir saat fazla çalışma için",
+    "yüzde yüzden az olmamak üzere arttırılması"
+   ]
+  },
+  {
+   "iddia": "Kapsam dışı işler",
+   "kanun": "İş K.",
+   "madde": "4",
+   "alinti": [
+    "Deniz ve hava taşıma işlerinde",
+    "Ev hizmetlerinde"
+   ]
+  },
+  {
+   "iddia": "Hizmet sözleşmelerinde en az yüzde elli fazla ücret",
+   "kanun": "TBK",
+   "madde": "402",
+   "alinti": [
+    "fazla çalışma için işçiye normal çalışma ücretini en az yüzde elli fazlasıyla ödemekle yükümlüdür"
+   ]
+  },
+  {
+   "iddia": "Haftalık süre ve denkleştirme",
+   "kanun": "İş K.",
+   "madde": "63",
+   "alinti": [
+    "çalışma süresi haftada en çok kırkbeş saattir",
+    "günde onbir saati aşmamak koşulu ile farklı şekilde dağıtılabilir",
+    "iki aylık süre içinde işçinin haftalık ortalama çalışma süresi, normal haftalık çalışma süresini aşamaz",
+    "Denkleştirme süresi toplu iş sözleşmeleri ile dört aya kadar artırılabilir",
+    "denkleştirme süresi toplu iş sözleşmeleri ile altı aya kadar artırılabilir"
+   ]
+  },
+  {
+   "iddia": "Ara dinlenmesi süreye dâhil değil",
+   "kanun": "İş K.",
+   "madde": "68",
+   "alinti": [
+    "Ara dinlenmeleri çalışma süresinden sayılmaz"
+   ]
+  },
+  {
+   "iddia": "Çalışma süresinden sayılan hâller",
+   "kanun": "İş K.",
+   "madde": "66",
+   "alinti": [
+    "başka bir yerde çalıştırılmak üzere gönderilmeleri halinde yolda geçen süreler",
+    "çıkacak işi bekleyerek boş geçirdiği süreler"
+   ]
+  },
+  {
+   "iddia": "Telafi çalışması fazla çalışma sayılmaz; dört ay; günde üç saat; tatilde yasak",
+   "kanun": "İş K.",
+   "madde": "64",
+   "alinti": [
+    "işveren dört ay içinde çalışılmayan süreler için telafi çalışması yaptırabilir",
+    "Cumhurbaşkanı bu süreyi iki katına kadar artırmaya yetkilidir",
+    "fazla çalışma veya fazla sürelerle çalışma sayılmaz",
+    "aşmamak koşulu ile günde üç saatten fazla olamaz. Tatil günlerinde telafi çalışması yaptırılamaz"
+   ]
+  },
+  {
+   "iddia": "Zorunlu nedenlerle fazla çalışma",
+   "kanun": "İş K.",
+   "madde": "42",
+   "alinti": [
+    "hemen yapılması gerekli acele işlerde, yahut zorlayıcı sebeplerin ortaya çıkmasında, işyerinin normal çalışmasını sağlayacak dereceyi aşmamak koşulu ile",
+    "uygun bir dinlenme süresi verilmesi zorunludur",
+    "41 inci maddenin birinci, ikinci ve üçüncü fıkraları hükümleri uygulanır"
+   ]
+  },
+  {
+   "iddia": "Hesap pusulasında ekler ayrı gösterilir",
+   "kanun": "İş K.",
+   "madde": "37",
+   "alinti": [
+    "fazla çalışma, hafta tatili, bayram ve genel tatil ücretleri gibi asıl ücrete yapılan her çeşit eklemeler tutarının"
+   ]
+  },
+  {
+   "iddia": "Ücret alacağında zamanaşımı beş yıl",
+   "kanun": "İş K.",
+   "madde": "32",
+   "alinti": [
+    "Ücret alacaklarında zamanaşımı süresi beş yıldır"
+   ]
+  },
+  {
+   "iddia": "Arabulucuya başvuru dava şartı; başvurudan son tutanağa kadar zamanaşımı durur",
+   "kanun": "7036 s. K.",
+   "madde": "3",
+   "alinti": [
+    "işçi veya işveren alacağı ve tazminatı ile işe iade talebiyle açılan davalarda, arabulucuya başvurulmuş olması dava şartıdır",
+    "Arabuluculuk bürosuna başvurulmasından son tutanağın düzenlendiği tarihe kadar geçen sürede zamanaşımı durur ve hak düşürücü süre işlemez"
+   ]
+  }
+ ],
+ "kararlar": []
+}

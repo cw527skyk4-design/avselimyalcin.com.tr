@@ -1,0 +1,200 @@
+{
+ "yazan": "yaz-is-2",
+ "iddialar": [
+  {
+   "iddia": "İş kazası tanımı ve bildirim",
+   "kanun": "5510 s. K.",
+   "madde": "13",
+   "alinti": [
+    "Sigortalının işyerinde bulunduğu sırada",
+    "görevli olarak işyeri dışında başka bir yere gönderilmesi nedeniyle asıl işini yapmaksızın geçen zamanlarda",
+    "işverence sağlanan bir taşıtla işin yapıldığı yere gidiş gelişi sırasında",
+    "hemen veya sonradan bedenen ya da ruhen engelli hâle getiren olaydır",
+    "kolluk kuvvetlerine derhal ve Kuruma da en geç kazadan sonraki üç işgünü içinde",
+    "iş kazasının öğrenildiği tarihten itibaren başlar"
+   ]
+  },
+  {
+   "iddia": "Sağlanan haklar ve cenaze ödeneği",
+   "kanun": "5510 s. K.",
+   "madde": "16",
+   "alinti": [
+    "geçici iş göremezlik süresince günlük geçici iş göremezlik ödeneği verilmesi",
+    "Sigortalıya sürekli iş göremezlik geliri bağlanması",
+    "ölen sigortalı için cenaze ödeneği verilmesi"
+   ]
+  },
+  {
+   "iddia": "Günlük kazanç hesabı ve üst sınır",
+   "kanun": "5510 s. K.",
+   "madde": "17",
+   "alinti": [
+    "iş göremezliğin başladığı tarihten önceki oniki aydaki",
+    "önceki oniki ay içerisinde 180 günden az kısa vadeli sigorta primi bildirilmiş olanların geçici iş göremezlik ödeneğine esas tutulacak günlük kazanç tutarı"
+   ]
+  },
+  {
+   "iddia": "Geçici iş göremezlik ödeneği ve oranları",
+   "kanun": "5510 s. K.",
+   "madde": "18",
+   "alinti": [
+    "istirahat raporu alınmış olması şartıyla",
+    "İş kazası veya meslek hastalığı nedeniyle iş göremezliğe uğrayan sigortalıya her gün için",
+    "yatarak tedavilerde 17 nci maddeye göre hesaplanacak günlük kazancının yarısı, ayaktan tedavilerde ise üçte ikisidir"
+   ]
+  },
+  {
+   "iddia": "Sürekli iş göremezlik geliri",
+   "kanun": "5510 s. K.",
+   "madde": "19",
+   "alinti": [
+    "meslekte kazanma gücü en az %10 oranında azalmış bulunduğu tespit edilen",
+    "aylık kazancının %70'i oranında gelir bağlanır",
+    "iş göremezlik derecesi oranındaki tutarı kendisine ödenir",
+    "başka birinin sürekli bakımına muhtaç ise gelir",
+    "bağlama oranı %100 olarak uygulanır"
+   ]
+  },
+  {
+   "iddia": "Hak sahiplerine gelir",
+   "kanun": "5510 s. K.",
+   "madde": "20",
+   "alinti": [
+    "İş kazası veya meslek hastalığına bağlı nedenlerden dolayı ölen sigortalının hak sahiplerine"
+   ]
+  },
+  {
+   "iddia": "Süresinde bildirmeyen işverenden tahsil",
+   "kanun": "5510 s. K.",
+   "madde": "21",
+   "alinti": [
+    "bildirim tarihine kadar geçen süre için sigortalıya ödenecek geçici iş göremezlik ödeneği, Kurumca işverenden tahsil edilir"
+   ]
+  },
+  {
+   "iddia": "Sağlık hizmeti sunucusunun bildirimi",
+   "kanun": "6331 s. K.",
+   "madde": "14",
+   "alinti": [
+    "Sağlık hizmeti sunucuları kendilerine intikal eden iş kazalarını",
+    "en geç on gün içinde Sosyal Güvenlik Kurumuna bildirir"
+   ]
+  },
+  {
+   "iddia": "İşverenin önlem borcu ve sorumluluğu",
+   "kanun": "TBK",
+   "madde": "417",
+   "alinti": [
+    "iş sağlığı ve güvenliğinin sağlanması için gerekli her türlü önlemi almak, araç ve gereçleri noksansız bulundurmak",
+    "işçinin ölümü, vücut bütünlüğünün zedelenmesi veya kişilik haklarının ihlaline bağlı zararların tazmini, sözleşmeye aykırılıktan doğan sorumluluk hükümlerine tabidir"
+   ]
+  },
+  {
+   "iddia": "Destekten yoksun kalma",
+   "kanun": "TBK",
+   "madde": "53",
+   "alinti": [
+    "Ölenin desteğinden yoksun kalan kişilerin bu sebeple uğradıkları kayıplar"
+   ]
+  },
+  {
+   "iddia": "Bedensel zarar kalemleri",
+   "kanun": "TBK",
+   "madde": "54",
+   "alinti": [
+    "Çalışma gücünün azalmasından ya da yitirilmesinden doğan kayıplar",
+    "Ekonomik geleceğin sarsılmasından doğan kayıplar"
+   ]
+  },
+  {
+   "iddia": "Zarar görenin etkisi",
+   "kanun": "TBK",
+   "madde": "52",
+   "alinti": [
+    "zararın doğmasında ya da artmasında etkili olmuş",
+    "hâkim, tazminatı indirebilir veya tamamen kaldırabilir"
+   ]
+  },
+  {
+   "iddia": "Rücu edilemeyen ödemeler indirilemez",
+   "kanun": "TBK",
+   "madde": "55",
+   "alinti": [
+    "Kısmen veya tamamen rücu edilemeyen sosyal güvenlik ödemeleri",
+    "zarar veya tazminattan indirilemez"
+   ]
+  },
+  {
+   "iddia": "Manevi tazminat, yakınlar dâhil",
+   "kanun": "TBK",
+   "madde": "56",
+   "alinti": [
+    "zarar görene uygun bir miktar paranın manevi tazminat olarak ödenmesine karar verebilir",
+    "Ağır bedensel zarar veya ölüm hâlinde, zarar görenin veya ölenin yakınlarına da"
+   ]
+  },
+  {
+   "iddia": "Hastalık ve kazada bildirimsiz fesih hakkı bildirim süresini altı hafta aşınca doğar",
+   "kanun": "İş K.",
+   "madde": "25",
+   "alinti": [
+    "işçinin hastalık, kaza, doğum ve gebelik gibi hallerde işveren için iş sözleşmesini bildirimsiz fesih hakkı",
+    "17 nci maddedeki bildirim sürelerini altı hafta aşmasından sonra doğar"
+   ]
+  },
+  {
+   "iddia": "Bildirim süreleri iki ile sekiz hafta; artırılabilir; uymayan taraf tazminat öder",
+   "kanun": "İş K.",
+   "madde": "17",
+   "alinti": [
+    "İşi altı aydan az sürmüş olan işçi için, bildirimin diğer tarafa yapılmasından başlayarak iki hafta sonra",
+    "İşi üç yıldan fazla sürmüş işçi için, bildirim yapılmasından başlayarak sekiz hafta sonra",
+    "Bu süreler asgari olup sözleşmeler ile artırılabilir",
+    "Bildirim şartına uymayan taraf, bildirim süresine ilişkin ücret tutarında tazminat ödemek zorundadır"
+   ]
+  },
+  {
+   "iddia": "İş kazası tazminatında dava şartı yok",
+   "kanun": "7036 s. K.",
+   "madde": "3",
+   "alinti": [
+    "İş kazası veya meslek hastalığından kaynaklanan maddi ve manevi tazminat ile bunlarla ilgili tespit, itiraz ve rücu davaları hakkında birinci fıkra hükmü uygulanmaz"
+   ]
+  },
+  {
+   "iddia": "İş mahkemesinin görevi",
+   "kanun": "7036 s. K.",
+   "madde": "5",
+   "alinti": [
+    "iş ilişkisi nedeniyle sözleşmeden veya kanundan doğan her türlü hukuk uyuşmazlıklarına"
+   ]
+  },
+  {
+   "iddia": "Yetkili mahkemeler",
+   "kanun": "7036 s. K.",
+   "madde": "6",
+   "alinti": [
+    "yerleşim yeri mahkemesi ile işin veya işlemin yapıldığı yer mahkemesidir",
+    "iş kazasının veya zararın meydana geldiği yer ile zarar gören işçinin yerleşim yeri mahkemesi de yetkilidir"
+   ]
+  },
+  {
+   "iddia": "Kuruma başvuru ve altmış gün",
+   "kanun": "7036 s. K.",
+   "madde": "4",
+   "alinti": [
+    "dava açılmadan önce Sosyal Güvenlik Kurumuna başvurulması zorunludur",
+    "altmış gün içinde Kurumca cevap verilmezse talep reddedilmiş sayılır"
+   ]
+  },
+  {
+   "iddia": "On yıllık genel zamanaşımı",
+   "kanun": "TBK",
+   "madde": "146",
+   "alinti": [
+    "Kanunda aksine bir hüküm bulunmadıkça, her alacak on yıllık zamanaşımına tabidir"
+   ]
+  }
+ ],
+ "kararlar": []
+}

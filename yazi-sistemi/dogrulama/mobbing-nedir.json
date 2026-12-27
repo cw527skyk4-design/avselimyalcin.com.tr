@@ -1,0 +1,163 @@
+{
+ "yazan": "yaz-is-2",
+ "iddialar": [
+  {
+   "iddia": "İşverenin psikolojik tacize karşı önlem borcu ve sorumluluğu",
+   "kanun": "TBK",
+   "madde": "417",
+   "alinti": [
+    "işçinin kişiliğini korumak ve saygı göstermek ve işyerinde dürüstlük ilkelerine uygun bir düzeni sağlamakla",
+    "işçilerin psikolojik ve cinsel tacize uğramamaları ve bu tür tacizlere uğramış olanların daha fazla zarar görmemeleri için gerekli önlemleri almakla yükümlüdür",
+    "işçinin ölümü, vücut bütünlüğünün zedelenmesi veya kişilik haklarının ihlaline bağlı zararların tazmini, sözleşmeye aykırılıktan doğan sorumluluk hükümlerine tabidir"
+   ]
+  },
+  {
+   "iddia": "Haklı fesih sebepleri",
+   "kanun": "İş K.",
+   "madde": "24",
+   "alinti": [
+    "işçinin veya ailesi üyelerinden birinin şeref ve namusuna dokunacak şekilde sözler söyler, davranışlarda bulunursa veya işçiye cinsel tacizde bulunursa",
+    "sataşmada bulunur veya gözdağı verirse",
+    "şeref ve haysiyet kırıcı asılsız ağır isnad veya ithamlarda bulunursa",
+    "işyerinde cinsel tacize uğraması ve bu durumu işverene bildirmesine rağmen gerekli önlemler alınmazsa",
+    "yahut çalışma şartları uygulanmazsa"
+   ]
+  },
+  {
+   "iddia": "Kişilik hakkına saldırının hukuka aykırılığı",
+   "kanun": "TMK",
+   "madde": "24",
+   "alinti": [
+    "daha üstün nitelikte özel veya kamusal yarar ya da kanunun verdiği yetkinin kullanılması sebeplerinden biriyle haklı kılınmadıkça, kişilik haklarına yapılan her saldırı hukuka aykırıdır"
+   ]
+  },
+  {
+   "iddia": "Önleme, durdurma, tespit davaları",
+   "kanun": "TMK",
+   "madde": "25",
+   "alinti": [
+    "saldırı tehlikesinin önlenmesini, sürmekte olan saldırıya son verilmesini, sona ermiş olsa bile etkileri devam eden saldırının hukuka aykırılığının tespitini isteyebilir"
+   ]
+  },
+  {
+   "iddia": "Manevi tazminat",
+   "kanun": "TBK",
+   "madde": "58",
+   "alinti": [
+    "uğradığı manevi zarara karşılık manevi tazminat adı altında bir miktar para ödenmesini isteyebilir"
+   ]
+  },
+  {
+   "iddia": "Fesih yetkisi altı iş günü ve bir yıl içinde kullanılır; maddi çıkarda bir yıl uygulanmaz",
+   "kanun": "İş K.",
+   "madde": "26",
+   "alinti": [
+    "öğrendiği günden başlayarak altı iş günü geçtikten ve her halde fiilin gerçekleşmesinden itibaren bir yıl sonra kullanılamaz",
+    "işçinin olayda maddi çıkar sağlaması halinde bir yıllık süre uygulanmaz"
+   ]
+  },
+  {
+   "iddia": "Haklı fesihte bir yıllık hizmetle kıdem tazminatı; her tam yıl için 30 günlük ücret",
+   "kanun": "1475 s. K.",
+   "madde": "14",
+   "alinti": [
+    "İşçi tarafından bu Kanunun 16 ncı maddesi uyarınca",
+    "her geçen tam yıl için işverence işçiye 30 günlük ücreti tutarında kıdem tazminatı ödenir. Bir yıldan artan süreler için de aynı oran üzerinden ödeme yapılır"
+   ]
+  },
+  {
+   "iddia": "1475 sayılı Kanundaki atıflar 4857 sayılı Kanunun haklı fesih hükümlerine yapılmış sayılır",
+   "kanun": "İş K.",
+   "madde": "geçici 1",
+   "alinti": [
+    "Kanunun 16, 17 ve 26 ncı maddelerine yapılan atıflar, bu Kanunun 24, 25 ve 32 nci maddelerine yapılmış sayılır"
+   ]
+  },
+  {
+   "iddia": "Ayrımcılık tazminatı ve ispat kolaylığı",
+   "kanun": "İş K.",
+   "madde": "5",
+   "alinti": [
+    "İş ilişkisinde dil, ırk, renk, cinsiyet, engellilik, siyasal düşünce, felsefî inanç, din ve mezhep ve benzeri sebeplere dayalı ayrım yapılamaz",
+    "dört aya kadar ücreti tutarındaki uygun bir tazminattan başka yoksun bırakıldığı haklarını da talep edebilir",
+    "işveren böyle bir ihlalin mevcut olmadığını ispat etmekle yükümlü olur"
+   ]
+  },
+  {
+   "iddia": "Herkes hakkını dayandırdığı olguyu ispat eder",
+   "kanun": "TMK",
+   "madde": "6",
+   "alinti": [
+    "taraflardan her biri, hakkını dayandırdığı olguların varlığını ispatla yükümlüdür"
+   ]
+  },
+  {
+   "iddia": "Belge kavramı",
+   "kanun": "HMK",
+   "madde": "199",
+   "alinti": [
+    "görüntü veya ses kaydı gibi veriler ile elektronik ortamdaki veriler ve bunlara benzer bilgi taşıyıcıları bu Kanuna göre belgedir"
+   ]
+  },
+  {
+   "iddia": "Hukuka aykırı delil dikkate alınmaz",
+   "kanun": "HMK",
+   "madde": "189",
+   "alinti": [
+    "Hukuka aykırı olarak elde edilmiş olan deliller, mahkeme tarafından bir vakıanın ispatında dikkate alınamaz"
+   ]
+  },
+  {
+   "iddia": "Eziyet suçu",
+   "kanun": "TCK",
+   "madde": "96",
+   "alinti": [
+    "Bir kimsenin eziyet çekmesine yol açacak davranışları gerçekleştiren kişi"
+   ]
+  },
+  {
+   "iddia": "Cinsel taciz; aynı işyerinde çalışma kolaylığı",
+   "kanun": "TCK",
+   "madde": "105",
+   "alinti": [
+    "Bir kimseyi cinsel amaçlı olarak taciz eden kişi",
+    "Aynı işyerinde çalışmanın sağladığı kolaylıktan faydalanmak suretiyle",
+    "verilecek ceza yarı oranında artırılır"
+   ]
+  },
+  {
+   "iddia": "Tehdit suçu",
+   "kanun": "TCK",
+   "madde": "106",
+   "alinti": [
+    "saldırı gerçekleştireceğinden bahisle tehdit eden kişi"
+   ]
+  },
+  {
+   "iddia": "İş ve çalışma hürriyetinin ihlali",
+   "kanun": "TCK",
+   "madde": "117",
+   "alinti": [
+    "hukuka aykırı başka bir davranışla, iş ve çalışma hürriyetini ihlal eden kişiye"
+   ]
+  },
+  {
+   "iddia": "Hakaret suçu",
+   "kanun": "TCK",
+   "madde": "125",
+   "alinti": [
+    "bir kimsenin onur, şeref ve saygınlığına saldıran kişi"
+   ]
+  },
+  {
+   "iddia": "Dava şartı arabuluculuk; iş kazası istisnası",
+   "kanun": "7036 s. K.",
+   "madde": "3",
+   "alinti": [
+    "işçi veya işveren alacağı ve tazminatı ile işe iade talebiyle açılan davalarda, arabulucuya başvurulmuş olması dava şartıdır",
+    "İş kazası veya meslek hastalığından kaynaklanan maddi ve manevi tazminat ile bunlarla ilgili tespit, itiraz ve rücu davaları hakkında birinci fıkra hükmü uygulanmaz"
+   ]
+  }
+ ],
+ "kararlar": []
+}

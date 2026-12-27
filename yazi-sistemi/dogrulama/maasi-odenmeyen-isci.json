@@ -1,0 +1,102 @@
+{
+ "yazan": "yaz-is-2",
+ "iddialar": [
+  {
+   "iddia": "Yirmi gün, mücbir neden, faiz, fesih ve yerine işçi alma yasağı",
+   "kanun": "İş K.",
+   "madde": "34",
+   "alinti": [
+    "Ücreti ödeme gününden itibaren yirmi gün içinde mücbir bir neden dışında ödenmeyen işçi, iş görme borcunu yerine getirmekten kaçınabilir",
+    "dahi grev olarak nitelendirilemez",
+    "mevduata uygulanan en yüksek faiz oranı uygulanır",
+    "çalışmadıkları için feshedilemez ve yerine yeni işçi alınamaz, bu işler başkalarına yaptırılamaz"
+   ]
+  },
+  {
+   "iddia": "Ücretin ödenmemesi haklı fesih sebebi",
+   "kanun": "İş K.",
+   "madde": "24",
+   "alinti": [
+    "bildirim süresini beklemeksizin feshedebilir",
+    "işçinin ücreti kanun hükümleri veya sözleşme şartlarına uygun olarak hesap edilmez veya ödenmezse"
+   ]
+  },
+  {
+   "iddia": "Ücretin ödenme zamanı ve biçimi; zamanaşımı",
+   "kanun": "İş K.",
+   "madde": "32",
+   "alinti": [
+    "Ücret en geç ayda bir ödenir",
+    "ödeme süresi bir haftaya kadar indirilebilir",
+    "Türk parası ile işyerinde veya özel olarak açılan bir banka hesabına ödenir",
+    "diğer herhangi bir şekilde ücret ödemesi yapılamaz",
+    "Ücret alacaklarında zamanaşımı süresi beş yıldır"
+   ]
+  },
+  {
+   "iddia": "Fesih yetkisi altı iş günü ve bir yıl içinde kullanılır; maddi çıkarda bir yıl uygulanmaz",
+   "kanun": "İş K.",
+   "madde": "26",
+   "alinti": [
+    "öğrendiği günden başlayarak altı iş günü geçtikten ve her halde fiilin gerçekleşmesinden itibaren bir yıl sonra kullanılamaz",
+    "işçinin olayda maddi çıkar sağlaması halinde bir yıllık süre uygulanmaz"
+   ]
+  },
+  {
+   "iddia": "Haklı fesihte bir yıllık hizmetle kıdem tazminatı; her tam yıl için 30 günlük ücret",
+   "kanun": "1475 s. K.",
+   "madde": "14",
+   "alinti": [
+    "İşçi tarafından bu Kanunun 16 ncı maddesi uyarınca",
+    "her geçen tam yıl için işverence işçiye 30 günlük ücreti tutarında kıdem tazminatı ödenir. Bir yıldan artan süreler için de aynı oran üzerinden ödeme yapılır"
+   ]
+  },
+  {
+   "iddia": "1475 sayılı Kanundaki atıflar 4857 sayılı Kanunun haklı fesih hükümlerine yapılmış sayılır",
+   "kanun": "İş K.",
+   "madde": "geçici 1",
+   "alinti": [
+    "Kanunun 16, 17 ve 26 ncı maddelerine yapılan atıflar, bu Kanunun 24, 25 ve 32 nci maddelerine yapılmış sayılır"
+   ]
+  },
+  {
+   "iddia": "Müfettiş denetimi; sözleşme sürerken bireysel alacak başvurusu",
+   "kanun": "İş K.",
+   "madde": "91",
+   "alinti": [
+    "yetkili iş müfettişlerince yapılır",
+    "iş sözleşmesinin devam etmesi kaydıyla birinci fıkra hükmü uyarınca işlem yapılabilir"
+   ]
+  },
+  {
+   "iddia": "Asıl işverenin kontrol ve hak edişten ödeme yükümlülüğü",
+   "kanun": "İş K.",
+   "madde": "36",
+   "alinti": [
+    "işçinin başvurusu üzerine veya aylık olarak resen kontrol etmekle ve varsa ödenmeyen ücretleri hak edişlerinden keserek işçilerin banka hesabına yatırmakla yükümlüdür"
+   ]
+  },
+  {
+   "iddia": "Ücret Garanti Fonu",
+   "kanun": "4447 s. K.",
+   "madde": "ek 1",
+   "alinti": [
+    "konkordato ilan etmesi, işveren için aciz vesikası alınması, iflası",
+    "üç aylık ödenmeyen ücret alacaklarını karşılamak amacı ile",
+    "önceki son bir yıl içinde aynı işyerinde çalışmış olması koşulu esas alınarak temel ücret üzerinden ödeme yapılır",
+    "kazanç üst sınırını aşamaz"
+   ]
+  },
+  {
+   "iddia": "Dava şartı arabuluculuk, itirazın iptali dâhil; zamanaşımı durur",
+   "kanun": "7036 s. K.",
+   "madde": "3",
+   "alinti": [
+    "işçi veya işveren alacağı ve tazminatı ile işe iade talebiyle açılan davalarda, arabulucuya başvurulmuş olması dava şartıdır",
+    "Arabuluculuk bürosuna başvurulmasından son tutanağın düzenlendiği tarihe kadar geçen sürede zamanaşımı durur ve hak düşürücü süre işlemez",
+    "itirazın iptali, menfi tespit ve istirdat davaları hakkında birinci cümle hükmü uygulanır"
+   ]
+  }
+ ],
+ "kararlar": []
+}
