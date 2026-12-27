@@ -7,7 +7,7 @@ kontrol: 2026-12-27
 
 Miras kalan evin mülkiyeti, ölümle birlikte kendiliğinden mirasçılara geçer (TMK m. 599, 705). Tapudaki kayıt bu geçişi sonradan gösterir. Ancak mirasçıların evi satabilmesi veya üzerinde başka bir tasarruf işlemi yapabilmesi için mülkiyetin tapuya kendi adlarına tescil edilmiş olması gerekir (TMK m. 705).
 
-Miras kalan tarım arazilerinin devri ve bölünmesinde Toprak Koruma ve Arazi Kullanımı Kanunu'nun ayrı kuralları vardır; bunlar yazının kapsamı dışındadır.
+Miras kalan tarım arazilerinin devri ve bölünmesinde Toprak Koruma ve Arazi Kullanımı Kanunu'nun ayrı kuralları vardır; örneğin bölme ve paylaştırma Bakanlığın izniyle yapılır (5403 s. K. m. 8/B). Bu kurallar yazının kapsamı dışındadır.
 
 ## Tapuda tescil nasıl yapılır?
 

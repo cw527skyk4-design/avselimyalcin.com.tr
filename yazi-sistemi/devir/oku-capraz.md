@@ -9,7 +9,7 @@
 - TBK 55 (7589 s. K.): faiz kuralı yalnızca trafik yazısındaydı. `is-kazasi-gecirenin-haklari` ve `trafik-kazasi-tazminat` artık faiz, mahsup ve rücu edilemeyen ödeme kurallarını birlikte veriyor.
 - `trafik-kazasi-tazminat`: görevli mahkeme ve ticari davada arabuluculuk, `arac-deger-kaybi` ile aynı biçimde eklendi.
 - `ilamsiz-icra-takibi`: konutta haciz onayı (İİK 79/a). `uzlastirma-nedir`: kapsam dışı olan TCK 125'teki hakarettir.
-- `miras-nasil-paylasilir`, `miras-kalan-ev-tapu`: tarım arazilerindeki ayrı kurallar (5403 s. K. 8/B vd., resmî metinden okundu) kapsam dışı olarak belirtildi.
+- `miras-nasil-paylasilir`, `miras-kalan-ev-tapu`: tarım arazilerindeki ayrı kurallar (5403 s. K. m. 8/B) kapsam dışı olarak belirtildi.
 
 ## Kararsız kalınan noktalar
 

@@ -162,12 +162,21 @@
     "dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır",
     "Taşınır ve taşınmazların paylaştırılmasına ve ortaklığın giderilmesine ilişkin uyuşmazlıklar"
    ]
+  },
+  {
+   "iddia": "Mirasa konu tarım arazilerinde ayrı kurallar ve izin",
+   "kanun": "5403 s. K.",
+   "madde": "8/B",
+   "alinti": [
+    "tarımsal arazilerde mülkiyetin devri esastır",
+    "taksim ve vasıf değişikliği işlemleri Bakanlığın izni ile yapılır"
+   ]
   }
  ],
  "kararlar": [],
  "ikinciOkuma": {
   "okuyan": "oku-capraz",
   "tarih": "2026-12-27",
-  "ozet": "1907eec13ae8584e8e3f8a0b8e6b74f2b99816c854d5e68eab34e61023ee212a"
+  "ozet": "4d8f1220305d699bf71292d6acf7b629808ebe25a28602de01f578ce64784ad0"
  }
 }
