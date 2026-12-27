@@ -19,6 +19,8 @@ Kanun şunları koruma dışında bırakır: para, kıymetli evrak, altın, güm
 
 Satış bedelinin, satış ve gerektiğinde muhafaza masraflarını aşmayacağı belli olan şeyler ise ayrıca haczedilmez (İİK m. 85).
 
+Buradaki açıklamalar İcra ve İflas Kanunu'na göre yapılan hacizler içindir. Vergi gibi kamu alacaklarında ayrı bir kanun uygulanır ve ev eşyasına ilişkin koruma daha dardır. O kanun, vazgeçilemeyen mutfak takımı ile çok gerekli ev eşyası gibi sınırlı kalemleri korur (6183 s. K. m. 70).
+
 ## İcra memuru eve gelebilir mi?
 
 Gelebilir; ancak konutta haciz özel bir usule bağlıdır. İcra müdürü, haciz istenen yerin konut olduğunu belirlerse haciz kararı verir ve bu kararı icra mahkemesinin onayına sunar. Mahkeme en geç üç gün içinde dosya üzerinden inceleme yapar. Haciz işlemi, onay kararı icra dairesine bildirildikten sonra yapılır (İİK m. 79/a).
@@ -41,7 +43,7 @@ Borçlu ile başka birinin birlikte elinde bulundurduğu taşınır mal, borçlu
 
 Haczedilen malın kendisine ait olduğunu söyleyen kişi, haczi öğrendiği tarihten itibaren yedi gün içinde istihkak iddiasında, yani malın kendisine ait olduğu iddiasında bulunmalıdır. Aksi hâlde bu iddiayı aynı takipte ileri süremez (İİK m. 96).
 
-Alacaklı veya borçlu bu iddiaya itiraz ederse dosya icra mahkemesine gider. Mahkeme, takibin devam edip etmeyeceğine karar verir. Malın sahibi olduğunu söyleyen kişinin, bu kararın kendisine bildirilmesinden itibaren yedi gün içinde icra mahkemesinde istihkak davası açması gerekir (İİK m. 97).
+Alacaklı veya borçlu bu iddiaya itiraz ederse dosya icra mahkemesine gider. Mahkeme, takibin devam edip etmeyeceğine karar verir. Malın sahibi olduğunu söyleyen kişinin, bu kararın kendisine bildirilmesinden itibaren yedi gün içinde icra mahkemesinde istihkak davası açması gerekir. Açmazsa alacaklıya karşı iddiasından vazgeçmiş sayılır (İİK m. 97).
 
 ## Ev eşyası haczedilirse ne yapılabilir?
 

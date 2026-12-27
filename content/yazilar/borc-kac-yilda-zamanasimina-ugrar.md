@@ -21,12 +21,13 @@ Kanunda başka bir süre öngörülmemişse alacaklar on yılda zamanaşımına 
 | Bonoyu düzenleyene karşı alacak | Vadeden itibaren üç yıl (TTK m. 749, 778, 779) |
 | Çek hamilinin çek borçlularına başvurma hakkı | İbraz süresinin bitiminden itibaren üç yıl (TTK m. 814) |
 | Vergi gibi kamu alacakları | Vadeyi izleyen takvim yılı başından itibaren beş yıl (6183 s. K. m. 102) |
+| Sosyal Güvenlik Kurumunun prim alacakları | Kural olarak ödeme süresinin dolduğu yılı izleyen takvim yılı başından itibaren on yıl (5510 s. K. m. 93) |
 
 Eser sözleşmesinden, örneğin tadilat işinden doğan alacaklarda da süre beş yıldır. Yüklenicinin yükümlülüğünü ağır kusuruyla yerine getirmemesi bu kuralın dışındadır (TBK m. 147).
 
 Haksız fiil, ceza kanununun daha uzun zamanaşımı öngördüğü bir suç oluşturuyorsa tazminat için de o süre uygulanır (TBK m. 72).
 
-Tabloda bütün özel süreler yer almaz. Başka kanunlarda farklı süreler bulunabilir.
+Tabloda bütün özel süreler yer almaz. Başka kanunlarda farklı süreler bulunabilir. Aşağıdaki açıklamalar Borçlar Kanunu'na göredir; vergi ve prim gibi kamu alacakları kendi kanunlarına tabidir.
 
 ## Süre ne zaman başlar?
 
@@ -57,7 +58,8 @@ Hâkim, zamanaşımını kendiliğinden dikkate alamaz (TBK m. 161). Borçlunun 
 
 - **İlamsız takipte** ödeme emrinin tebliğinden itibaren yedi gün içinde icra dairesine itiraz edilir (İİK m. 62).
 - **Çek, bono veya poliçeye dayanan takipte** beş gün içinde icra mahkemesine başvurulur (İİK m. 168).
-- **Takip kesinleştikten sonra** dolan zamanaşımı için icra mahkemesine başvurulabilir (İİK m. 71).
+- **Mahkeme kararına dayanan takipte** icra emrinin tebliğinden itibaren yedi gün içinde icra mahkemesine başvurulur. Zamanaşımı icra emrinin tebliğinden sonra dolmuşsa süre aranmaz (İİK m. 33).
+- **İlamsız takip kesinleştikten sonra** dolan zamanaşımı için icra mahkemesine başvurulabilir (İİK m. 71).
 
 ## Zamanaşımına uğramış borç ödenirse
 

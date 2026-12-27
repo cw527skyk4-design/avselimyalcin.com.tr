@@ -9,17 +9,21 @@ kontrol: 2026-12-27
 
 ## Oran nasıl uygulanır?
 
-Aylık ücreti 40.000 TL olan bir işçiden bu kurala göre ayda 10.000 TL kesilir. İşçinin bakmak zorunda olduğu aile üyeleri için hâkimin takdir edeceği miktar, haczedilebilecek kısma dahil edilmez (İş K. m. 35).
+Örneğin aylık ücret 40.000 TL ise bu kurala göre ayda 10.000 TL kesilir. Bu tutarlar yalnızca hesabı göstermek içindir. İşçinin bakmak zorunda olduğu aile üyeleri için hâkimin takdir edeceği miktar, haczedilebilecek kısma dahil edilmez (İş K. m. 35).
 
 Dörtte birlik üst sınır, nafaka alacaklılarının haklarını etkilemez; kanun bu hakları saklı tutar (İş K. m. 35).
 
 ## Birden fazla haciz varsa
 
-Hacizler sıraya konur. Sıranın başındaki haczin kesintisi bitmeden sonraki haciz için kesintiye geçilemez (İİK m. 83). Yani iki ayrı borç için aynı ayda iki ayrı dörtte bir kesilmez; ikinci alacaklı sırasını bekler.
+Hacizler sıraya konur. Sıranın başındaki haczin kesintisi bitmeden sonraki haciz için kesintiye geçilemez (İİK m. 83). Yani sıraya giren iki ayrı borç için aynı ayda iki ayrı dörtte bir kesilmez; ikinci alacaklı sırasını bekler.
 
 ## Memurlar ve diğer çalışanlar
 
 İcra ve İflas Kanunu'ndaki kural bütün maaş ve ücretleri kapsar. Borçlunun ve ailesinin geçimi için gerekli görülen miktar ayrılır, kalan kısım haczedilebilir; kesinti dörtte birin altına inemez (İİK m. 83). İş Kanunu'ndaki dörtte birlik üst sınır ise işçi ücretleri için konmuştur (İş K. m. 35).
+
+## Vergi borcunda sınır nedir?
+
+Vergi gibi kamu alacakları ayrı bir kanuna göre takip edilir. Bu kanuna göre ücretten haczedilecek miktar üçte birden çok, dörtte birden az olamaz. Asgari ücreti aşmayan aylık gelirin ise onda birinden fazlası haczedilemez (6183 s. K. m. 71). İşçi ücretindeki dörtte birlik üst sınır, İş Kanunu'nda alacağın türüne göre ayrılmadan yazılmıştır; yalnızca nafaka alacaklılarının hakları saklı tutulmuştur (İş K. m. 35).
 
 ## Emekli maaşına haciz konur mu?
 
@@ -39,4 +43,4 @@ Bu yükümlülüğe uymayan işverenden, kesmediği veya göndermediği para ayr
 
 İcra dairesinin kanuna aykırı işlemine karşı icra mahkemesine şikâyet yoluyla başvurulabilir. Şikâyet, işlemin öğrenildiği tarihten başlayarak yedi gün içinde yapılır (İİK m. 16).
 
-Başvuruda maaş bordrosu, haciz yazısı ve varsa diğer icra dosyalarının bilgisi işe yarar. Bu belgeler, kesintinin dörtte biri aşıp aşmadığını ve sıraya uyulup uyulmadığını gösterir.
+Kesintinin dörtte biri aşıp aşmadığı maaş bordrosundan, sıraya uyulup uyulmadığı haciz yazılarının tarihlerinden görülebilir.

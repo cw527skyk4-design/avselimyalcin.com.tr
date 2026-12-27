@@ -39,18 +39,20 @@ Bir yıllık dava süresini kaçıran alacaklı, alacağını genel hükümlere 
 
 ## Haksız itirazın sonucu
 
-İtirazın iptali davasında itirazı haksız bulunan borçlu, alacaklının talebi üzerine, hükmedilen tutarın yüzde yirmisinden az olmayan bir tazminat ödemeye mahkûm edilir (İİK m. 67). İtirazın kaldırılması talebi esasa ilişkin nedenlerle kabul edilirse borçlu için, aynı nedenlerle reddedilirse alacaklı için, diğer tarafın talebi üzerine yine en az yüzde yirmi oranında tazminat vardır (İİK m. 68).
+İtirazın iptali davasında itirazı haksız bulunan borçlu, alacaklının talebi üzerine, hükmedilen tutarın yüzde yirmisinden az olmayan bir tazminat ödemeye mahkûm edilir. İtirazı veli, vasi veya mirasçı yapmışsa bunun için kötü niyetin de ispatlanması gerekir (İİK m. 67). İtirazın kesin kaldırılması talebi esasa ilişkin nedenlerle kabul edilirse borçlu için, aynı nedenlerle reddedilirse alacaklı için, diğer tarafın talebi üzerine yine en az yüzde yirmi oranında tazminat vardır (İİK m. 68). Geçici kaldırma talebinin kabulünde borçlu, reddinde alacaklı için de aynı oran geçerlidir (İİK m. 68/a).
 
 İmzasını inkâr eden borçlu, icra dairesinin yetki çevresi içindeyse, önceden bildirip belgelediği bir mazereti olmadıkça icra mahkemesindeki duruşmada bizzat bulunmak zorundadır. Mazeretsiz gelmezse itirazı geçici olarak kaldırılır ve senede dayanan alacağın yüzde onu oranında para cezasına karar verilir. Bunun için sonucun davetiyede yazılı olması şarttır (İİK m. 68/a).
+
+İtirazı geçici olarak kaldırılan borçlu, kararın kendisine bildirilmesinden itibaren yedi gün içinde borçtan kurtulma davası açabilir. Davanın görülebilmesi için alacağın yüzde on beşi, ilk duruşma gününe kadar para olarak veya kanunda sayılan bir teminatla yatırılır. Dava açılmaz veya reddedilirse kaldırma kararı kesinleşir (İİK m. 69).
 
 ## Yedi günlük kural hangi takiplerde farklıdır?
 
 Çek, bono veya poliçeye dayanan takipte borca ve imzaya itiraz, beş gün içinde dilekçeyle icra mahkemesine yapılır (İİK m. 168). Bu itiraz, satış dışındaki işlemleri kendiliğinden durdurmaz (İİK m. 169, 170).
 
-Mahkeme kararına dayanan takipte gelen belge icra emridir. Borçlu, yedi gün içinde icra mahkemesine başvurarak borcun ödendiğini, ertelendiğini veya zamanaşımına uğradığını ileri sürebilir (İİK m. 33).
+Mahkeme kararına dayanan takipte gelen belge icra emridir. Borçlu, yedi gün içinde icra mahkemesine başvurarak borcun ödendiğini, ertelendiğini veya zamanaşımına uğradığını ileri sürebilir. Ödeme veya erteleme iddiasının, kanunda sayılan resmî veya kabul edilmiş belgelerle gösterilmesi gerekir. İcra emrinin tebliğinden sonra gerçekleşen ödeme, erteleme veya zamanaşımı için yedi günlük süre aranmaz (İİK m. 33).
 
 ## Süre geçtiyse
 
-Kusuru olmayan bir engel yüzünden itiraz edemeyen borçlu, engelin kalktığı günden itibaren üç gün içinde, delilleriyle birlikte gecikmiş itirazda bulunabilir. Mazeret kabul edilirse takip durur (İİK m. 65).
+Kusuru olmayan bir engel yüzünden itiraz edemeyen borçlu, engelin kalktığı günden itibaren üç gün içinde, delilleriyle birlikte gecikmiş itirazda bulunabilir. Bu yol, haczedilen malın paraya çevrilmesi tamamlanıncaya kadar açıktır. Mazeret kabul edilirse takip durur (İİK m. 65).
 
-Bu şart yoksa borçlu olunmadığının tespiti için dava açılabilir (İİK m. 72).
+Bu şart yoksa borçlu olunmadığının tespiti için dava açılabilir. Bu davayı açmak takibi kendiliğinden durdurmaz (İİK m. 72).

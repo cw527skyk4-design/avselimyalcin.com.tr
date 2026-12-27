@@ -123,7 +123,36 @@
    "alinti": [
     "bu kararın kendisine tebliğinden itibaren üç gün içinde yukarıdaki maddede gösterildiği üzere beyanda bulunmaya mecburdur"
    ]
+  },
+  {
+   "iddia": "Tazminatta esas alınacak talep",
+   "kanun": "İİK",
+   "madde": "67",
+   "alinti": [
+    "kötü niyet tazminatı ve benzeri tazminatların tespitinde, takip talebi veya davadaki talep esas alınır"
+   ]
+  },
+  {
+   "iddia": "İş kazası istisnası",
+   "kanun": "7036 s. K.",
+   "madde": "3",
+   "alinti": [
+    "İş kazası veya meslek hastalığından kaynaklanan maddi ve manevi tazminat ile bunlarla ilgili tespit, itiraz ve rücu davaları hakkında birinci fıkra hükmü uygulanmaz"
+   ]
+  },
+  {
+   "iddia": "Tahliye istisnası",
+   "kanun": "HUAK",
+   "madde": "18/B",
+   "alinti": [
+    "Kiralanan taşınmazların 2004 sayılı Kanuna göre ilamsız icra yoluyla tahliyesine ilişkin hükümler hariç olmak üzere, kira ilişkisinden kaynaklanan uyuşmazlıklar"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-icra",
+  "tarih": "2026-12-27",
+  "ozet": "10cf8118da1a471d3e3a30e0139c074afcc6f69e7d2d15d17cc69ed97cd83249"
+ }
 }

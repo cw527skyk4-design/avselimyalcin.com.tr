@@ -99,7 +99,36 @@
     "bildirimin yapıldığı tarihten itibaren yirmi gün içinde ilgili icra dairesine teslim ettiği takdirde",
     "Bu davada üçüncü şahıs, takip borçlusuna borçlu olmadığını veya malın takip borçlusuna ait olmadığını ispat etmeye mecburdur"
    ]
+  },
+  {
+   "iddia": "İş kazası istisnası",
+   "kanun": "7036 s. K.",
+   "madde": "3",
+   "alinti": [
+    "İş kazası veya meslek hastalığından kaynaklanan maddi ve manevi tazminat ile bunlarla ilgili tespit, itiraz ve rücu davaları hakkında birinci fıkra hükmü uygulanmaz"
+   ]
+  },
+  {
+   "iddia": "Üçüncü kişinin tazminat riski",
+   "kanun": "İİK",
+   "madde": "89",
+   "alinti": [
+    "Üçüncü şahıs açtığı bu davayı kaybederse, mahkemece, dava konusu şeyin yüzde yirmisinden aşağı olmamak üzere bir tazminata mahkûm edilir"
+   ]
+  },
+  {
+   "iddia": "Alacaklının zararı hüküm kesinleşince alınır",
+   "kanun": "İİK",
+   "madde": "72",
+   "alinti": [
+    "Buna dair hükmün kesinleşmesi halinde alacaklı ihtiyati tedbir dolayısıyla alacağını geç almış bulunmaktan doğan zararlarını gösterilen teminattan alır"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-icra",
+  "tarih": "2026-12-27",
+  "ozet": "3773c6b57731e1da5aece4c6ccbc4fe0c01a0020056e83c5d8546750621e44f6"
+ }
 }

@@ -16,18 +16,21 @@ Buna karşılık icra takibi sırasında kanunun yüklediği bazı görevlere uy
 | Mal beyanında bulunmamak | Beyanda bulununcaya kadar, en çok üç ay hapisle zorlama (İİK m. 76) |
 | Gerçeğe aykırı mal beyanı | Üç aydan bir yıla kadar hapis cezası (İİK m. 338) |
 | İcra dairesindeki ödeme taahhüdünü ihlal | Üç aya kadar tazyik hapsi (İİK m. 340) |
+| Aciz belgesine bağlanan borçta, icra mahkemesinin belirlediği aylık ödemeyi yapmamak | Bir yıla kadar tazyik hapsi (İİK m. 338) |
 | Nafaka kararına uymamak | Üç aya kadar tazyik hapsi (İİK m. 344) |
 | Alacaklıyı zarara sokmak için mal kaçırmak | Altı aydan üç yıla kadar hapis ve adli para cezası (İİK m. 331) |
 
 Bu yaptırımların tamamı alacaklının talebine veya şikâyetine bağlıdır (İİK m. 76, 331, 338, 340, 344).
 
-Tazyik hapsi, kişiyi yükümlülüğünü yerine getirmeye zorlamak için uygulanan hapistir. Yükümlülük yerine getirilirse borçlu serbest bırakılır (İİK m. 340, 344).
+Tazyik hapsi, kişiyi yükümlülüğünü yerine getirmeye zorlamak için uygulanan hapistir. Yükümlülük yerine getirilirse borçlu serbest bırakılır (İİK m. 338, 340, 344).
+
+Aciz belgesi, alacağın karşılanamadığını gösteren belgedir. Hakkında bu belge alınmış borçlunun asgari ücretin üstünde bir geçim sürdürdüğü belirlenirse icra mahkemesi, bu sınırı aşan gelirin en az dörtte birinin her ay yatırılmasına karar verebilir. Alacaklının bunun için aciz belgesinden itibaren en geç beş yıl içinde başvurması gerekir (İİK m. 338).
 
 ## Mal beyanı
 
 Mal beyanında bulunmayan borçlu, alacaklının talebi üzerine icra mahkemesi kararıyla hapsedilebilir. Bu yola bir defa başvurulabilir. Beyan verilince hapis sona erer (İİK m. 76).
 
-Sonradan mal edinen veya geliri artan borçlunun da bunu yedi gün içinde bildirmesi gerekir. Geçerli bir mazereti olmadan bildirmeyen borçluya, malın durumuna göre on gün veya bir aya kadar disiplin hapsi verilebilir. Takip konusu borç tamamen ödenirse bu ceza düşer (İİK m. 339).
+Malı olmadığını veya yetersiz olduğunu bildiren ya da beyandan kaçınan borçlu, sonradan mal edinir veya geliri artarsa bunu yedi gün içinde bildirmek zorundadır (İİK m. 77). Geçerli bir mazereti olmadan bildirmeyen borçluya, malın durumuna göre on gün veya bir aya kadar disiplin hapsi verilebilir. Takip konusu borç tamamen ödenirse bu ceza düşer (İİK m. 339).
 
 ## Taksit taahhüdü
 
@@ -59,4 +62,4 @@ Alacak miktarı, aylık en yüksek brüt asgari ücretin altında kalan takipler
 
 ## Bu yazının kapsamı
 
-Vergi gibi kamu alacaklarında ayrı bir takip kanunu uygulanır. O kanunda da mal bildiriminde bulunmayan borçlu için üç ayı geçmeyen hapisle zorlama öngörülmüştür (6183 s. K. m. 55). Karşılıksız çeke ilişkin yaptırımlar ise ayrı bir kanunda düzenlenir ve burada ele alınmamıştır.
+Vergi gibi kamu alacaklarında ayrı bir takip kanunu uygulanır. O kanunda da mal bildiriminde bulunmayan borçlu için üç ayı geçmeyen hapisle zorlama öngörülmüştür (6183 s. K. m. 55, 60). Karşılıksız çeke ilişkin yaptırımlar ise ayrı bir kanunda düzenlenir ve burada ele alınmamıştır.

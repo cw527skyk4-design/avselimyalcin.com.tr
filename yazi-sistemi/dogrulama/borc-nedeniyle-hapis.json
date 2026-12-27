@@ -121,7 +121,37 @@
    "alinti": [
     "Amme alacağını vadesinde ödemiyenlere, 15 gün içinde borçlarını ödemeleri veya mal bildiriminde bulunmaları lüzumu bir “ödeme emri” ile tebliğ olunur"
    ]
+  },
+  {
+   "iddia": "Aciz belgesinden sonra aylık ödeme yükümlülüğü",
+   "kanun": "İİK",
+   "madde": "338",
+   "alinti": [
+    "aciz vesikası hamili alacaklının alacağının aciz vesikasına bağlanmasından en geç beş sene içinde müracaatı üzerine sabit olursa",
+    "borçlu hakkında bir yıla kadar tazyik hapsine karar verilir"
+   ]
+  },
+  {
+   "iddia": "Sonradan edinilen malı bildirme",
+   "kanun": "İİK",
+   "madde": "77",
+   "alinti": [
+    "sonradan kazandığı malları ve kazancında ve gelirinde vukua gelen tezayütleri yedi gün içinde"
+   ]
+  },
+  {
+   "iddia": "Kamu alacağında hapisle zorlama",
+   "kanun": "6183 s. K.",
+   "madde": "60",
+   "alinti": [
+    "mal bildiriminde bulununcaya kadar bir defaya mahsus olmak ve üç ayı geçmemek üzere hapisle tazyik olunur"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-icra",
+  "tarih": "2026-12-27",
+  "ozet": "47ad31299edc148e35be20d68dab0d4e562bc40a0164993d5691464106560f7d"
+ }
 }

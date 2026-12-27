@@ -29,13 +29,13 @@ Rızanın zamanı önemlidir. Haczi yasak veya sınırlı mal ve hakların hacze
 
 ## İcra ve İflas Kanunu'ndaki dörtte bir kuralı ne anlama gelir?
 
-İcra ve İflas Kanunu, emekli maaşlarını kısmen haczedilebilen gelirler arasında sayar ve haczedilecek miktarın dörtte birden az olamayacağını söyler (İİK m. 83). Sosyal güvenlik kanunundaki yasak ise Kurumun ödediği gelir ve aylıklar için ayrıca konmuştur ve bu aylıkların sıradan borçlar için haczini engeller (5510 s. K. m. 93).
+İcra ve İflas Kanunu, emekli maaşlarını kısmen haczedilebilen gelirler arasında sayar ve haczedilecek miktarın dörtte birden az olamayacağını söyler (İİK m. 83). Sosyal güvenlik kanunundaki yasak ise Kurumun ödediği gelir ve aylıklar için ayrıca konmuştur ve borçlunun rızası yoksa bu aylıkların sıradan borçlar için haczini engeller (5510 s. K. m. 93).
 
 Bu nedenle çalışan işçinin ücretinden yapılan dörtte birlik kesinti, emekli aylığına aynen uygulanmaz.
 
 ## Eski memur emeklileri
 
-5510 sayılı Kanun yürürlüğe girdiğinde 5434 sayılı Emekli Sandığı Kanunu'na göre aylık almakta olanlara, eski kanundaki şartları taşıdıkları sürece ödeme yapılmaya devam edilir (5510 s. K. geçici m. 4). Bu aylıkların haczi bu yazının konusu dışındadır.
+5510 sayılı Kanun yürürlüğe girdiğinde 5434 sayılı Emekli Sandığı Kanunu'na göre aylık almakta olanlara, eski kanundaki şartları taşıdıkları sürece ödeme yapılmaya devam edilir. O tarihten önce bu kanuna tabi memur olarak çalışmaya başlamış olanlar ile bunların dul ve yetimleri hakkında da kural olarak eski kanun uygulanır (5510 s. K. geçici m. 4). Bu aylıkların haczi bu yazının konusu dışındadır.
 
 Ordu ve zabıta hizmetlerinde malul olanlara bağlanan emekli maaşları ise İcra ve İflas Kanunu'nda haczedilemeyecekler arasında ayrıca sayılmıştır (İİK m. 82).
 
@@ -43,4 +43,4 @@ Ordu ve zabıta hizmetlerinde malul olanlara bağlanan emekli maaşları ise İc
 
 Kanuna aykırı hacze karşı icra mahkemesine şikâyet yoluyla başvurulabilir. Şikâyet, işlemin öğrenildiği tarihten itibaren yedi gün içinde yapılır (İİK m. 16).
 
-Başvuruda, kesintinin emekli aylığından yapıldığını gösteren hesap dökümü ile takibin hangi borca dayandığını gösteren icra dosyası bilgisi işe yarar. Bu belgeler, borcun iki istisnadan birine girip girmediğini ortaya koyar.
+Kesintinin emekli aylığından yapıldığı hesap dökümünden, borcun iki istisnadan birine girip girmediği icra dosyasından görülebilir.

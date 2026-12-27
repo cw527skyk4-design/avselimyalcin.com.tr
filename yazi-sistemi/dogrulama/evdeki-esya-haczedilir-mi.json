@@ -102,7 +102,29 @@
     "bütün alacaklarına yetecek miktarı haczolunur; ancak bu miktarı aşacak şekilde haciz yapılamaz",
     "Hasılatı paraya çevirme masraflarını ve icabında muhafaza ve idare masraflarını tecavüz etmeyeceği muhakkak olan şeyler haczolunmaz"
    ]
+  },
+  {
+   "iddia": "Kamu alacağında ayrı haczedilmezlik listesi",
+   "kanun": "6183 s. K.",
+   "madde": "70",
+   "alinti": [
+    "Vazgeçilmesi kabil olmıyan mutfak takımı ve pek lüzumlu ev eşyası",
+    "Borçlunun haline münasip evi"
+   ]
+  },
+  {
+   "iddia": "Süresinde dava açılmaması",
+   "kanun": "İİK",
+   "madde": "97",
+   "alinti": [
+    "Bu müddet zarfında dava edilmediği takdirde üçüncü şahıs alacaklıya karşı iddiasından vazgeçmiş sayılır"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-icra",
+  "tarih": "2026-12-27",
+  "ozet": "950b41c2cdf4303feee41aa498df1275cc4ce4426af4be82e341dba9bd9c1dfd"
+ }
 }

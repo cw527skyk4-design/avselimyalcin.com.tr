@@ -19,7 +19,7 @@ Süre ve başvuru yeri, gelen belgeye göre değişir. Tebliğ tarihi de not edi
 
 İcra emrinde borcun varlığı baştan tartışılmaz. Bu aşamada borcun ödendiği, ertelendiği veya zamanaşımına uğradığı ileri sürülebilir (İİK m. 33).
 
-Vergi gibi kamu alacakları için gönderilen ödeme emri ayrı bir kanuna tabidir ve on beş günlük süre verir (6183 s. K. m. 55). Aşağıdaki açıklamalar bu belgeler için geçerli değildir.
+Vergi gibi kamu alacakları için gönderilen ödeme emri ayrı bir kanuna tabidir ve borçluya on beş gün süre verir (6183 s. K. m. 55). Aşağıdaki açıklamalar bu belgeler için geçerli değildir.
 
 ## Borç doğruysa
 
@@ -48,8 +48,10 @@ Yedi günlük süre itirazsız geçince alacaklı haciz isteyebilir. Bunun için
 
 İtiraz etmeyen borçlunun aynı yedi gün içinde mal beyanında bulunması istenir (İİK m. 60). Mal beyanı, borca yetecek mal, alacak, kazanç ve gelirlerin icra dairesine yazılı veya sözlü olarak bildirilmesidir (İİK m. 74). Beyanda bulunmayan borçlu, alacaklının talebi üzerine icra mahkemesince beyanda bulununcaya kadar hapsedilebilir. Bu yola bir defa başvurulabilir ve hapis üç ayı geçemez (İİK m. 76).
 
+Nafaka alacakları dışında, alacak miktarı aylık en yüksek brüt asgari ücretin altında kalan takiplerde kanundaki disiplin ve tazyik hapsi uygulanmaz (İİK m. 354).
+
 ## Süre kaçırıldıysa
 
 Borçlu, kusuru olmayan bir engel yüzünden itiraz edememişse gecikmiş itirazda bulunabilir. Engelin kalktığı günden itibaren üç gün içinde, mazeretini gösteren delillerle birlikte itirazını bildirmesi gerekir. Bu yol, haczedilen malın paraya çevrilmesi tamamlanıncaya kadar açıktır (İİK m. 65).
 
-Böyle bir engel yoksa borçlu, borçlu olmadığının tespiti için menfi tespit davası açabilir. Borçlu olmadığı parayı ödemek zorunda kalan kişi de ödeme tarihinden itibaren bir yıl içinde paranın geri verilmesini dava edebilir (İİK m. 72).
+Böyle bir engel yoksa borçlu, borçlu olmadığının tespiti için menfi tespit davası açabilir. Dava açmak takibi kendiliğinden durdurmaz. İtiraz etmediği için borçlu olmadığı parayı tamamen ödemek zorunda kalan kişi de ödeme tarihinden itibaren bir yıl içinde paranın geri verilmesini dava edebilir (İİK m. 72).

@@ -98,7 +98,30 @@
     "bütün alacaklarına yetecek miktarı haczolunur; ancak bu miktarı aşacak şekilde haciz yapılamaz",
     "Hasılatı paraya çevirme masraflarını ve icabında muhafaza ve idare masraflarını tecavüz etmeyeceği muhakkak olan şeyler haczolunmaz"
    ]
+  },
+  {
+   "iddia": "Kamu alacağında ayrı haczedilmezlik listesi",
+   "kanun": "6183 s. K.",
+   "madde": "70",
+   "alinti": [
+    "Vazgeçilmesi kabil olmıyan mutfak takımı ve pek lüzumlu ev eşyası",
+    "Borçlunun haline münasip evi"
+   ]
+  },
+  {
+   "iddia": "Bağ bahçe ve hayvan yetiştiricisi",
+   "kanun": "İİK",
+   "madde": "82",
+   "alinti": [
+    "Borçlu bağ, bahçe veya meyva veya sebze yetiştiricisi ise kendisinin ve ailesinin geçimi için zaruri olan bağ bahçe",
+    "Geçimi hayvan yetiştirmeye münhasır olan borçlunun kendisi ve ailesinin maişetleri için zaruri olan miktarı"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-icra",
+  "tarih": "2026-12-27",
+  "ozet": "7ad303a815e522aabb8226254896ea643fc2b7e3814d2be8e5fa45db78c359ed"
+ }
 }

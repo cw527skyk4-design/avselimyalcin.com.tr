@@ -87,7 +87,21 @@
     "Öğrenci bursları",
     "Devlet malları ile mahsus kanunlarında haczi caiz olmadığı gösterilen mallar"
    ]
+  },
+  {
+   "iddia": "2008 öncesi memurlar hakkında eski kanun",
+   "kanun": "5510 s. K.",
+   "madde": "geçici 4",
+   "alinti": [
+    "kapsamına alınanlar, bu Kanunun yürürlüğe girdiği tarihten önce 5434 sayılı Kanun hükümlerine tabi olarak çalışmış olup",
+    "bunların dul ve yetimleri hakkında bu Kanunla yürürlükten kaldırılan hükümleri de dahil 5434 sayılı Kanun hükümlerine göre işlem yapılır"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-icra",
+  "tarih": "2026-12-27",
+  "ozet": "a30cea46e6bb2a4fa0ffe63fec530c09a059ac3419e4bd88874bba69f4e89c2a"
+ }
 }

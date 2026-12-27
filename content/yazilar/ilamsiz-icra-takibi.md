@@ -16,7 +16,7 @@ Belge, borçlu itiraz ettiğinde önem kazanır. Alacaklının, itirazı icra ma
 ## Hangi alacaklarda kullanılamaz?
 
 - Yabancı devlet aleyhine ve idari yargının görevine giren konularda ilamsız takip yapılamaz (İİK m. 42).
-- Alacak rehinle güvence altına alınmışsa alacaklı kural olarak önce rehnin paraya çevrilmesi yoluna başvurur. Rehin borcu karşılamazsa kalan kısım için haciz yoluyla takip yapılabilir. Konut finansmanından doğan alacaklar gibi istisnalar vardır (İİK m. 45).
+- Alacak rehinle güvence altına alınmışsa alacaklı kural olarak önce rehnin paraya çevrilmesi yoluna başvurur. Rehin borcu karşılamazsa kalan kısım için haciz yoluyla takip yapılabilir. Konut finansmanından doğan alacaklar ile çek, bono veya poliçeye dayanan alacaklar gibi istisnalar vardır (İİK m. 45, 167).
 
 Çek, bono veya poliçeye dayanan alacaklar için ayrıca özel bir takip yolu bulunur (İİK m. 167). Bu yolda borca ve imzaya itiraz süresi beş gündür ve itiraz icra mahkemesine yapılır (İİK m. 168).
 
@@ -31,8 +31,8 @@ Yetkiye itiraz eden borçlu, bunu borca ilişkin itirazıyla birlikte yapar (İ�
 1. **Takip talebi.** Yazılı, sözlü veya elektronik ortamda yapılır (İİK m. 58). Masrafları alacaklı peşin öder; bu masraflar sonuçta borçluya aittir (İİK m. 59).
 2. **Ödeme emri.** Takip talebinden itibaren en geç üç gün içinde tebliğe gönderilir (İİK m. 61). Emirde borcun yedi gün içinde ödenmesi veya itirazların aynı sürede bildirilmesi istenir (İİK m. 60).
 3. **Ödeme, itiraz veya sessizlik.** Borçlu, tebliğden itibaren yedi gün içinde icra dairesine itiraz edebilir (İİK m. 62). İtiraz edilmez ve borç ödenmezse takip devam eder (İİK m. 60).
-4. **Haciz.** Süre geçtikten sonra alacaklı haciz isteyebilir (İİK m. 78). İcra dairesi, talepten itibaren en geç üç gün içinde haczi yapar (İİK m. 79). Haciz, alacağı karşılayacak miktarı aşamaz (İİK m. 85).
-5. **Satış.** Hacizden itibaren bir yıl içinde haczedilen malın satışı istenebilir (İİK m. 106).
+4. **Haciz.** Süre geçtikten, itiraz edilmişse itiraz kaldırıldıktan sonra alacaklı haciz isteyebilir (İİK m. 78). İcra dairesi, talepten itibaren en geç üç gün içinde haczi yapar (İİK m. 79). Haciz, alacağı karşılayacak miktarı aşamaz (İİK m. 85).
+5. **Satış.** Hacizden itibaren bir yıl içinde haczedilen malın satışı istenebilir. Değer belirleme ve satış giderleri taleple birlikte peşin yatırılmazsa satış istenmemiş sayılır (İİK m. 106).
 
 ## Borçlu itiraz ederse
 
@@ -47,8 +47,8 @@ Alacaklı, itirazın kendisine tebliğinden itibaren bir yıl içinde mahkemede 
 | Haciz istemek | Ödeme emrinin tebliğinden itibaren bir yıl | Haciz isteme hakkı düşer, dosya işlemden kaldırılır (İİK m. 78) |
 | Satış istemek | Hacizden itibaren bir yıl | O mal üzerindeki haciz kalkar (İİK m. 106, 110) |
 
-İtiraz veya dava hâlinde, bunların tarihinden hükmün kesinleşmesine kadar geçen zaman, bir yıllık haciz isteme süresinin hesabına katılmaz. Dosyası işlemden kaldırılan alacaklı, yenileme talebinde bulunabilir. Yeniden haciz istenebilmesi için bu talebin borçluya tebliği gerekir (İİK m. 78).
+İtiraz veya dava hâlinde, bunların tarihinden hükmün kesinleşmesine kadar geçen zaman, bir yıllık haciz isteme süresinin hesabına katılmaz. İcra dairesinde taksit sözleşmesi yapılmışsa, sözleşmenin ihlaline kadar geçen zaman da sayılmaz. Dosyası işlemden kaldırılan alacaklı, yenileme talebinde bulunabilir. Yeniden haciz istenebilmesi için bu talebin borçluya tebliği gerekir (İİK m. 78).
 
 ## İlamlı takipten farkı
 
-İlamlı takip, mahkeme kararına veya kanunun aynı kurallara bağladığı belgelere, örneğin para borcunun kabulünü içeren ve noterin kendisinin düzenlediği senetlere dayanır (İİK m. 38). İlamsız takipte alacağın varlığı önceden bir mahkemece incelenmemiştir. Bu nedenle borçlunun icra dairesine bildireceği itiraz takibi durdurmaya yeter (İİK m. 62, 66).
+İlamlı takip, mahkeme kararına veya kanunun aynı kurallara bağladığı belgelere, örneğin para borcunun kabulünü içeren ve noterin kendisinin düzenlediği senetlere dayanır (İİK m. 38). İlamsız takipte böyle bir karar veya belge aranmaz. Borçlunun süresinde icra dairesine bildireceği itiraz da takibi durdurmaya yeter (İİK m. 62, 66).

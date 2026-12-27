@@ -132,7 +132,53 @@
     "Borçlu, icra takibinden önce veya takip sırasında borçlu bulunmadığını ispat için menfi tesbit davası açabilir",
     "borçlu olmadığı bir parayı tamamen ödemek mecburiyetinde kalan şahıs, ödediği tarihten itibaren bir sene içinde"
    ]
+  },
+  {
+   "iddia": "Geçici kaldırma sonrası borçtan kurtulma davası",
+   "kanun": "İİK",
+   "madde": "69",
+   "alinti": [
+    "yedi gün içinde borçlu, takibin yapıldığı mahal veya alacaklının yerleşim yeri mahkemesinde borçtan kurtulma davası açabilir",
+    "Borçlu yukarda yazılı müddet içinde dava etmez veya davası reddolunursa itirazın kaldırılması kararı ve varsa muvakkat haciz kesinleşir"
+   ]
+  },
+  {
+   "iddia": "Geçici kaldırmada tazminat",
+   "kanun": "İİK",
+   "madde": "68/a",
+   "alinti": [
+    "İtirazın muvakkaten kaldırılması talebinin kabulü halinde borçlu, bu talebin reddi halinde ise alacaklı, diğer tarafın talebi üzerine yüzde yirmiden aşağı olmamak üzere tazminata mahkum edilir"
+   ]
+  },
+  {
+   "iddia": "İcra emrinden sonraki sebepler ve belge şartı",
+   "kanun": "İİK",
+   "madde": "33",
+   "alinti": [
+    "İcra emrinin tebliğinden sonraki devrede tahakkuk etmiş itfa, imhal, veya zamanaşımına dayanan geri bırakma istekleri her zaman yapılabilir"
+   ]
+  },
+  {
+   "iddia": "Temsilci veya mirasçının itirazında kötü niyet",
+   "kanun": "İİK",
+   "madde": "67",
+   "alinti": [
+    "İtiraz eden veli, vasi veya mirasçı ise, borçlu hakkında tazminat hükmolunması kötü niyetin sübutuna bağlıdır"
+   ]
+  },
+  {
+   "iddia": "Gecikmiş itirazın son sınırı",
+   "kanun": "İİK",
+   "madde": "65",
+   "alinti": [
+    "paraya çevirme muamelesi bitinceye kadar itiraz edebilir"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-icra",
+  "tarih": "2026-12-27",
+  "ozet": "3849187d02e11c1cc1794169d6afbbafa4475cb8b40e1f963d88662f9ae4216d"
+ }
 }

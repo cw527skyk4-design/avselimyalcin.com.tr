@@ -174,7 +174,36 @@
     "Bir malın satılması kanuni müddet içinde istenmez",
     "o mal üzerindeki haciz kalkar"
    ]
+  },
+  {
+   "iddia": "Kambiyo takibinde beş günlük itiraz",
+   "kanun": "İİK",
+   "madde": "168",
+   "alinti": [
+    "beş gün içinde icra mahkemesine bir dilekçe ile bildirerek"
+   ]
+  },
+  {
+   "iddia": "Taksit sözleşmesinde satış isteme süresi işlemez",
+   "kanun": "İİK",
+   "madde": "111",
+   "alinti": [
+    "Borçlu ile alacaklının borcun taksitlendirilmesi için icra dairesinde yapacakları sözleşme veya sözleşmelerin devamı süresince 106 ve 150/e maddelerindeki süreler işlemez"
+   ]
+  },
+  {
+   "iddia": "Tahsil dairesinin banka hesabına haciz bildirisi",
+   "kanun": "6183 s. K.",
+   "madde": "79",
+   "alinti": [
+    "Tahsil dairelerince düzenlenen haciz bildirileri; amme borçlusunun hak ve alacaklarının bulunabileceği bankaların şubelerine doğrudan"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-icra",
+  "tarih": "2026-12-27",
+  "ozet": "3273ff43236d0b43285cdb34670ab57f8345d6067216e1ab87741b8cb084d668"
+ }
 }

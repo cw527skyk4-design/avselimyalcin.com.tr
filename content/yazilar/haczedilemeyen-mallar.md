@@ -28,7 +28,11 @@ Aşağıdakiler de haczedilemeyen mallardandır (İİK m. 82):
 - Sanat ve meslek için gerekli alet ve kitaplar
 - Küçük nakliye işiyle geçinenlerin geçimini sağlayan taşıtları
 - Çiftçinin kendisinin ve ailesinin geçimi için zorunlu arazisi, çift hayvanları, taşıtları ve tarım aletleri
-- Borçlu ve ailesi için gerekliyse, borçlunun seçeceği bir süt ineği veya mandası ya da üç keçi veya koyun ile bunların üç aylık yemi
+- Borçlu ve ailesi için gerekliyse, borçlunun seçeceği bir süt ineği veya mandası ya da üç keçi veya koyun ile bunların üç aylık yem ve yataklığı
+- Bağ, bahçe, meyve veya sebze yetiştiricisinin ve ailesinin geçimi için zorunlu bağ, bahçe ve aletleri
+- Geçimi yalnızca hayvan yetiştirmeye bağlı olanın kendisi ve ailesi için zorunlu hayvanları ile bunların üç aylık yem ve yataklığı
+
+Liste bütün maddeyi kapsamaz; devlet malları ve özel kanunlarında haczi yasaklanan mallar da haczedilemez (İİK m. 82).
 
 Ev için sözü edilen iki sınır, bu listedeki meslek ve tarım malları için de geçerlidir. Yani borç o malın bedelinden doğmuşsa koruma yoktur; malın değeri fazlaysa satılıp bedelinin uygun kısmı borçluya bırakılır. Süt hayvanları için yalnızca birinci sınır vardır (İİK m. 82).
 
@@ -39,7 +43,7 @@ Ev için sözü edilen iki sınır, bu listedeki meslek ve tarım malları için
 | Öğrenci bursu | Haczedilemez (İİK m. 82) |
 | Vücut veya sağlık zararı için ödenen tazminat | Haczedilemez (İİK m. 82) |
 | Yardım sandığı veya derneğinin hastalık, ihtiyaç ve ölüm gibi hâllerde bağladığı maaş | Haczedilemez (İİK m. 82) |
-| Sosyal Güvenlik Kurumunun bağladığı emekli aylığı | Kurum alacağı ve nafaka borcu dışında haczedilemez (5510 s. K. m. 93) |
+| Sosyal Güvenlik Kurumunun bağladığı emekli aylığı | Kurum alacağı ve nafaka borcu dışında, borçlunun rızası yoksa haczedilemez (5510 s. K. m. 93) |
 | İşçi ücreti | Dörtte birinden fazlası haczedilemez; nafaka alacaklılarının hakları saklıdır (İş K. m. 35) |
 
 Diğer maaş ve ücretlerde, borçlunun ve ailesinin geçimi için gerekli görülen miktar ayrıldıktan sonra kalan kısım haczedilebilir. Haczedilen miktar dörtte birden az olamaz (İİK m. 83).
@@ -47,6 +51,10 @@ Diğer maaş ve ücretlerde, borçlunun ve ailesinin geçimi için gerekli gör�
 ## Haczin genel sınırı
 
 Haciz, alacağı faiz ve masraflarıyla karşılayacak miktarla sınırlıdır; bunu aşan haciz yapılamaz. Satış bedelinin, satış ve gerektiğinde muhafaza masraflarını aşmayacağı belli olan şeyler de haczedilmez (İİK m. 85).
+
+## Vergi borcunda aynı liste mi uygulanır?
+
+Vergi gibi kamu alacakları ayrı bir kanuna göre takip edilir ve o kanunun kendi listesi vardır. Borçlunun hâline uygun evi bu listede de yer alır. Ev eşyasında ise koruma daha dardır; vazgeçilemeyen mutfak takımı ve çok gerekli ev eşyası gibi sınırlı kalemler sayılır (6183 s. K. m. 70).
 
 ## Önceden "haczedilebilir" diye imza atılmışsa
 

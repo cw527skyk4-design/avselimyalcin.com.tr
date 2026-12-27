@@ -165,7 +165,28 @@
    "alinti": [
     "Takip masrafları borçluya aittir. Alacaklı, yapılmasını talep ettiği muamelenin masrafını"
    ]
+  },
+  {
+   "iddia": "Düşük tutarlı takiplerde tazyik hapsi uygulanmaz",
+   "kanun": "İİK",
+   "madde": "354",
+   "alinti": [
+    "Nafaka alacaklarına ilişkin takipler hariç, alacak miktarı Asgari Ücret Tespit Komisyonu tarafından her yıl belirlenen aylık en yüksek brüt asgari ücret tutarının altında kalan takiplerde bu Kanunda öngörülen disiplin ve tazyik hapsi uygulanmaz"
+   ]
+  },
+  {
+   "iddia": "Takipten sonra açılan dava takibi durdurmaz",
+   "kanun": "İİK",
+   "madde": "72",
+   "alinti": [
+    "İcra takibinden sonra açılan menfi tesbit davasında ihtiyati tedbir yolu ile takibin durdurulmasına karar verilemez"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-icra",
+  "tarih": "2026-12-27",
+  "ozet": "b26a1d43a1668429fae441ed92ccd68d32197ac1542021360339148498c4816c"
+ }
 }

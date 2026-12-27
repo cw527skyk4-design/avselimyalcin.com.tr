@@ -24,7 +24,7 @@ Alacaklı, alacağının varlığını genel hükümlere göre ispat eder (İİK
 - **Borçlu**, itirazının haksız olduğuna karar verilirse tazminat öder. İtirazı veli, vasi veya mirasçı yapmışsa kötü niyetin de ispatlanması gerekir.
 - **Alacaklı**, takibinde haksız ve kötü niyetli görülürse tazminat öder.
 
-Tazminata, karşı tarafın talebi üzerine hükmedilir. Miktarı, reddedilen veya hükmedilen tutarın yüzde yirmisinden az olamaz (İİK m. 67). Örneğin hükmedilen alacak 100.000 TL ise tazminat en az 20.000 TL olur. Bu tutarlar yalnızca hesabı göstermek içindir.
+Tazminata, karşı tarafın talebi üzerine hükmedilir. Miktarı, reddedilen veya hükmedilen tutarın yüzde yirmisinden az olamaz. Tazminat belirlenirken takip talebi veya davadaki talep esas alınır (İİK m. 67). Örneğin takipte ve davada istenen 100.000 TL'nin tamamına hükmedilirse tazminat en az 20.000 TL olur. Bu tutarlar yalnızca hesabı göstermek içindir.
 
 ## Davadan önce arabuluculuk gerekir mi?
 
@@ -33,9 +33,9 @@ Bu, alacağın kaynağına bağlıdır. Aşağıdaki uyuşmazlıklarda dava açm
 | Uyuşmazlık | Dayanak |
 |---|---|
 | Konusu para olan ticari davalar | (TTK m. 5/A) |
-| İşçi veya işveren alacağı ve tazminatı | (7036 s. K. m. 3) |
+| İşçi veya işveren alacağı ve tazminatı (iş kazası ve meslek hastalığı tazminatı hariç) | (7036 s. K. m. 3) |
 | Tüketici mahkemesinde görülen uyuşmazlıklar | (TKHK m. 73/A) |
-| Kira ilişkisi ve kat mülkiyeti uyuşmazlıkları | (HUAK m. 18/B) |
+| Kira ilişkisi (ilamsız icra yoluyla tahliye hükümleri hariç) ve kat mülkiyeti uyuşmazlıkları | (HUAK m. 18/B) |
 
 Tüketici uyuşmazlıklarında istisnalar vardır. Örneğin tüketici hakem heyetinin görevine giren uyuşmazlıklarda bu zorunluluk uygulanmaz (TKHK m. 73/A).
 

@@ -213,7 +213,29 @@
    "alinti": [
     "Asıl alacak zamanaşımına uğrayınca, ona bağlı faiz ve diğer alacaklar da zamanaşımına uğramış olur"
    ]
+  },
+  {
+   "iddia": "Prim alacaklarında on yıl",
+   "kanun": "5510 s. K.",
+   "madde": "93",
+   "alinti": [
+    "Kurumun prim ve diğer alacakları ödeme süresinin dolduğu tarihi takip eden takvim yılı başından başlayarak on yıllık zamanaşımına tâbidir"
+   ]
+  },
+  {
+   "iddia": "İlamlı takipte zamanaşımı itirazı",
+   "kanun": "İİK",
+   "madde": "33",
+   "alinti": [
+    "İcra emrinin tebliği üzerine borçlu yedi gün içinde dilekçe ile icra mahkemesine başvurarak borcun zamanaşımına uğradığı",
+    "İcra emrinin tebliğinden sonraki devrede tahakkuk etmiş itfa, imhal, veya zamanaşımına dayanan geri bırakma istekleri her zaman yapılabilir"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-icra",
+  "tarih": "2026-12-27",
+  "ozet": "b726f3e772bd3ec8a3446d5b5956f70e6051379d8867a07967f8a18392f2b7a2"
+ }
 }

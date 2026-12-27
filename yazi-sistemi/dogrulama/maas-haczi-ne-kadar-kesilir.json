@@ -64,7 +64,21 @@
     "icra mahkemesine şikayet olunabilir",
     "öğrenildiği tarihten yedi gün içinde yapılır"
    ]
+  },
+  {
+   "iddia": "Kamu alacağında ücret haczi sınırları",
+   "kanun": "6183 s. K.",
+   "madde": "71",
+   "alinti": [
+    "Ancak haczolunacak miktar bunların üçte birinden çok dörtte birinden az olamaz",
+    "Asgari ücreti aşmayan aylık gelirlerin onda birinden fazlası haczolunamaz"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-icra",
+  "tarih": "2026-12-27",
+  "ozet": "8e660d01f963d3d3cee809d5e5c248c60cffd4bf58a50bfd47ac2b87d4a7b670"
+ }
 }

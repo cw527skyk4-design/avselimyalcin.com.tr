@@ -186,7 +186,36 @@
     "bunu beş gün içinde açıkça bir dilekçe ile icra mahkemesine bildirmesi",
     "sebepleri ile birlikte beş gün içinde icra mahkemesine bir dilekçe ile bildirerek"
    ]
+  },
+  {
+   "iddia": "Satış giderinin peşin yatırılması",
+   "kanun": "İİK",
+   "madde": "106",
+   "alinti": [
+    "Satış talebiyle birlikte kıymet takdiri ve satış giderlerinin tamamının peşin olarak yatırılması zorunludur"
+   ]
+  },
+  {
+   "iddia": "Taksit sözleşmesinde haciz isteme süresi",
+   "kanun": "İİK",
+   "madde": "78",
+   "alinti": [
+    "alacaklıyla borçlunun icra dairesinde taksit sözleşmeleri yapmaları halinde taksit sözleşmesinin ihlaline kadar geçen zaman hesaba katılmaz"
+   ]
+  },
+  {
+   "iddia": "Kambiyo alacağı rehinli olsa da haciz yolu açık",
+   "kanun": "İİK",
+   "madde": "167",
+   "alinti": [
+    "alacak rehinle temin edilmiş olsa bile, bu bölümdeki hususi usullere göre haciz yolu ile"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-icra",
+  "tarih": "2026-12-27",
+  "ozet": "173e023e7f3cc90f242e719ee777d6482be448d470b2186ec2b987b917b7c6c4"
+ }
 }
