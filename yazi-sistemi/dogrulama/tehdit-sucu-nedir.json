@@ -1,0 +1,67 @@
+{
+ "yazan": "yaz-diger",
+ "iddialar": [
+  {
+   "iddia": "Tehdidin türleri, cezaları, şikâyet ve ağır hâller",
+   "kanun": "TCK",
+   "madde": "106",
+   "alinti": [
+    "altı aydan iki yıla kadar hapis cezası ile cezalandırılır",
+    "cezanın alt sınırı dokuz aydan az olamaz",
+    "sair bir kötülük edeceğinden bahisle tehditte ise, mağdurun şikayeti üzerine, iki aydan altı aya kadar hapis veya adlî para cezasına hükmolunur",
+    "imzasız mektupla veya özel işaretlerle",
+    "iki yıldan yedi yıla kadar hapis cezasına hükmolunur",
+    "ayrıca bu suçlardan dolayı ceza verilir"
+   ]
+  },
+  {
+   "iddia": "Şantaj",
+   "kanun": "TCK",
+   "madde": "107",
+   "alinti": [
+    "bir şeyi yapmaya veya yapmamaya ya da haksız çıkar sağlamaya zorlayan kişi, bir yıldan üç yıla kadar hapis ve beşbin güne kadar adlî para cezası",
+    "şeref veya saygınlığına zarar verecek nitelikteki hususların açıklanacağı"
+   ]
+  },
+  {
+   "iddia": "Şikâyet süresi ve vazgeçme",
+   "kanun": "TCK",
+   "madde": "73",
+   "alinti": [
+    "altı ay içinde şikayette bulunmadığı takdirde soruşturma ve kovuşturma yapılamaz",
+    "fiili ve failin kim olduğunu bildiği veya öğrendiği günden başlar",
+    "vazgeçmesi davayı düşürür",
+    "vazgeçme onu kabul etmeyen sanığı etkilemez"
+   ]
+  },
+  {
+   "iddia": "Dava zamanaşımı",
+   "kanun": "TCK",
+   "madde": "66",
+   "alinti": [
+    "Beş yıldan fazla ve yirmi yıldan az hapis cezasını gerektiren suçlarda onbeş yıl",
+    "Beş yıldan fazla olmamak üzere hapis veya adlî para cezasını gerektiren suçlarda sekiz yıl"
+   ]
+  },
+  {
+   "iddia": "Başvuru yeri ve biçimi",
+   "kanun": "CMK",
+   "madde": "158",
+   "alinti": [
+    "Cumhuriyet Başsavcılığına veya kolluk makamlarına yapılabilir",
+    "yazılı veya tutanağa geçirilmek üzere sözlü olarak yapılabilir"
+   ]
+  },
+  {
+   "iddia": "İlk fıkradaki tehdit uzlaştırma kapsamında",
+   "kanun": "CMK",
+   "madde": "253",
+   "alinti": [
+    "Tehdit (madde 106, birinci fıkra)",
+    "bu kapsama girmeyen bir başka suçla birlikte aynı mağdura karşı işlenmiş olması hâlinde de uzlaşma hükümleri uygulanmaz",
+    "Ancak önödeme kapsamına giren bir suç ile uzlaştırma kapsamına giren bir suçun"
+   ]
+  }
+ ],
+ "kararlar": []
+}

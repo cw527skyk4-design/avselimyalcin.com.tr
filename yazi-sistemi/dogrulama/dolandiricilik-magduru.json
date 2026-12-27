@@ -1,0 +1,151 @@
+{
+ "yazan": "yaz-diger",
+ "iddialar": [
+  {
+   "iddia": "Başvuru yeri, biçimi, soyut başvuru",
+   "kanun": "CMK",
+   "madde": "158",
+   "alinti": [
+    "Cumhuriyet Başsavcılığına veya kolluk makamlarına yapılabilir",
+    "yazılı veya tutanağa geçirilmek üzere sözlü olarak yapılabilir",
+    "ihbar ve şikâyetin soyut ve genel nitelikte olması durumunda soruşturma yapılmasına yer olmadığına karar verilir"
+   ]
+  },
+  {
+   "iddia": "Hesabın askıya alınması, el koyma ve iade",
+   "kanun": "CMK",
+   "madde": "128/A",
+   "alinti": [
+    "Nitelikli dolandırıcılık (madde 158, fıkra bir, bent f ve l)",
+    "Banka veya kredi kartlarının kötüye kullanılması (madde 245)",
+    "her türlü hesabın kırksekiz saate kadar askıya alınmasına",
+    "gecikmesinde sakınca bulunan hallerde Cumhuriyet savcısının yazılı emriyle askıya alma süresi içinde elkonulabilir",
+    "suçtan zarar gören mağdura ait olduğunun anlaşılması halinde soruşturma veya kovuşturma evresinde sahibine iade edilir"
+   ]
+  },
+  {
+   "iddia": "Tanım ve temel ceza",
+   "kanun": "TCK",
+   "madde": "157",
+   "alinti": [
+    "Hileli davranışlarla bir kimseyi aldatıp",
+    "bir yıldan beş yıla kadar hapis ve beşbin güne kadar adlî para cezası verilir"
+   ]
+  },
+  {
+   "iddia": "Nitelikli hâller ve ceza",
+   "kanun": "TCK",
+   "madde": "158",
+   "alinti": [
+    "Bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması suretiyle",
+    "Kişinin, kendisini kamu görevlisi veya banka, sigorta ya da kredi kurumlarının çalışanı olarak tanıtması",
+    "üç yıldan on yıla kadar hapis",
+    "hapis cezasının alt sınırı dört yıldan"
+   ]
+  },
+  {
+   "iddia": "Mağdurun soruşturmadaki hakları",
+   "kanun": "CMK",
+   "madde": "234",
+   "alinti": [
+    "Delillerin toplanmasını isteme",
+    "Soruşturmanın gizlilik ve amacını bozmamak koşuluyla Cumhuriyet savcısından belge örneği isteme"
+   ]
+  },
+  {
+   "iddia": "Savcının kendiliğinden araştırması",
+   "kanun": "CMK",
+   "madde": "160",
+   "alinti": [
+    "bir suçun işlendiği izlenimini veren bir hâli öğrenir öğrenmez"
+   ]
+  },
+  {
+   "iddia": "Alacağı tahsil amacıyla dolandırıcılık şikâyete bağlı",
+   "kanun": "TCK",
+   "madde": "159",
+   "alinti": [
+    "bir hukuki ilişkiye dayanan alacağı tahsil amacıyla işlenmesi halinde, şikayet üzerine"
+   ]
+  },
+  {
+   "iddia": "Akrabalar arasında cezasızlık ve şikâyet",
+   "kanun": "TCK",
+   "madde": "167",
+   "alinti": [
+    "ilgili akraba hakkında cezaya hükmolunmaz",
+    "aynı konutta beraber yaşamayan kardeşlerden birinin",
+    "ilgili akraba hakkında şikayet üzerine verilecek ceza, yarısı oranında indirilir"
+   ]
+  },
+  {
+   "iddia": "Şikâyet süresi",
+   "kanun": "TCK",
+   "madde": "73",
+   "alinti": [
+    "altı ay içinde şikayette bulunmadığı takdirde soruşturma ve kovuşturma yapılamaz",
+    "fiili ve failin kim olduğunu bildiği veya öğrendiği günden başlar"
+   ]
+  },
+  {
+   "iddia": "Etkin pişmanlık indirimi",
+   "kanun": "TCK",
+   "madde": "168",
+   "alinti": [
+    "verilecek cezanın üçte ikisine kadarı indirilir",
+    "verilecek cezanın yarısına kadarı indirilir",
+    "ayrıca mağdurun rızası aranır"
+   ]
+  },
+  {
+   "iddia": "Temel dolandırıcılık uzlaştırma kapsamında",
+   "kanun": "CMK",
+   "madde": "253",
+   "alinti": [
+    "Dolandırıcılık (madde 157)"
+   ]
+  },
+  {
+   "iddia": "Zararın giderilmesi",
+   "kanun": "TBK",
+   "madde": "49",
+   "alinti": [
+    "Kusurlu ve hukuka aykırı bir fiille başkasına zarar veren, bu zararı gidermekle yükümlüdür"
+   ]
+  },
+  {
+   "iddia": "Aldatmada bağlı olmama",
+   "kanun": "TBK",
+   "madde": "36",
+   "alinti": [
+    "diğerinin aldatması sonucu bir sözleşme yapmışsa"
+   ]
+  },
+  {
+   "iddia": "Bir yıllık süre; tazminat hakkı saklı",
+   "kanun": "TBK",
+   "madde": "39",
+   "alinti": [
+    "andan başlayarak bir yıl içinde sözleşme ile bağlı olmadığını bildirmez veya verdiği şeyi geri istemezse",
+    "tazminat hakkını ortadan kaldırmaz"
+   ]
+  },
+  {
+   "iddia": "Davaya katılma",
+   "kanun": "CMK",
+   "madde": "237",
+   "alinti": [
+    "hüküm verilinceye kadar şikâyetçi olduklarını bildirerek kamu davasına katılabilirler"
+   ]
+  },
+  {
+   "iddia": "Kartın kötüye kullanılması",
+   "kanun": "TCK",
+   "madde": "245",
+   "alinti": [
+    "rızası olmaksızın bunu kullanarak veya kullandırtarak kendisine veya başkasına yarar sağlarsa"
+   ]
+  }
+ ],
+ "kararlar": []
+}

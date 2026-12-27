@@ -1,0 +1,49 @@
+{
+ "yazan": "yaz-diger",
+ "iddialar": [
+  {
+   "iddia": "Kapsam, istisnalar, süreç, süreler ve sonuçlar",
+   "kanun": "CMK",
+   "madde": "253",
+   "alinti": [
+    "Soruşturulması ve kovuşturulması şikâyete bağlı suçlar",
+    "Tehdit (madde 106, birinci fıkra)",
+    "Konut dokunulmazlığının ihlali (madde 116)",
+    "Hırsızlık (madde 141)",
+    "Dolandırıcılık (madde 157)",
+    "yılı geçmeyen hapis veya adli para cezasını gerektiren suçlar",
+    "hakaret suçunda (madde 125) uzlaştırma yoluna gidilemez",
+    "Ancak önödeme kapsamına giren bir suç ile uzlaştırma kapsamına giren bir suçun birlikte aynı mağdura karşı işlenmiş olması hâlinde",
+    "yedi gün içinde kararını bildirmediği takdirde, teklifi reddetmiş sayılır",
+    "hepsinin uzlaşmayı kabul etmesi gerekir",
+    "en geç otuz gün içinde uzlaştırma işlemlerini sonuçlandırır",
+    "her defasında yirmi günü geçmemek üzere en fazla iki kez daha uzatabilir",
+    "en geç iddianamenin düzenlendiği tarihe kadar",
+    "def'aten yerine getirmesi halinde, hakkında kovuşturmaya yer olmadığı kararı verilir",
+    "uzlaşma anında tespit edilemeyen veya uzlaşmadan sonra ortaya çıkan zararlar hariç",
+    "herhangi bir soruşturma ve kovuşturmada ya da davada delil olarak kullanılamaz",
+    "Uzlaşmanın gerçekleşmesi halinde bu giderler Devlet Hazinesi tarafından karşılanır"
+   ]
+  },
+  {
+   "iddia": "Dava sırasında uzlaştırma, düşme ve durma",
+   "kanun": "CMK",
+   "madde": "254",
+   "alinti": [
+    "kovuşturma dosyası, uzlaştırma işlemlerinin",
+    "davanın düşmesine karar verir",
+    "durma kararı verilir",
+    "yargılamaya kaldığı yerden devam olunur"
+   ]
+  },
+  {
+   "iddia": "Yalnızca uzlaşan yararlanır",
+   "kanun": "CMK",
+   "madde": "255",
+   "alinti": [
+    "ancak uzlaşan kişi uzlaşmadan yararlanır"
+   ]
+  }
+ ],
+ "kararlar": []
+}

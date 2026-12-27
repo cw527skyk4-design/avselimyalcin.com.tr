@@ -1,0 +1,134 @@
+{
+ "yazan": "yaz-diger",
+ "iddialar": [
+  {
+   "iddia": "Altı ay, iki yıl üst sınırı ve vazgeçme",
+   "kanun": "TCK",
+   "madde": "73",
+   "alinti": [
+    "altı ay içinde şikayette bulunmadığı takdirde soruşturma ve kovuşturma yapılamaz",
+    "fiili ve failin kim olduğunu bildiği veya öğrendiği günden başlar",
+    "her ne suretle olursa olsun fiilin gerçekleştiği tarihten itibaren iki yılı geçemez",
+    "vazgeçmesi davayı düşürür ve hükmün kesinleşmesinden sonraki vazgeçme cezanın infazına engel olmaz",
+    "vazgeçme onu kabul etmeyen sanığı etkilemez"
+   ]
+  },
+  {
+   "iddia": "Hakaretin tanımı, cezası, ileti, gıyap ve aleniyet",
+   "kanun": "TCK",
+   "madde": "125",
+   "alinti": [
+    "üç aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır",
+    "fiilin en az üç kişiyle ihtilat ederek işlenmesi gerekir",
+    "mağduru muhatap alan sesli, yazılı veya görüntülü bir iletiyle",
+    "alenen işlenmesi halinde ceza altıda biri oranında artırılır"
+   ]
+  },
+  {
+   "iddia": "İsim belirtilmese de mağdur belirlenebilir",
+   "kanun": "TCK",
+   "madde": "126",
+   "alinti": [
+    "mağdurun şahsına yönelik bulunduğunda duraksanmayacak bir durum varsa"
+   ]
+  },
+  {
+   "iddia": "Şikâyet koşulu ve istisnası; ölüm hâli",
+   "kanun": "TCK",
+   "madde": "131",
+   "alinti": [
+    "Kamu görevlisine karşı görevinden dolayı işlenen hariç; hakaret suçunun soruşturulması ve kovuşturulması, mağdurun şikayetine bağlıdır",
+    "ölenin ikinci dereceye kadar üstsoy ve altsoyu, eş veya kardeşleri tarafından şikayette bulunulabilir"
+   ]
+  },
+  {
+   "iddia": "Şikâyet yeri ve biçimi",
+   "kanun": "CMK",
+   "madde": "158",
+   "alinti": [
+    "Cumhuriyet Başsavcılığına veya kolluk makamlarına yapılabilir",
+    "yazılı veya tutanağa geçirilmek üzere sözlü olarak yapılabilir"
+   ]
+  },
+  {
+   "iddia": "Delil toplanmasını isteme",
+   "kanun": "CMK",
+   "madde": "234",
+   "alinti": [
+    "Delillerin toplanmasını isteme"
+   ]
+  },
+  {
+   "iddia": "Hakarette uzlaştırma yok",
+   "kanun": "CMK",
+   "madde": "253",
+   "alinti": [
+    "hakaret suçunda (madde 125) uzlaştırma yoluna gidilemez"
+   ]
+  },
+  {
+   "iddia": "Hakaret önödeme kapsamında; ödeme, taksit, tekrar, kişisel hak",
+   "kanun": "TCK",
+   "madde": "75",
+   "alinti": [
+    "Hakaret (üçüncü fıkranın (a) bendi hariç, madde 125)",
+    "gün içinde ödediği takdirde hakkında kamu davası açılmaz",
+    "birer ay ara ile üç eşit taksit hâlinde ödenmesine",
+    "beş yıl içinde tekrar işlenmesi hâlinde fail hakkında aynı suçtan dolayı önödeme hükümleri uygulanmaz",
+    "kişisel hakkın istenmesine, malın geri alınmasına ve müsadereye ilişkin hükümleri etkilemez"
+   ]
+  },
+  {
+   "iddia": "Kovuşturmaya yer olmadığı kararı",
+   "kanun": "CMK",
+   "madde": "172",
+   "alinti": [
+    "yeterli şüphe oluşturacak delil elde edilememesi veya kovuşturma olanağının bulunmaması hâllerinde kovuşturmaya yer olmadığına karar verir"
+   ]
+  },
+  {
+   "iddia": "İki hafta içinde itiraz",
+   "kanun": "CMK",
+   "madde": "173",
+   "alinti": [
+    "tebliğ edildiği tarihten itibaren iki hafta içinde"
+   ]
+  },
+  {
+   "iddia": "Tepki ve karşılıklı hakaret",
+   "kanun": "TCK",
+   "madde": "129",
+   "alinti": [
+    "haksız bir fiile tepki olarak işlenmesi halinde, verilecek ceza üçte birine kadar indirilebileceği gibi, ceza vermekten de vazgeçilebilir",
+    "kasten yaralama suçuna tepki olarak işlenmesi halinde, kişiye ceza verilmez",
+    "Hakaret suçunun karşılıklı olarak işlenmesi halinde"
+   ]
+  },
+  {
+   "iddia": "İddia ve savunma dokunulmazlığı",
+   "kanun": "TCK",
+   "madde": "128",
+   "alinti": [
+    "gerçek ve somut vakıalara dayanması ve uyuşmazlıkla bağlantılı olması gerekir"
+   ]
+  },
+  {
+   "iddia": "Manevi tazminat",
+   "kanun": "TBK",
+   "madde": "58",
+   "alinti": [
+    "uğradığı manevi zarara karşılık manevi tazminat adı altında bir miktar para ödenmesini isteyebilir"
+   ]
+  },
+  {
+   "iddia": "Tazminatta zamanaşımı",
+   "kanun": "TBK",
+   "madde": "72",
+   "alinti": [
+    "öğrendiği tarihten başlayarak iki yılın ve her hâlde fiilin işlendiği tarihten başlayarak on yılın geçmesiyle zamanaşımına uğrar",
+    "bu zamanaşımı uygulanır"
+   ]
+  }
+ ],
+ "kararlar": []
+}

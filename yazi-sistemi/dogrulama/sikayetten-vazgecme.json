@@ -1,0 +1,112 @@
+{
+ "yazan": "yaz-diger",
+ "iddialar": [
+  {
+   "iddia": "Vazgeçmenin sonuçları, süre, sanığın kabulü, iştirak ve şahsi haklar",
+   "kanun": "TCK",
+   "madde": "73",
+   "alinti": [
+    "altı ay içinde şikayette bulunmadığı takdirde",
+    "fiilin gerçekleştiği tarihten itibaren iki yılı geçemez",
+    "vazgeçmesi davayı düşürür ve hükmün kesinleşmesinden sonraki vazgeçme cezanın infazına engel olmaz",
+    "sanıklardan biri hakkındaki şikayetten vazgeçme, diğerlerini de kapsar",
+    "vazgeçme onu kabul etmeyen sanığı etkilemez",
+    "vazgeçtiği sırada şahsi haklarından da vazgeçtiğini ayrıca açıklamış ise artık hukuk mahkemesinde de dava açamaz",
+    "birkaç kişiden birisi altı aylık süreyi geçirirse bundan dolayı diğerlerinin hakları düşmez"
+   ]
+  },
+  {
+   "iddia": "Hakaret kural olarak şikâyete bağlı",
+   "kanun": "TCK",
+   "madde": "131",
+   "alinti": [
+    "Kamu görevlisine karşı görevinden dolayı işlenen hariç; hakaret suçunun soruşturulması ve kovuşturulması, mağdurun şikayetine bağlıdır"
+   ]
+  },
+  {
+   "iddia": "Hafif yaralama şikâyete bağlı, ağır hâllerde aranmaz",
+   "kanun": "TCK",
+   "madde": "86",
+   "alinti": [
+    "basit bir tıbbî müdahaleyle giderilebilecek ölçüde hafif olması hâlinde, mağdurun şikâyeti üzerine",
+    "Üstsoya, altsoya, eşe, boşandığı eşe veya kardeşe karşı",
+    "İşlenmesi halinde, şikâyet aranmaksızın"
+   ]
+  },
+  {
+   "iddia": "Tehditte şikâyet ayrımı",
+   "kanun": "TCK",
+   "madde": "106",
+   "alinti": [
+    "hayatına, vücut veya cinsel dokunulmazlığına yönelik bir saldırı gerçekleştireceğinden bahisle",
+    "sair bir kötülük edeceğinden bahisle tehditte ise, mağdurun şikayeti üzerine"
+   ]
+  },
+  {
+   "iddia": "Konuta girmede şikâyet ayrımı",
+   "kanun": "TCK",
+   "madde": "116",
+   "alinti": [
+    "mağdurun şikayeti üzerine, altı aydan iki yıla kadar hapis",
+    "Fiilin, cebir veya tehdit kullanılmak suretiyle ya da gece vakti işlenmesi halinde"
+   ]
+  },
+  {
+   "iddia": "Kovuşturma olanağı yoksa karar",
+   "kanun": "CMK",
+   "madde": "172",
+   "alinti": [
+    "kovuşturma olanağının bulunmaması hâllerinde kovuşturmaya yer olmadığına karar verir"
+   ]
+  },
+  {
+   "iddia": "Şikâyete bağlılık sonradan anlaşılırsa",
+   "kanun": "CMK",
+   "madde": "158",
+   "alinti": [
+    "mağdur açıkça şikâyetten vazgeçmediği takdirde, yargılamaya devam olunur"
+   ]
+  },
+  {
+   "iddia": "Derhâl beraat önceliği",
+   "kanun": "CMK",
+   "madde": "223",
+   "alinti": [
+    "Derhâl beraat kararı verilebilecek hâllerde durma, düşme veya ceza verilmesine yer olmadığı kararı verilemez"
+   ]
+  },
+  {
+   "iddia": "Kamu davasını savcı açar",
+   "kanun": "CMK",
+   "madde": "170",
+   "alinti": [
+    "Kamu davasını açma görevi, Cumhuriyet savcısı tarafından yerine getirilir"
+   ]
+  },
+  {
+   "iddia": "Vazgeçince katılma hükümsüz",
+   "kanun": "CMK",
+   "madde": "243",
+   "alinti": [
+    "Katılan, vazgeçerse veya ölürse katılma hükümsüz kalır"
+   ]
+  },
+  {
+   "iddia": "Kanun yolu için katılma",
+   "kanun": "CMK",
+   "madde": "234",
+   "alinti": [
+    "Davaya katılmış olma koşuluyla davayı sonuçlandıran kararlara karşı kanun yollarına başvurma"
+   ]
+  },
+  {
+   "iddia": "Uzlaşmada tazminat davası",
+   "kanun": "CMK",
+   "madde": "253",
+   "alinti": [
+    "uzlaşma anında tespit edilemeyen veya uzlaşmadan sonra ortaya çıkan zararlar hariç"
+   ]
+  }
+ ],
+ "kararlar": []
+}
