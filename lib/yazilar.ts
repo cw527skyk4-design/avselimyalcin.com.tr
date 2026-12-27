@@ -25,6 +25,13 @@ export interface Yazi {
 
 export const KATEGORILER = ['Kira', 'Aile', 'İş', 'Miras', 'İcra', 'Tüketici', 'Gayrimenkul', 'Trafik', 'Ceza', 'Kişisel Veriler', 'Arabuluculuk'];
 
+// Tablo, dar ekranda sayfayı taşırmasın diye kendi kutusuna alınır. "m." ile madde numarası aynı satırda kalır.
+const bitisik = (metin: string) => metin.replace(/\bm\. (?=\d)/g, 'm.\u00a0');
+const htmlYap = (govde: string) =>
+  bitisik(marked.parse(govde, { async: false }) as string)
+    .replaceAll('<table>', '<div class="table-wrap"><table>')
+    .replaceAll('</table>', '</table></div>');
+
 const json = (dosya: string) => (fs.existsSync(dosya) ? JSON.parse(fs.readFileSync(dosya, 'utf8')) : null);
 
 function dayanakListesi(govde: string, slug: string): string[] {
@@ -62,8 +69,8 @@ function oku(slug: string, onaylar: Record<string, { ozet: string }>): Yazi {
     kategori: bilgi.kategori,
     kontrol: String(bilgi.kontrol),
     onayli: onaylar[slug]?.ozet === createHash('sha256').update(ham).digest('hex'),
-    html: marked.parse(govde, { async: false }) as string,
-    dayanaklar: dayanakListesi(govde, slug),
+    html: htmlYap(govde),
+    dayanaklar: dayanakListesi(govde, slug).map(bitisik),
   };
 }
 
