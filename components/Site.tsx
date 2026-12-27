@@ -25,6 +25,11 @@ export function useSite(): SiteState {
   return state;
 }
 
+// Kapı numarası ("No:27-29 D:10") ve "E-posta" gibi parçalar satır sonunda ikiye bölünmez.
+export function NoSplit({ children }: { children: string }) {
+  return children.split(/(No:\S+ D:\d+|[Ee]-posta\p{L}*)/u).map((part, i) => (i % 2 ? <span key={i} className="nowrap">{part}</span> : part));
+}
+
 export default function SiteProvider({ children }: { children: ReactNode }) {
   const [lang, setLangState] = useState<Lang>('tr');
   const [mode, setMode] = useState<Mode>('light');
@@ -47,6 +52,7 @@ export default function SiteProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     document.documentElement.lang = lang;
+    if (lang === 'en') delete document.documentElement.dataset.ceviri;
   }, [lang]);
 
   useEffect(() => {
@@ -59,19 +65,22 @@ export default function SiteProvider({ children }: { children: ReactNode }) {
     if (page && PAGES.includes(page)) router.replace(`/${page}/`);
   }, [router]);
 
-  // Bölümler ekrana girdikçe belirir.
+  // Ekranın altında kalan bölümler, sıraları gelince belirir. Ekranda görünen hiçbir şey gizlenmez.
   useEffect(() => {
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
           if (!entry.isIntersecting) return;
-          entry.target.classList.add('in');
+          entry.target.classList.remove('wait');
           observer.unobserve(entry.target);
         });
       },
       { rootMargin: '0px 0px -8% 0px', threshold: 0.06 },
     );
-    document.querySelectorAll('.reveal:not(.in)').forEach((el) => observer.observe(el));
+    document.querySelectorAll('.reveal').forEach((el) => {
+      if (el.getBoundingClientRect().top >= window.innerHeight) el.classList.add('wait');
+      if (el.classList.contains('wait')) observer.observe(el);
+    });
     return () => observer.disconnect();
   }, [pathname, lang]);
 

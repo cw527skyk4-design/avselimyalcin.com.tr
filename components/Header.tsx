@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useSite } from './Site';
@@ -22,6 +22,7 @@ export default function Header({ articles }: { articles: boolean }) {
   const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+  const header = useRef<HTMLElement>(null);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8);
@@ -29,6 +30,20 @@ export default function Header({ articles }: { articles: boolean }) {
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
+
+  // Menü; sayfa değişince, Esc tuşuyla veya dışına dokununca kapanır.
+  useEffect(() => setOpen(false), [pathname]);
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') setOpen(false); };
+    const onPointer = (e: PointerEvent) => { if (!header.current?.contains(e.target as Node)) setOpen(false); };
+    document.addEventListener('keydown', onKey);
+    document.addEventListener('pointerdown', onPointer);
+    return () => {
+      document.removeEventListener('keydown', onKey);
+      document.removeEventListener('pointerdown', onPointer);
+    };
+  }, [open]);
 
   const isActive = (href: string) => (href === '/' ? pathname === '/' : pathname.startsWith(href));
 
@@ -48,7 +63,7 @@ export default function Header({ articles }: { articles: boolean }) {
   ));
 
   return (
-    <header className={`site-header${scrolled ? ' is-scrolled' : ''}`}>
+    <header ref={header} className={`site-header${scrolled ? ' is-scrolled' : ''}`}>
       <div className="wrap">
         <Brand />
         <ul className="nav-list">{links}</ul>
@@ -73,7 +88,7 @@ export default function Header({ articles }: { articles: boolean }) {
               </svg>
             )}
           </button>
-          <button type="button" className="icon-btn menu-toggle" aria-label={t.menu} aria-expanded={open} onClick={() => setOpen((v) => !v)}>
+          <button type="button" className="icon-btn menu-toggle" aria-label={t.menu} aria-expanded={open} aria-controls="mobil-menu" onClick={() => setOpen((v) => !v)}>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
               <path d={open ? 'M6 6l12 12M6 18L18 6' : 'M4 7h16M4 12h16M4 17h16'} strokeLinecap="round" />
             </svg>
@@ -81,7 +96,7 @@ export default function Header({ articles }: { articles: boolean }) {
         </div>
       </div>
 
-      <nav className={`mobile-nav${open ? ' open' : ''}`} aria-label={t.menu} onClick={() => setOpen(false)}>
+      <nav id="mobil-menu" className={`mobile-nav${open ? ' open' : ''}`} aria-label={t.menu} onClick={() => setOpen(false)}>
         <ul>{links}</ul>
       </nav>
     </header>

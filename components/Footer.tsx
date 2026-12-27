@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { CONTACT } from '@/content/site';
 import { Brand } from './Header';
-import { useSite } from './Site';
+import { NoSplit, useSite } from './Site';
 
 export default function Footer({ articles }: { articles: boolean }) {
   const { lang, t } = useSite();
@@ -22,7 +22,7 @@ export default function Footer({ articles }: { articles: boolean }) {
             <li><Link href="/iletisim/">{t.nav.contact}</Link></li>
           </ul>
           <ul>
-            <li className="lines">{CONTACT.address[lang]}</li>
+            <li className="lines"><NoSplit>{CONTACT.address[lang]}</NoSplit></li>
             {CONTACT.phone && <li><a href={`tel:${CONTACT.phone.replace(/[^\d+]/g, '')}`}>{CONTACT.phone}</a></li>}
             <li><a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a></li>
           </ul>

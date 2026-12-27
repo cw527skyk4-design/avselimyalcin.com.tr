@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import Link from 'next/link';
 import { CONTACT } from '@/content/site';
-import { useSite } from './Site';
+import { NoSplit, useSite } from './Site';
 
 const no = (i: number) => String(i + 1).padStart(2, '0');
 
@@ -29,7 +29,7 @@ export function HomePage() {
             <p className="lede reveal" data-delay="2">{t.home.lede}</p>
             <div className="reveal" data-delay="3">
               <div className="label">{t.home.office}</div>
-              <p className="hero-contact lines">{CONTACT.address[lang]}</p>
+              <p className="hero-contact lines"><NoSplit>{CONTACT.address[lang]}</NoSplit></p>
               <a className="hero-contact" href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>
             </div>
           </div>
@@ -203,7 +203,7 @@ export function ContactPage() {
             {rows.filter(([, value]) => value).map(([label, value, href]) => (
               <div key={label}>
                 <dt className="label">{label}</dt>
-                <dd className="lines">{href ? <a href={href}>{value}</a> : value}</dd>
+                <dd className="lines">{href ? <a href={href}>{value}</a> : <NoSplit>{value}</NoSplit>}</dd>
               </div>
             ))}
           </dl>
@@ -232,7 +232,7 @@ export function NoticePage() {
           {t.notice.sections.map(([title, ...paragraphs]) => (
             <section key={title} className="reveal">
               <h2 className="h-display">{title}</h2>
-              {paragraphs.map((p) => <p key={p}>{p}</p>)}
+              {paragraphs.map((p) => <p key={p}><NoSplit>{p}</NoSplit></p>)}
             </section>
           ))}
         </div>
