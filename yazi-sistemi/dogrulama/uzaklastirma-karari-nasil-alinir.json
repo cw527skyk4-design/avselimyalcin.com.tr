@@ -1,0 +1,113 @@
+{
+ "yazan": "yaz-aile-2",
+ "iddialar": [
+  {
+   "iddia": "Başvuru, süre, delil, gizlilik",
+   "kanun": "6284 s. K.",
+   "madde": "8",
+   "alinti": [
+    "ilgilinin talebi, Bakanlık veya kolluk görevlileri ya da Cumhuriyet savcısının başvurusu üzerine verilir",
+    "en çabuk ve en kolay ulaşılabilecek yer hâkiminden, mülkî amirden ya da kolluk biriminden talep edilebilir",
+    "ilk defasında en çok altı ay için verilebilir",
+    "şiddetin uygulandığı hususunda delil veya belge aranmaz. Önleyici tedbir kararı, geciktirilmeksizin verilir",
+    "reddine ilişkin karar ise sadece korunan kişiye tebliğ edilir",
+    "tüm resmi kayıtlarda gizli tutulur"
+   ]
+  },
+  {
+   "iddia": "Önleyici tedbirler, kolluk amirinin yetkisi ve onay süresi",
+   "kanun": "6284 s. K.",
+   "madde": "5",
+   "alinti": [
+    "Müşterek konuttan veya bulunduğu yerden derhâl uzaklaştırılması ve müşterek konutun korunan kişiye tahsis edilmesi",
+    "bulundukları konuta, okula ve işyerine yaklaşmaması",
+    "kişisel ilişkinin refakatçi eşliğinde yapılması, kişisel ilişkinin sınırlanması ya da tümüyle kaldırılması",
+    "birinci fıkranın (a), (b), (c) ve (d) bentlerinde yer alan tedbirler, ilgili kolluk amirlerince de alınabilir",
+    "en geç kararın alındığı tarihi takip eden ilk işgünü içinde hâkimin onayına sunar",
+    "yirmidört saat içinde onaylanmayan tedbirler kendiliğinden kalkar",
+    "velayet, kayyım, nafaka ve kişisel ilişki kurulması hususlarında karar vermeye yetkilidir"
+   ]
+  },
+  {
+   "iddia": "Harç ve masraf alınmaz",
+   "kanun": "6284 s. K.",
+   "madde": "20",
+   "alinti": [
+    "yargılama giderleri, harç, posta gideri ve benzeri hiçbir ad altında masraf alınmaz"
+   ]
+  },
+  {
+   "iddia": "Korunan kişiler",
+   "kanun": "6284 s. K.",
+   "madde": "1",
+   "alinti": [
+    "şiddete uğrayan veya şiddete uğrama tehlikesi bulunan kadınların, çocukların, aile bireylerinin ve tek taraflı ısrarlı takip mağduru olan kişilerin korunması"
+   ]
+  },
+  {
+   "iddia": "Şiddetin kapsamı; aynı ev şartı yok",
+   "kanun": "6284 s. K.",
+   "madde": "2",
+   "alinti": [
+    "aynı haneyi paylaşmasa da",
+    "fiziksel, cinsel, psikolojik, sözlü veya ekonomik her türlü tutum ve davranışı",
+    "buna yönelik tehdit ve baskıyı"
+   ]
+  },
+  {
+   "iddia": "İhbar",
+   "kanun": "6284 s. K.",
+   "madde": "7",
+   "alinti": [
+    "herkes bu durumu resmi makam veya mercilere ihbar edebilir",
+    "görevlerini gecikmeksizin yerine getirmek"
+   ]
+  },
+  {
+   "iddia": "Mülki amirin koruyucu tedbirleri",
+   "kanun": "6284 s. K.",
+   "madde": "3",
+   "alinti": [
+    "uygun barınma yeri sağlanması",
+    "Hayatî tehlikesinin bulunması hâlinde, ilgilinin talebi üzerine veya resen geçici koruma altına alınması"
+   ]
+  },
+  {
+   "iddia": "Hâkimin koruyucu tedbirleri; aile konutu şerhi",
+   "kanun": "6284 s. K.",
+   "madde": "4",
+   "alinti": [
+    "İşyerinin değiştirilmesi",
+    "şartların varlığı hâlinde ve korunan kişinin talebi üzerine tapu kütüğüne aile konutu şerhi konulması"
+   ]
+  },
+  {
+   "iddia": "Zorlama hapsi",
+   "kanun": "6284 s. K.",
+   "madde": "13",
+   "alinti": [
+    "fiili bir suç oluştursa bile",
+    "üç günden on güne kadar zorlama hapsine tabi tutulur",
+    "zorlama hapsinin süresi onbeş günden otuz güne kadardır. Ancak zorlama hapsinin toplam süresi altı ayı geçemez"
+   ]
+  },
+  {
+   "iddia": "Tebliğ edilmeme uygulamaya engel değil",
+   "kanun": "6284 s. K.",
+   "madde": "10",
+   "alinti": [
+    "Tedbir kararının ilgililere tefhim veya tebliğ edilmemesi, kararın uygulanmasına engel teşkil etmez"
+   ]
+  },
+  {
+   "iddia": "İtiraz",
+   "kanun": "6284 s. K.",
+   "madde": "9",
+   "alinti": [
+    "tefhim veya tebliğ tarihinden itibaren iki hafta içinde ilgililer tarafından aile mahkemesine itiraz edilebilir",
+    "İtiraz mercii kararını bir hafta içinde verir. İtiraz üzerine verilen kararlar kesindir"
+   ]
+  }
+ ],
+ "kararlar": []
+}

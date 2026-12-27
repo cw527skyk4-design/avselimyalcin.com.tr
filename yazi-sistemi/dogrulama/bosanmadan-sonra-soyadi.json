@@ -1,0 +1,61 @@
+{
+ "yazan": "yaz-aile-2",
+ "iddialar": [
+  {
+   "iddia": "Boşanan kadının soyadı, izin koşulları ve iznin kaldırılması",
+   "kanun": "TMK",
+   "madde": "173",
+   "alinti": [
+    "Boşanma hâlinde kadın, evlenme ile kazandığı kişisel durumunu korur; ancak, evlenmeden önceki soyadını yeniden alır",
+    "Eğer kadın evlenmeden önce dul idiyse hâkimden bekârlık soyadını taşımasına izin verilmesini isteyebilir",
+    "kullanmakta menfaati bulunduğu ve bunun kocaya bir zarar vermeyeceği ispatlanırsa, istemi üzerine hâkim",
+    "Koca, koşulların değişmesi hâlinde bu iznin kaldırılmasını isteyebilir"
+   ]
+  },
+  {
+   "iddia": "İzinden vazgeçip önceki soyadına nüfus müdürlüğünde dönüş",
+   "kanun": "5490 s. K.",
+   "madde": "ek 3",
+   "alinti": [
+    "Yazılı talepte bulunmak kaydıyla",
+    "Boşandığı eşinin soyadını kullanmasına izin verilen kadının evlenmeden önceki soyadını",
+    "nüfus müdürlüğünce gerekli işlem yapılır"
+   ]
+  },
+  {
+   "iddia": "Kararda kadının önceki soyadı yazılır",
+   "kanun": "5490 s. K.",
+   "madde": "27",
+   "alinti": [
+    "bilgilere yer verilmesi zorunludur",
+    "kadının evlenmeden önceki soyadı"
+   ]
+  },
+  {
+   "iddia": "İspat yükü",
+   "kanun": "TMK",
+   "madde": "6",
+   "alinti": [
+    "taraflardan her biri, hakkını dayandırdığı olguların varlığını ispatla yükümlüdür"
+   ]
+  },
+  {
+   "iddia": "Aile mahkemesinin görevi",
+   "kanun": "4787 s. K.",
+   "madde": "4",
+   "alinti": [
+    "Üçüncü Kısım hariç olmak üzere İkinci Kitabı",
+    "aile hukukundan doğan dava ve işler"
+   ]
+  },
+  {
+   "iddia": "Aile mahkemesi yoksa asliye hukuk mahkemesi",
+   "kanun": "4787 s. K.",
+   "madde": "2",
+   "alinti": [
+    "belirlenen Asliye Hukuk Mahkemesince bakılır"
+   ]
+  }
+ ],
+ "kararlar": []
+}

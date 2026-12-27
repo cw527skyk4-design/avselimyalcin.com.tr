@@ -1,0 +1,223 @@
+{
+ "yazan": "yaz-aile-2",
+ "iddialar": [
+  {
+   "iddia": "Yasal rejim edinilmiş mallara katılma; sözleşmeyle başka rejim",
+   "kanun": "TMK",
+   "madde": "202",
+   "alinti": [
+    "Eşler arasında edinilmiş mallara katılma rejiminin uygulanması asıldır",
+    "mal rejimi sözleşmesiyle kanunda belirlenen diğer rejimlerden birini kabul edebilirler"
+   ]
+  },
+  {
+   "iddia": "Artık değer",
+   "kanun": "TMK",
+   "madde": "231",
+   "alinti": [
+    "edinilmiş mallarının toplam değerinden bu mallara ilişkin borçlar çıkarıldıktan sonra kalan miktardır",
+    "Değer eksilmesi göz önüne alınmaz"
+   ]
+  },
+  {
+   "iddia": "Artık değerin yarısı, takas, zina ve hayata kast",
+   "kanun": "TMK",
+   "madde": "236",
+   "alinti": [
+    "diğer eşe ait artık değerin yarısı üzerinde hak sahibi olurlar. Alacaklar takas edilir",
+    "Zina veya hayata kast nedeniyle boşanma hâlinde hâkim, kusurlu eşin artık değerdeki pay oranının hakkaniyete uygun olarak azaltılmasına veya kaldırılmasına karar verebilir"
+   ]
+  },
+  {
+   "iddia": "Kişisel mallar",
+   "kanun": "TMK",
+   "madde": "220",
+   "alinti": [
+    "Eşlerden birinin yalnız kişisel kullanımına yarayan eşya",
+    "Mal rejiminin başlangıcında eşlerden birine ait bulunan veya bir eşin sonradan miras yoluyla ya da herhangi bir şekilde karşılıksız kazanma yoluyla elde ettiği",
+    "Manevî tazminat alacakları",
+    "Kişisel mallar yerine geçen değerler"
+   ]
+  },
+  {
+   "iddia": "Sözleşme evlenmeden önce veya sonra yapılabilir",
+   "kanun": "TMK",
+   "madde": "203",
+   "alinti": [
+    "Mal rejimi sözleşmesi, evlenmeden önce veya sonra yapılabilir"
+   ]
+  },
+  {
+   "iddia": "Mal rejimi sözleşmesinin şekli",
+   "kanun": "TMK",
+   "madde": "205",
+   "alinti": [
+    "noterde düzenleme veya onaylama şeklinde yapılır",
+    "evlenme başvurusu sırasında hangi mal rejimini seçtiklerini yazılı olarak da bildirebilirler"
+   ]
+  },
+  {
+   "iddia": "Tasfiyede bağlı olunan rejimin hükümleri uygulanır",
+   "kanun": "TMK",
+   "madde": "179",
+   "alinti": [
+    "Mal rejiminin tasfiyesinde eşlerin bağlı olduğu rejime ilişkin hükümler uygulanır"
+   ]
+  },
+  {
+   "iddia": "Kanunun yürürlük tarihi",
+   "kanun": "TMK",
+   "madde": "1029",
+   "alinti": [
+    "Bu Kanun 1 Ocak 2002 tarihinde yürürlüğe girer"
+   ]
+  },
+  {
+   "iddia": "2002 öncesi evliliklerde mal rejimi",
+   "kanun": "TMK Uygulama K.",
+   "madde": "10",
+   "alinti": [
+    "bu tarihe kadar tâbi oldukları mal rejimi devam eder",
+    "bir yıl içinde başka bir mal rejimi seçmedikleri takdirde, bu tarihten geçerli olmak üzere yasal mal rejimini seçmiş sayılırlar",
+    "yasal mal rejiminin evlenme tarihinden geçerli olacağını kabul edebilirler"
+   ]
+  },
+  {
+   "iddia": "Edinilmiş mallar",
+   "kanun": "TMK",
+   "madde": "219",
+   "alinti": [
+    "karşılığını vererek elde ettiği malvarlığı değerleridir",
+    "Çalışmasının karşılığı olan edinimler",
+    "Sosyal güvenlik veya sosyal yardım kurum ve kuruluşlarının",
+    "Çalışma gücünün kaybı nedeniyle ödenen tazminatlar",
+    "Kişisel mallarının gelirleri",
+    "Edinilmiş malların yerine geçen değerler"
+   ]
+  },
+  {
+   "iddia": "Kişisel mal gelirleri için sözleşme",
+   "kanun": "TMK",
+   "madde": "221",
+   "alinti": [
+    "kişisel malların gelirlerinin edinilmiş mallara dahil olmayacağını da kararlaştırabilirler"
+   ]
+  },
+  {
+   "iddia": "Toptan ödeme ve tazminatın sonraki döneme ait kısmı kişisel mal",
+   "kanun": "TMK",
+   "madde": "228",
+   "alinti": [
+    "mal rejiminin sona erdiği tarihte bundan sonraki döneme ait iradın peşin sermayeye çevrilmiş değeri ne olacak idiyse, tasfiyede o miktarda kişisel mal olarak hesaba katılır"
+   ]
+  },
+  {
+   "iddia": "İspat ve karineler",
+   "kanun": "TMK",
+   "madde": "222",
+   "alinti": [
+    "Belirli bir malın eşlerden birine ait olduğunu iddia eden kimse, iddiasını ispat etmekle yükümlüdür",
+    "ispat edilemeyen mallar onların paylı mülkiyetinde sayılır",
+    "Bir eşin bütün malları, aksi ispat edilinceye kadar edinilmiş mal kabul edilir"
+   ]
+  },
+  {
+   "iddia": "Malların geri alınması ve paylı malın özgülenmesi",
+   "kanun": "TMK",
+   "madde": "226",
+   "alinti": [
+    "Her eş, diğer eşte bulunan mallarını geri alır",
+    "daha üstün bir yararı olduğunu ispat etmek ve diğerinin payını ödemek suretiyle o malın bölünmeden kendisine verilmesini isteyebilir"
+   ]
+  },
+  {
+   "iddia": "Rejim dava tarihinden geçerli olarak sona erer",
+   "kanun": "TMK",
+   "madde": "225",
+   "alinti": [
+    "mal rejimi dava tarihinden geçerli olmak üzere sona erer"
+   ]
+  },
+  {
+   "iddia": "Değerlendirme anı",
+   "kanun": "TMK",
+   "madde": "235",
+   "alinti": [
+    "mevcut olan edinilmiş mallar, tasfiye anındaki değerleriyle hesaba katılırlar",
+    "malın devredildiği tarih esas alınarak hesaplanır"
+   ]
+  },
+  {
+   "iddia": "Sürüm değeri",
+   "kanun": "TMK",
+   "madde": "232",
+   "alinti": [
+    "Mal rejiminin tasfiyesinde malların sürüm değerleri esas alınır"
+   ]
+  },
+  {
+   "iddia": "Sözleşmeyle farklı katılma esası",
+   "kanun": "TMK",
+   "madde": "237",
+   "alinti": [
+    "mal rejimi sözleşmesiyle başka bir esas kabul edilebilir"
+   ]
+  },
+  {
+   "iddia": "Farklı esasın boşanmada geçerliliği açık hükme bağlı",
+   "kanun": "TMK",
+   "madde": "238",
+   "alinti": [
+    "ancak mal rejimi sözleşmesinde bunun açıkça öngörülmüş olması hâlinde geçerlidir"
+   ]
+  },
+  {
+   "iddia": "Eklenecek değerler",
+   "kanun": "TMK",
+   "madde": "229",
+   "alinti": [
+    "mal rejiminin sona ermesinden önceki bir yıl içinde diğer eşin rızası olmadan, olağan hediyeler dışında yaptığı karşılıksız kazandırmalar",
+    "diğer eşin katılma alacağını azaltmak kastıyla yaptığı devirler"
+   ]
+  },
+  {
+   "iddia": "Değer artış payı",
+   "kanun": "TMK",
+   "madde": "227",
+   "alinti": [
+    "hiç ya da uygun bir karşılık almaksızın katkıda bulunmuşsa",
+    "katkısı oranında alacak hakkına sahip olur",
+    "bir değer kaybı söz konusu olduğunda katkının başlangıçtaki değeri esas alınır",
+    "yazılı bir anlaşmayla değer artışından pay almaktan vazgeçebilecekleri gibi"
+   ]
+  },
+  {
+   "iddia": "Ödeme, erteleme ve faiz",
+   "kanun": "TMK",
+   "madde": "239",
+   "alinti": [
+    "Katılma alacağı ve değer artış payı ayın veya para olarak ödenebilir",
+    "borçlu eş ödemelerinin uygun bir süre ertelenmesini isteyebilir",
+    "tasfiyenin sona ermesinden başlayarak katılma alacağına ve değer artış payına faiz yürütülür"
+   ]
+  },
+  {
+   "iddia": "Tasfiye davasında yetki",
+   "kanun": "TMK",
+   "madde": "214",
+   "alinti": [
+    "Boşanmaya, evliliğin iptaline veya hâkim tarafından mal ayrılığına karar verilmesi durumunda, bu davalarda yetkili olan mahkeme"
+   ]
+  },
+  {
+   "iddia": "Aile mahkemesinin görevi",
+   "kanun": "4787 s. K.",
+   "madde": "4",
+   "alinti": [
+    "Üçüncü Kısım hariç olmak üzere İkinci Kitabı",
+    "aile hukukundan doğan dava ve işler"
+   ]
+  }
+ ],
+ "kararlar": []
+}

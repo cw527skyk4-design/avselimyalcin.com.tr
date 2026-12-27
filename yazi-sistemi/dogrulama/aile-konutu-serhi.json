@@ -1,0 +1,89 @@
+{
+ "yazan": "yaz-aile-2",
+ "iddialar": [
+  {
+   "iddia": "Aile konutunda açık rıza, hâkimin müdahalesi, şerh ve kiralık konutta bildirim",
+   "kanun": "TMK",
+   "madde": "194",
+   "alinti": [
+    "Eşlerden biri, diğer eşin açık rızası bulunmadıkça, aile konutu ile ilgili kira sözleşmesini feshedemez, aile konutunu devredemez veya aile konutu üzerindeki hakları sınırlayamaz",
+    "Rızayı sağlayamayan veya haklı bir sebep olmadan kendisine rıza verilmeyen eş, hâkimin müdahalesini isteyebilir",
+    "maliki olmayan eş, tapu kütüğüne konutla ilgili gerekli şerhin verilmesini tapu müdürlüğünden isteyebilir",
+    "kiralayana yapacağı bildirimle sözleşmenin tarafı hâline gelir ve bildirimde bulunan eş diğeri ile müteselsilen sorumlu olur"
+   ]
+  },
+  {
+   "iddia": "Eşlerin hukuki işlem serbestisi",
+   "kanun": "TMK",
+   "madde": "193",
+   "alinti": [
+    "eşlerden her biri diğeri ve üçüncü kişilerle her türlü hukukî işlemi yapabilir"
+   ]
+  },
+  {
+   "iddia": "Tapu sicilinin açıklığı",
+   "kanun": "TMK",
+   "madde": "1020",
+   "alinti": [
+    "Tapu sicili herkese açıktır",
+    "Kimse tapu sicilindeki bir kaydı bilmediğini ileri süremez"
+   ]
+  },
+  {
+   "iddia": "İyiniyetli üçüncü kişinin korunması",
+   "kanun": "TMK",
+   "madde": "1023",
+   "alinti": [
+    "Tapu kütüğündeki tescile iyiniyetle dayanarak mülkiyet veya bir başka aynî hak kazanan üçüncü kişinin bu kazanımı korunur"
+   ]
+  },
+  {
+   "iddia": "Hâkimin koruyucu tedbirleri; aile konutu şerhi",
+   "kanun": "6284 s. K.",
+   "madde": "4",
+   "alinti": [
+    "İşyerinin değiştirilmesi",
+    "şartların varlığı hâlinde ve korunan kişinin talebi üzerine tapu kütüğüne aile konutu şerhi konulması"
+   ]
+  },
+  {
+   "iddia": "Çekişmesiz yargı işleri",
+   "kanun": "HMK",
+   "madde": "382",
+   "alinti": [
+    "Velayetin kaldırılması, velayetin eşlerden birinden alınarak diğerine verilmesi ve kaldırılan velayetin geri verilmesi",
+    "Aile konutu ile ilgili işlemler için diğer eşin rızasının sağlanamadığı hâllerde hâkimin müdahalesinin istenmesi"
+   ]
+  },
+  {
+   "iddia": "Aile mahkemesinin görevi",
+   "kanun": "4787 s. K.",
+   "madde": "4",
+   "alinti": [
+    "Üçüncü Kısım hariç olmak üzere İkinci Kitabı",
+    "aile hukukundan doğan dava ve işler"
+   ]
+  },
+  {
+   "iddia": "Kiralık aile konutunda rıza ve ayrı bildirim",
+   "kanun": "TBK",
+   "madde": "349",
+   "alinti": [
+    "kiracı, eşinin açık rızası olmadıkça kira sözleşmesini feshedemez",
+    "eş haklı sebep olmaksızın rızasını vermekten kaçınırsa kiracı, hâkimden bu konuda bir karar vermesini isteyebilir",
+    "kiracıya ve eşine ayrı ayrı bildirmek zorundadır"
+   ]
+  },
+  {
+   "iddia": "Sağ kalan eşin konut üzerindeki hakkı",
+   "kanun": "TMK",
+   "madde": "652",
+   "alinti": [
+    "sağ kalan eş, bunlar üzerinde kendisine miras hakkına mahsuben mülkiyet hakkı tanınmasını isteyebilir",
+    "mülkiyet yerine intifa veya oturma hakkı tanınmasına da karar verilebilir",
+    "altsoyundan birinin aynı meslek ve sanatı icra etmesi için gerekli olan bölümlerde, sağ kalan eş bu hakları kullanamaz"
+   ]
+  }
+ ],
+ "kararlar": []
+}

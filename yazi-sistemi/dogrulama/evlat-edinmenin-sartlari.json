@@ -1,0 +1,174 @@
+{
+ "yazan": "yaz-aile-2",
+ "iddialar": [
+  {
+   "iddia": "Mahkeme kararı ve yetki",
+   "kanun": "TMK",
+   "madde": "315",
+   "alinti": [
+    "evlât edinenin oturma yeri; birlikte evlât edinmede eşlerden birinin oturma yeri mahkemesince verilir",
+    "Mahkeme kararıyla birlikte evlâtlık ilişkisi kurulmuş olur"
+   ]
+  },
+  {
+   "iddia": "Bir yıl bakım ve küçüğün yararı",
+   "kanun": "TMK",
+   "madde": "305",
+   "alinti": [
+    "evlât edinen tarafından bir yıl süreyle bakılmış ve eğitilmiş olması koşuluna bağlıdır",
+    "her hâlde küçüğün yararına bulunması ve evlât edinenin diğer çocuklarının yararlarının hakkaniyete aykırı bir biçimde zedelenmemesi"
+   ]
+  },
+  {
+   "iddia": "Eşlerin birlikte evlat edinmesi ve eşin çocuğu",
+   "kanun": "TMK",
+   "madde": "306",
+   "alinti": [
+    "Eşler, ancak birlikte evlât edinebilirler; evli olmayanlar birlikte evlât edinemezler",
+    "Eşlerin en az beş yıldan beri evli olmaları veya otuz yaşını doldurmuş bulunmaları gerekir",
+    "en az iki yıldan beri evli olmaları veya kendisinin otuz yaşını doldurmuş bulunması koşuluyla diğerinin çocuğunu evlât edinebilir"
+   ]
+  },
+  {
+   "iddia": "Tek başına evlat edinme",
+   "kanun": "TMK",
+   "madde": "307",
+   "alinti": [
+    "Evli olmayan kişi otuz yaşını doldurmuş ise tek başına evlât edinebilir",
+    "ayırt etme gücünden sürekli olarak yoksunluğu veya iki yılı aşkın süreden beri nerede olduğunun bilinmemesi ya da mahkeme kararıyla iki yılı aşkın süreden beri eşinden ayrı yaşamakta olması"
+   ]
+  },
+  {
+   "iddia": "Yaş farkı, küçüğün rızası, vesayet izni",
+   "kanun": "TMK",
+   "madde": "308",
+   "alinti": [
+    "evlât edinenden en az onsekiz yaş küçük olması şarttır",
+    "Ayırt etme gücüne sahip olan küçük, rızası olmadıkça evlât edinilemez",
+    "ayırt etme gücüne sahip olup olmadığına bakılmaksızın vesayet dairelerinin izniyle"
+   ]
+  },
+  {
+   "iddia": "Ana babanın rızası ve şekli",
+   "kanun": "TMK",
+   "madde": "309",
+   "alinti": [
+    "Evlât edinme, küçüğün ana ve babasının rızasını gerektirir",
+    "oturdukları yer mahkemesinde sözlü veya yazılı olarak açıklanarak tutanağa geçirilir"
+   ]
+  },
+  {
+   "iddia": "Rızanın zamanı ve geri alınması",
+   "kanun": "TMK",
+   "madde": "310",
+   "alinti": [
+    "küçüğün doğumunun üzerinden altı hafta geçmeden önce verilemez",
+    "tutanağa geçirilme tarihinden başlayarak altı hafta içinde aynı usulle geri alınabilir",
+    "Geri almadan sonra yeniden verilen rıza kesindir"
+   ]
+  },
+  {
+   "iddia": "Rızanın aranmadığı hâller",
+   "kanun": "TMK",
+   "madde": "311",
+   "alinti": [
+    "ana ve babadan birinin rızası aranmaz",
+    "Kim olduğu veya uzun süreden beri nerede oturduğu bilinmiyorsa veya ayırt etme gücünden sürekli olarak yoksun bulunuyorsa",
+    "Küçüğe karşı özen yükümlülüğünü yeterince yerine getirmiyorsa"
+   ]
+  },
+  {
+   "iddia": "Rızanın aranmamasına mahkeme karar verir",
+   "kanun": "TMK",
+   "madde": "312",
+   "alinti": [
+    "bu rızanın aranıp aranmamasına karar verir",
+    "Diğer hâllerde, bu konudaki karar evlât edinme işlemleri sırasında verilir"
+   ]
+  },
+  {
+   "iddia": "Erginlerin evlat edinilmesi",
+   "kanun": "TMK",
+   "madde": "313",
+   "alinti": [
+    "Evlât edinenin altsoyunun açık muvafakatiyle ergin veya kısıtlı",
+    "sürekli olarak yardıma muhtaç ve evlât edinen tarafından en az beş yıldan beri bakılıp gözetilmekte ise",
+    "küçükken en az beş yıl süreyle bakılıp gözetilmiş ve eğitilmiş ise",
+    "en az beş yıldan beri evlât edinen ile aile hâlinde birlikte yaşamakta ise",
+    "Evli bir kimse ancak eşinin rızasıyla evlât edinilebilir"
+   ]
+  },
+  {
+   "iddia": "Aile mahkemesinin görevi",
+   "kanun": "4787 s. K.",
+   "madde": "4",
+   "alinti": [
+    "Üçüncü Kısım hariç olmak üzere İkinci Kitabı",
+    "aile hukukundan doğan dava ve işler"
+   ]
+  },
+  {
+   "iddia": "Araştırma ve dinleme",
+   "kanun": "TMK",
+   "madde": "316",
+   "alinti": [
+    "kapsamlı biçimde araştırılmasından, evlât edinen ile edinilenin dinlenmelerinden ve gerektiğinde uzmanların görüşünün alınmasından sonra karar verilir",
+    "onların evlât edinme ile ilgili tavır ve düşünceleri de değerlendirilir"
+   ]
+  },
+  {
+   "iddia": "Aracılık yetkisi",
+   "kanun": "TMK",
+   "madde": "320",
+   "alinti": [
+    "ancak Cumhurbaşkanınca yetki verilen kurum ve kuruluşlarca yapılır"
+   ]
+  },
+  {
+   "iddia": "Evlat edinmenin sonuçları ve gizlilik",
+   "kanun": "TMK",
+   "madde": "314",
+   "alinti": [
+    "Ana ve babaya ait olan haklar ve yükümlülükler evlât edinene geçer",
+    "Evlâtlık küçük ise evlât edinenin soyadını alır",
+    "Ergin olan evlâtlık, evlât edinilme sırasında dilerse evlât edinenin soyadını alabilir",
+    "mahkeme kararı olmadıkça veya evlâtlık istemedikçe hiçbir şekilde açıklanamaz"
+   ]
+  },
+  {
+   "iddia": "Evlatlığın mirasçılığı",
+   "kanun": "TMK",
+   "madde": "500",
+   "alinti": [
+    "Evlâtlık ve altsoyu, evlât edinene kan hısımı gibi mirasçı olurlar. Evlâtlığın kendi ailesindeki mirasçılığı da devam eder",
+    "Evlât edinen ve hısımları, evlâtlığa mirasçı olmazlar"
+   ]
+  },
+  {
+   "iddia": "Rıza eksikliğinde kaldırma",
+   "kanun": "TMK",
+   "madde": "317",
+   "alinti": [
+    "Yasal sebep bulunmaksızın rıza alınmamışsa, rızası alınması gereken kişiler, küçüğün menfaati bunun sonucunda ağır biçimde zedelenmeyecekse"
+   ]
+  },
+  {
+   "iddia": "Diğer eksikliklerde kaldırma",
+   "kanun": "TMK",
+   "madde": "318",
+   "alinti": [
+    "Cumhuriyet savcısı veya her ilgili evlâtlık ilişkisinin kaldırılmasını isteyebilir",
+    "Noksanlıklar bu arada ortadan kalkmış veya sadece usule ilişkin olup ilişkinin kaldırılması evlâtlığın menfaatini ağır biçimde zedeleyecek olursa, bu yola gidilemez"
+   ]
+  },
+  {
+   "iddia": "Bir yıllık hak düşürücü süre",
+   "kanun": "TMK",
+   "madde": "319",
+   "alinti": [
+    "evlâtlık ilişkisinin kaldırılması sebebinin öğrenilmesinden başlayarak bir yıl"
+   ]
+  }
+ ],
+ "kararlar": []
+}
