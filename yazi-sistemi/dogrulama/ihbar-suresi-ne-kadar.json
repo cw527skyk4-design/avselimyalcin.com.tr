@@ -120,7 +120,29 @@
     "yıllık izin ücreti ve aşağıda belirtilen tazminatların zamanaşımı süresi beş yıldır",
     "bildirim şartına uyulmaksızın feshinden kaynaklanan tazminat"
    ]
+  },
+  {
+   "iddia": "Süreksiz işlerde ihbar kuralları uygulanmaz",
+   "kanun": "İş K.",
+   "madde": "10",
+   "alinti": [
+    "Nitelikleri bakımından en çok otuz iş günü süren işlere süreksiz iş",
+    "maddeleri süreksiz işlerde yapılan iş sözleşmelerinde uygulanmaz"
+   ]
+  },
+  {
+   "iddia": "Bir ay içinde arabulucu",
+   "kanun": "İş K.",
+   "madde": "20",
+   "alinti": [
+    "fesih bildiriminin tebliği tarihinden itibaren bir ay içinde işe iade talebiyle"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-is-1",
+  "tarih": "2026-12-27",
+  "ozet": "be31db390e70cf69f22bc4bafcc1bac99f0f00de09c91f8e536fbf6ab7fe76d2"
+ }
 }

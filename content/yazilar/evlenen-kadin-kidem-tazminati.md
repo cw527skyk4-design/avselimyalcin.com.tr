@@ -48,7 +48,7 @@ Kıdem tazminatını düzenleyen maddede, evlilik nedeniyle ayrılan kadının d
 
 ## İşveren evlendiği için işçiyi çıkarabilir mi?
 
-İş güvencesi kapsamındaki işçi için medeni hâl, fesih için geçerli bir sebep oluşturmaz (İş K. m. 18). Evlilik nedeniyle ayrılma hakkı kadın işçinin kendi kararına bağlıdır.
+İş güvencesi kapsamındaki işçi için medeni hâl, fesih için geçerli bir sebep oluşturmaz (İş K. m. 18). Otuz işçi veya altı aylık kıdem şartı nedeniyle bu kapsamın dışında kalan işçinin belirsiz süreli sözleşmesi, fesih hakkı kötüye kullanılarak sona erdirilmişse ihbar süresinin üç katı tutarında tazminat ödenir (İş K. m. 17). Evlilik nedeniyle ayrılma hakkı kadın işçinin kendi kararına bağlıdır.
 
 ## Ödenmezse ne yapılır?
 

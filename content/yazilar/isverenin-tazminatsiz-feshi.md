@@ -20,7 +20,7 @@ Kanunda sayılan hâller şunlardır (İş K. m. 25):
 - İşyerinde, yedi günden fazla hapisle cezalandırılan ve cezası ertelenmeyen bir suç işlemek,
 - İzinsiz veya haklı bir sebep olmadan işe gelmemek,
 - Görevleri hatırlatıldığı hâlde yapmamakta ısrar etmek,
-- Kendi isteği veya savsamasıyla işin güvenliğini tehlikeye düşürmek ya da işyerindeki makine, tesisat veya eşyaya otuz günlük ücretiyle ödeyemeyeceği ölçüde zarar vermek.
+- Kendi isteği veya savsamasıyla işin güvenliğini tehlikeye düşürmek ya da işyerinin malı olan veya eli altında bulunan makine, tesisat veya eşyaya otuz günlük ücretiyle ödeyemeyeceği ölçüde zarar vermek.
 
 ## Kaç gün devamsızlık gerekir?
 
@@ -48,7 +48,7 @@ Ahlak ve iyi niyet kurallarına uymayan davranışta fesih yetkisi, öğrenme g�
 
 ## Yazılı bildirim ve savunma gerekir mi?
 
-Fesih sonucunu doğuran bildirim yazılı yapılır (İş K. m. 109). İş güvencesi kapsamındaki işçinin (en az otuz işçi çalıştıran işyerinde altı aylık kıdemi olan ve belirsiz süreli sözleşmeyle çalışan işçi) davranışı veya verimi nedeniyle yapılan fesihte önce savunması alınır; ahlak ve iyi niyet kurallarına dayanan haklı fesih bu şartın dışındadır (İş K. m. 18, 19).
+Fesih sonucunu doğuran bildirim yazılı yapılır (İş K. m. 109). İş güvencesi kapsamındaki işçinin (en az otuz işçi çalıştıran işyerinde altı aylık kıdemi olan ve belirsiz süreli sözleşmeyle çalışan, üst düzey işveren vekili olmayan işçi) davranışı veya verimi nedeniyle yapılan fesihte önce savunması alınır; ahlak ve iyi niyet kurallarına dayanan haklı fesih bu şartın dışındadır (İş K. m. 18, 19).
 
 ## Tazminatsız çıkarılan işçinin hangi alacakları kalır?
 
@@ -58,4 +58,4 @@ Fesih sonucunu doğuran bildirim yazılı yapılır (İş K. m. 109). İş güve
 
 İş güvencesi kapsamındaki işçi, feshin kanunda sayılan nedenlere uymadığını ileri sürerek işe iade isteyebilir (İş K. m. 18, 25). Bunun için fesih bildiriminin tebliğinden itibaren bir ay içinde arabulucuya başvurur (İş K. m. 20).
 
-Kıdem ve ihbar tazminatı da istenebilir. Bu davalardan önce arabulucuya başvurmak zorunludur (7036 s. K. m. 3); zamanaşımı süresi beş yıldır (İş K. ek m. 3).
+Fesih, kanunda sayılan ahlak ve iyi niyet kurallarına aykırı davranışlardan birine dayanmıyorsa en az bir yıl çalışmış işçi kıdem tazminatını isteyebilir (1475 s. K. m. 14). Süre beklemeden feshi haklı kılan bir neden de yoksa belirsiz süreli sözleşmede ihbar tazminatı da ödenir (İş K. m. 17). Bu davalardan önce arabulucuya başvurmak zorunludur (7036 s. K. m. 3); zamanaşımı süresi beş yıldır (İş K. ek m. 3).

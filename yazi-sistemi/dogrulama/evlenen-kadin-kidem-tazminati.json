@@ -138,7 +138,20 @@
     "yıllık izin ücreti ve aşağıda belirtilen tazminatların zamanaşımı süresi beş yıldır",
     "bildirim şartına uyulmaksızın feshinden kaynaklanan tazminat"
    ]
+  },
+  {
+   "iddia": "Kötüye kullanmada üç kat tazminat",
+   "kanun": "İş K.",
+   "madde": "17",
+   "alinti": [
+    "hakkının kötüye kullanılarak sona erdirildiği durumlarda işçiye bildirim süresinin üç katı tutarında tazminat ödenir"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-is-1",
+  "tarih": "2026-12-27",
+  "ozet": "acb0fcdeb78b5a5120d1bd9acb39bf60e7cb07071c3f7300bcd12543d699a559"
+ }
 }

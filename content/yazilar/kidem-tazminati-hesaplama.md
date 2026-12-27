@@ -17,7 +17,7 @@ Aynı çalışma dönemi için bir defadan fazla kıdem tazminatı ödenmez (147
 
 ## Hangi ücret esas alınır?
 
-Son ücret esas alınır. Çıplak ücrete, işçiye sağlanan para ile para karşılığı ölçülebilen, sözleşmeden veya kanundan doğan menfaatler de eklenir (1475 s. K. m. 14). Menfaatler eklenmiş ücrete günlük dilde "giydirilmiş ücret" denir.
+Son ücret esas alınır. Çıplak ücrete, işçiye sağlanan para ve para ile ölçülebilen, sözleşmeden veya kanundan doğan menfaatler de eklenir (1475 s. K. m. 14). Menfaatler eklenmiş ücrete günlük dilde "giydirilmiş ücret" denir.
 
 ## Ücret her ay değişiyorsa
 
@@ -37,7 +37,7 @@ Bu tutar, kesintiler yapılmadan önceki hesaptır.
 
 ## Kıdem tazminatı tavanı nedir?
 
-Sözleşmelerle belirlenen kıdem tazminatının bir yıl için ödenecek miktarına kanun üst sınır koyar. Bu sınır, en yüksek devlet memuruna bir hizmet yılı için ödenecek azami emeklilik ikramiyesidir (1475 s. K. m. 14). Tutar sabit değildir, zaman içinde yeniden belirlenir.
+Sözleşmelerle belirlenen kıdem tazminatının bir yıl için ödenecek miktarına kanun üst sınır koyar. Bu sınır, en yüksek devlet memuruna bir hizmet yılı için ödenecek azami emeklilik ikramiyesidir (1475 s. K. m. 14). Tutar bu ikramiyeye bağlı olduğundan sabit değildir.
 
 ## Sözleşmeyle daha fazlası kararlaştırılabilir mi?
 
@@ -49,7 +49,7 @@ Evet. Kıdem tazminatı zamanında ödenmezse açılan davada hâkim, gecikme s�
 
 ## Kıdem tazminatıyla karıştırılan alacaklar
 
-İhbar tazminatı ayrı bir alacaktır; bildirim süresine uymayan tarafça ödenir ve iki ile sekiz haftalık ücret üzerinden hesaplanır (İş K. m. 17). Kullanılmamış yıllık izinlerin ücreti de ayrıca, sözleşmenin sona erdiği tarihteki ücret üzerinden ödenir (İş K. m. 59).
+İhbar tazminatı ayrı bir alacaktır; bildirim süresine uymayan tarafça ödenir ve kanundaki sürelere göre iki ile sekiz haftalık ücret üzerinden hesaplanır (İş K. m. 17). Kullanılmamış yıllık izinlerin ücreti de ayrıca, sözleşmenin sona erdiği tarihteki ücret üzerinden ödenir (İş K. m. 59).
 
 ## Ne kadar sürede istenmelidir?
 

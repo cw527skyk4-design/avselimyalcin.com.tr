@@ -125,7 +125,21 @@
     "işçi veya işveren alacağı ve tazminatı ile işe iade talebiyle açılan davalarda, arabulucuya başvurulmuş olması dava şartıdır",
     "son tutanağın düzenlendiği tarihe kadar geçen sürede zamanaşımı durur"
    ]
+  },
+  {
+   "iddia": "Deneme süresi ve tazminatsız fesih",
+   "kanun": "İş K.",
+   "madde": "15",
+   "alinti": [
+    "bunun süresi en çok iki ay olabilir. Ancak deneme süresi toplu iş sözleşmeleriyle dört aya kadar uzatılabilir",
+    "bildirim süresine gerek olmaksızın ve tazminatsız feshedebilir"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-is-1",
+  "tarih": "2026-12-27",
+  "ozet": "b781e1c18573e90c992e9e25c2cb5e4dce023e0ffec3f904ee6ae019ec0812e4"
+ }
 }

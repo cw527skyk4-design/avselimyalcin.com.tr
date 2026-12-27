@@ -155,7 +155,31 @@
     "yıllık izin ücreti ve aşağıda belirtilen tazminatların zamanaşımı süresi beş yıldır",
     "bildirim şartına uyulmaksızın feshinden kaynaklanan tazminat"
    ]
+  },
+  {
+   "iddia": "Bildirim süreleri ve uymayan tarafın tazminatı",
+   "kanun": "İş K.",
+   "madde": "17",
+   "alinti": [
+    "Belirsiz süreli iş sözleşmelerinin feshinden önce durumun diğer tarafa bildirilmesi gerekir",
+    "başlayarak iki hafta sonra",
+    "başlayarak sekiz hafta sonra",
+    "Bildirim şartına uymayan taraf, bildirim süresine ilişkin ücret tutarında tazminat ödemek zorundadır"
+   ]
+  },
+  {
+   "iddia": "Üst düzey işveren vekilleri kapsam dışıdır",
+   "kanun": "İş K.",
+   "madde": "18",
+   "alinti": [
+    "İşletmenin bütününü sevk ve idare eden işveren vekili ve yardımcıları"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-is-1",
+  "tarih": "2026-12-27",
+  "ozet": "8ba2c745c3740acc107266b833d12da3377ddb9626c0ebd6454a5a738d6e257f"
+ }
 }

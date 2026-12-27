@@ -5,7 +5,7 @@ kategori: İş
 kontrol: 2026-12-27
 ---
 
-İşçi, kanunda sayılan haklı nedenlerden biri varsa ihbar süresini beklemeden işi bırakabilir. Bu nedenler sağlık sebepleri, işverenin ahlak ve iyi niyet kurallarına uymayan davranışları ve zorlayıcı sebeplerdir. Sözleşmenin belirli veya belirsiz süreli olması fark etmez (İş K. m. 24).
+İşçi, kanunda sayılan haklı nedenlerden biri varsa ihbar süresini beklemeden işi bırakabilir. Bu nedenler sağlık sebepleri, ahlak ve iyi niyet kurallarına uymayan hâller ve zorlayıcı sebeplerdir. Sözleşmenin belirli veya belirsiz süreli olması fark etmez (İş K. m. 24).
 
 ## Sağlık sebepleri
 
@@ -15,9 +15,9 @@ kontrol: 2026-12-27
 
 Kanun şu hâlleri sayar (İş K. m. 24):
 
-- İşverenin, sözleşme yapılırken işin esaslı noktalarında yanlış bilgi vererek işçiyi yanıltması,
+- İşverenin, sözleşme yapılırken sözleşmenin esaslı noktalarında yanlış bilgi vererek işçiyi yanıltması,
 - İşverenin, işçinin veya ailesinden birinin şeref ve namusuna dokunan söz ve davranışları ya da işçiye cinsel tacizi,
-- İşverenin işçiye veya ailesinden birine sataşması, gözdağı vermesi, onları kanuna aykırı davranışa sürüklemesi veya hapsi gerektiren bir suç işlemesi,
+- İşverenin işçiye veya ailesinden birine sataşması, gözdağı vermesi, onları kanuna aykırı davranışa özendirmesi, kışkırtması, sürüklemesi veya onlara karşı hapsi gerektiren bir suç işlemesi,
 - İşverenin işçi hakkında şeref ve haysiyet kırıcı, asılsız ağır isnatlarda bulunması,
 - İşçinin işyerinde başka bir işçinin veya üçüncü kişinin cinsel tacizine uğraması ve bildirmesine rağmen önlem alınmaması,
 - Ücretin kanuna veya sözleşmeye uygun hesaplanmaması ya da ödenmemesi,
@@ -60,4 +60,4 @@ Fesih sonucunu doğuran bildirim her hâlde yazılı yapılır. Karşı taraf bi
 
 ## Haklı neden yoksa ne olur?
 
-Haklı neden bulunmadan ve bildirim yapmadan işi bırakan işçi, ihbar süresine ait ücret tutarında tazminat ödemek zorunda kalabilir (İş K. m. 17). Kanunda sayılan diğer hâllerden biri de yoksa kıdem tazminatı alamaz (1475 s. K. m. 14).
+Haklı neden bulunmuyorsa ve askerlik, emeklilik veya evlilik gibi kanunda sayılan diğer hâllerden biri de yoksa işçi kıdem tazminatı alamaz (1475 s. K. m. 14). Belirsiz süreli sözleşmeyi bildirim süresine uymadan bıraktığında, bu süreye ait ücret tutarında tazminat öder (İş K. m. 17).

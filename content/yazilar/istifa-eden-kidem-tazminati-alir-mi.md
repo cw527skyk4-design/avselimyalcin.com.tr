@@ -5,7 +5,7 @@ kategori: İş
 kontrol: 2026-12-27
 ---
 
-Kural olarak istifa eden işçi kıdem tazminatı alamaz. Ancak kanun, işçinin kendisi ayrılsa bile tazminatın ödeneceği hâlleri saymıştır: haklı neden, muvazzaf askerlik, emeklilik, emeklilikte yaş dışındaki şartların tamamlanması ve kadın işçinin evlenmesi. Bu hâllerde de en az bir tam yıl çalışmış olmak gerekir (1475 s. K. m. 14).
+Kural olarak istifa eden işçi kıdem tazminatı alamaz. Ancak kanun, işçinin kendisi ayrılsa bile tazminatın ödeneceği hâlleri saymıştır: haklı neden, muvazzaf askerlik, emeklilik veya malullük aylığı almak, emeklilikte yaş dışındaki şartların tamamlanması ve kadın işçinin evlenmesi. Bu hâllerde de en az bir tam yıl çalışmış olmak gerekir (1475 s. K. m. 14).
 
 ## Haklı nedenle ayrılma
 
@@ -25,7 +25,7 @@ Yaşlılık, emeklilik veya malullük aylığı ya da toptan ödeme almak için 
 
 ## Emeklilik yaşını beklerken ayrılma
 
-Sigortalılık süresini ve prim gün sayısını tamamlamış, yalnızca emeklilik yaşını bekleyen işçi de kendi isteğiyle ayrılıp kıdem tazminatı alabilir (1475 s. K. m. 14). Aranan sigortalılık süresi ve prim gün sayısı herkes için aynı değildir; ilk sigortalılık tarihine göre değişir (5510 s. K. m. 28; 5510 s. K. geçici m. 9).
+Yaş dışındaki emeklilik şartlarını, yani kendisi için aranan sigortalılık süresini ve prim gün sayısını tamamlamış işçi de kendi isteğiyle ayrılıp kıdem tazminatı alabilir (1475 s. K. m. 14). Aranan sigortalılık süresi ve prim gün sayısı herkes için aynı değildir; ilk sigortalılık tarihine göre değişir (5510 s. K. m. 28; 5510 s. K. geçici m. 9).
 
 ## Evlilik nedeniyle ayrılma
 
@@ -33,13 +33,13 @@ Kadın işçi, evlendiği tarihten itibaren bir yıl içinde sözleşmeyi kendi 
 
 ## İstifa dilekçesinde ne yazdığı önemli mi?
 
-Fesih bildirimi yazılı yapılır (İş K. m. 109). Kıdem tazminatı ayrılma nedenine bağlı olduğundan (1475 s. K. m. 14), bildirimde gerçek nedenin yer alması hangi hâle dayanıldığını gösterir. Bir hakkı dayandığı olguyla birlikte ileri süren taraf, kural olarak o olguyu ispatlar (TMK m. 6).
+Fesih bildirimi yazılı yapılır (İş K. m. 109). Kıdem tazminatı ayrılma nedenine bağlı olduğundan (1475 s. K. m. 14), bildirimde gerçek nedenin yer alması hangi hâle dayanıldığını gösterir. Bir hakkı ileri süren taraf, kural olarak dayandığı olguyu ispatlar (TMK m. 6).
 
 ## İstifa eden işçi ihbar tazminatı alır mı, öder mi?
 
 İhbar tazminatını, bildirim süresine uymayan taraf öder (İş K. m. 17). Sözleşmeyi kendisi sona erdiren işçiye bu tazminat ödenmez.
 
-Haklı bir neden olmadan ve bildirim süresine uymadan işi bırakan işçi ise ihbar tazminatını işverene ödemek durumunda kalabilir. Süre, çalışma süresine göre iki ile sekiz hafta arasındadır (İş K. m. 17). Haklı nedenle ayrılan işçinin süre beklemesi gerekmez (İş K. m. 24).
+Yukarıdaki nedenlerden hiçbiri yokken, belirsiz süreli sözleşmesini bildirim süresine uymadan sona erdiren işçi ise ihbar tazminatını işverene öder. Kanundaki süre, çalışma süresine göre iki ile sekiz hafta arasındadır (İş K. m. 17). Deneme süresi içinde ayrılan işçi bu tazminatı ödemez (İş K. m. 15). Haklı nedenle ayrılan işçinin süre beklemesi gerekmez (İş K. m. 24).
 
 ## Kıdem tazminatı alamayan işçinin hangi hakları kalır?
 

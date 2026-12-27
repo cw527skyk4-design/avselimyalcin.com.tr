@@ -109,7 +109,29 @@
     "kadının evlendiği tarihten itibaren bir yıl içerisinde kendi arzusu ile sona erdirmesi veya işçinin ölümü sebebiyle son bulması hallerinde",
     "her geçen tam yıl için işverence işçiye 30 günlük ücreti tutarında kıdem tazminatı ödenir. Bir yıldan artan süreler için de aynı oran üzerinden ödeme yapılır"
    ]
+  },
+  {
+   "iddia": "Özel hakem",
+   "kanun": "İş K.",
+   "madde": "20",
+   "alinti": [
+    "Taraflar anlaşırlarsa uyuşmazlık aynı sürede iş mahkemesi yerine özel hakeme de götürülebilir"
+   ]
+  },
+  {
+   "iddia": "Arabuluculuk anlaşmasının içeriği; ihbar ücretinin ayrıca ödenmesi",
+   "kanun": "İş K.",
+   "madde": "21",
+   "alinti": [
+    "Aksi takdirde anlaşma sağlanamamış sayılır",
+    "bildirim süresi verilmemiş veya bildirim süresine ait ücret peşin ödenmemişse, bu sürelere ait ücret tutarı ayrıca ödenir"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-is-1",
+  "tarih": "2026-12-27",
+  "ozet": "a08368e351cea14b5b8fac7a39eb4f0a70238719348cae6023940f652ea30499"
+ }
 }
