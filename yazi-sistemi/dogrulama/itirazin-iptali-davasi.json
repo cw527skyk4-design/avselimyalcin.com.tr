@@ -1,0 +1,129 @@
+{
+ "yazan": "yaz-icra",
+ "iddialar": [
+  {
+   "iddia": "Süresindeki itiraz takibi durdurur; kısmi itirazda kabul edilen kısım için devam eder",
+   "kanun": "İİK",
+   "madde": "66",
+   "alinti": [
+    "Müddeti içinde yapılan itiraz takibi durdurur",
+    "borcun yalnız bir kısmına itirazda bulunmuşsa takibe, kabul ettiği miktar için devam olunur"
+   ]
+  },
+  {
+   "iddia": "İtirazın iptali davası: itirazın tebliğinden itibaren bir yıl, genel hükümlere göre ispat",
+   "kanun": "İİK",
+   "madde": "67",
+   "alinti": [
+    "itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağının varlığını ispat suretiyle itirazın iptalini dava edebilir"
+   ]
+  },
+  {
+   "iddia": "İtirazın iptalinde yüzde yirmi tazminat, talep şartı, veli-vasi-mirasçı istisnası",
+   "kanun": "İİK",
+   "madde": "67",
+   "alinti": [
+    "borçlunun itirazının haksızlığına karar verilirse borçlu; takibinde haksız ve kötü niyetli görülürse alacaklı; diğer tarafın talebi üzerine",
+    "hükmolunan meblağın yüzde yirmisinden aşağı olmamak üzere",
+    "İtiraz eden veli, vasi veya mirasçı ise, borçlu hakkında tazminat hükmolunması kötü niyetin sübutuna bağlıdır",
+    "takip talebi veya davadaki talep esas alınır"
+   ]
+  },
+  {
+   "iddia": "Bir yılı geçiren alacaklının genel hükümlere göre dava hakkı saklı",
+   "kanun": "İİK",
+   "madde": "67",
+   "alinti": [
+    "itirazın iptali süresini geçiren alacaklının umumi hükümler dairesinde alacağını dava etmek hakkı saklıdır"
+   ]
+  },
+  {
+   "iddia": "İtirazın kesin kaldırılması: belge şartı, altı ay, kaçırılırsa yeniden ilamsız takip yapılamaz, tazminat",
+   "kanun": "İİK",
+   "madde": "68",
+   "alinti": [
+    "imzası ikrar veya noterlikçe tasdik edilen borç ikrarını içeren bir senede yahut resmî dairelerin veya yetkili makamların yetkileri dahilinde ve usulüne göre verdikleri bir makbuz veya belgeye müstenitse",
+    "itirazın kendisine tebliği tarihinden itibaren altı ay içinde",
+    "yeniden ilâmsız takip yapılamaz",
+    "yüzde yirmiden aşağı olmamak üzere tazminata mahkûm edilir"
+   ]
+  },
+  {
+   "iddia": "İmzası inkâr edilen adi senette geçici kaldırma, altı ay; duruşmaya gelme zorunluluğu",
+   "kanun": "İİK",
+   "madde": "68/a",
+   "alinti": [
+    "Takibin dayandığı senet hususî olup, imza itiraz sırasında borçlu tarafından reddedilmişse, alacaklı itirazın kendisine tebliği tarihinden itibaren altı ay içinde itirazın geçici olarak kaldırılmasını isteyebilir",
+    "mazeretini daha önce bildirip tevsik etmediği takdirde, bizzat bulunmaya mecburdur",
+    "takip konusu alacağın yüzde onu oranında para cezasına mahkumiyetine karar verilir"
+   ]
+  },
+  {
+   "iddia": "Ticari davalarda itirazın iptali, menfi tespit ve istirdatta arabuluculuk dava şartı",
+   "kanun": "TTK",
+   "madde": "5/A",
+   "alinti": [
+    "konusu bir miktar para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında, dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır"
+   ]
+  },
+  {
+   "iddia": "İşçi-işveren alacağında itirazın iptali, menfi tespit ve istirdat için arabuluculuk şartı",
+   "kanun": "7036 s. K.",
+   "madde": "3",
+   "alinti": [
+    "işçi veya işveren alacağı ve tazminatı ile işe iade talebiyle açılan davalarda, arabulucuya başvurulmuş olması dava şartıdır",
+    "itirazın iptali, menfi tespit ve istirdat davaları hakkında birinci cümle hükmü uygulanır"
+   ]
+  },
+  {
+   "iddia": "Tüketici mahkemesindeki uyuşmazlıklarda arabuluculuk şartı ve hakem heyeti istisnası",
+   "kanun": "TKHK",
+   "madde": "73/A",
+   "alinti": [
+    "Tüketici mahkemelerinde görülen uyuşmazlıklarda dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır",
+    "Tüketici hakem heyetinin görevi kapsamında olan uyuşmazlıklar"
+   ]
+  },
+  {
+   "iddia": "Kira ve kat mülkiyeti uyuşmazlıklarında arabuluculuk şartı",
+   "kanun": "HUAK",
+   "madde": "18/B",
+   "alinti": [
+    "dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır",
+    "kira ilişkisinden kaynaklanan uyuşmazlıklar",
+    "Kat Mülkiyeti Kanunundan kaynaklanan uyuşmazlıklar"
+   ]
+  },
+  {
+   "iddia": "Arabuluculuk sürecinde hak düşürücü süre işlemez; başvurmadan dava açılırsa ret",
+   "kanun": "HUAK",
+   "madde": "18/A",
+   "alinti": [
+    "Arabuluculuk bürosuna başvurulmasından son tutanağın düzenlendiği tarihe kadar geçen sürede zamanaşımı durur ve hak düşürücü süre işlemez",
+    "Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir"
+   ]
+  },
+  {
+   "iddia": "Süre geçince haciz istenebilir; hak ödeme emrinin tebliğinden itibaren bir yılda düşer; UYAP üzerinden sorgu ve haciz",
+   "kanun": "İİK",
+   "madde": "78",
+   "alinti": [
+    "Ödeme emrindeki müddet geçtikten ve borçlu itiraz etmiş ise itirazı kaldırıldıktan sonra mal beyanını beklemeksizin alacaklı, haciz konmasını isteyebilir",
+    "borçlunun mal, hak veya alacağını sorgulayabilir",
+    "icra dairesi, tespit edilen mal, hak veya alacağı elektronik ortamda haczeder",
+    "Haciz istemek hakkı, ödeme emrinin tebliği tarihinden itibaren bir sene geçmekle düşer. İtiraz veya dava halinde bunların vukuundan hükmün katileşmesine kadar",
+    "dosya muameleden kaldırılır",
+    "Yeniden haciz istemek, alacaklı tarafından vukubulan yenileme talebinin borçluya tebliğine mütevakkıftır"
+   ]
+  },
+  {
+   "iddia": "İtirazı iptal edilen veya kaldırılan borçlu üç gün içinde mal beyanında bulunur",
+   "kanun": "İİK",
+   "madde": "75",
+   "alinti": [
+    "bu kararın kendisine tebliğinden itibaren üç gün içinde yukarıdaki maddede gösterildiği üzere beyanda bulunmaya mecburdur"
+   ]
+  }
+ ],
+ "kararlar": []
+}

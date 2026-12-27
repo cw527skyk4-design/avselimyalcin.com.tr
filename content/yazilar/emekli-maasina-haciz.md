@@ -9,7 +9,7 @@ Sosyal Güvenlik Kurumunun bağladığı emekli aylığı, sıradan borçlar ned
 
 ## Hangi ödemeler korunur?
 
-Koruma yalnızca yaşlılık aylığını değil, sigortalılara ve hak sahiplerine 5510 sayılı Kanun gereğince ödenen gelir, aylık ve ödenekleri kapsar (5510 s. K. m. 93). Ölen sigortalının yakınlarına bağlanan aylık da bu kapsamdadır.
+Koruma yalnızca yaşlılık aylığını değil, sigortalılara ve hak sahiplerine 5510 sayılı Kanun gereğince ödenen gelir, aylık ve ödenekleri kapsar (5510 s. K. m. 93). Hak sahipleri, ölen sigortalının veya emeklinin aylık bağlanan eşi, çocukları, anne ve babasıdır (5510 s. K. m. 3).
 
 Banka kredisi, kredi kartı, kira veya senet borcu istisnalar arasında yer almaz. Alacaklı takip başlatabilir; ancak bu takipte emekli aylığının haczini isterse ve borçlunun rızası yoksa icra müdürü talebi reddeder (5510 s. K. m. 93).
 

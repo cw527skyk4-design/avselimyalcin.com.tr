@@ -1,0 +1,180 @@
+{
+ "yazan": "yaz-icra",
+ "iddialar": [
+  {
+   "iddia": "Süre geçince haciz istenebilir; hak ödeme emrinin tebliğinden itibaren bir yılda düşer; UYAP üzerinden sorgu ve haciz",
+   "kanun": "İİK",
+   "madde": "78",
+   "alinti": [
+    "Ödeme emrindeki müddet geçtikten ve borçlu itiraz etmiş ise itirazı kaldırıldıktan sonra mal beyanını beklemeksizin alacaklı, haciz konmasını isteyebilir",
+    "borçlunun mal, hak veya alacağını sorgulayabilir",
+    "icra dairesi, tespit edilen mal, hak veya alacağı elektronik ortamda haczeder",
+    "Haciz istemek hakkı, ödeme emrinin tebliği tarihinden itibaren bir sene geçmekle düşer. İtiraz veya dava halinde bunların vukuundan hükmün katileşmesine kadar",
+    "dosya muameleden kaldırılır",
+    "Yeniden haciz istemek, alacaklı tarafından vukubulan yenileme talebinin borçluya tebliğine mütevakkıftır"
+   ]
+  },
+  {
+   "iddia": "Haciz ihbarnamesi: üçüncü kişi ödemeyi icra dairesine yapar; yedi gün içinde itiraz",
+   "kanun": "İİK",
+   "madde": "89",
+   "alinti": [
+    "borcunu ancak icra dairesine ödiyebileceğini ve takip borçlusuna yapılan ödemenin muteber olmadığını",
+    "haciz ihbarnamesinin kendisine tebliğinden itibaren yedi gün içinde icra dairesine yazılı veya sözlü olarak bildirmeye mecburdur",
+    "tüm şubelerini kapsayacak şekilde merkezine tebliğ edilir",
+    "Ulusal Yargı Ağı Bilişim Sistemi ve bu sisteme entegre bilişim sistemleri üzerinden de yapılabilir"
+   ]
+  },
+  {
+   "iddia": "Haciz alacağa yetecek miktarla sınırlıdır; masrafını karşılamayacak şey haczedilmez",
+   "kanun": "İİK",
+   "madde": "85",
+   "alinti": [
+    "bütün alacaklarına yetecek miktarı haczolunur; ancak bu miktarı aşacak şekilde haciz yapılamaz",
+    "Hasılatı paraya çevirme masraflarını ve icabında muhafaza ve idare masraflarını tecavüz etmeyeceği muhakkak olan şeyler haczolunmaz"
+   ]
+  },
+  {
+   "iddia": "Haczedilemeyen malların listesi",
+   "kanun": "İİK",
+   "madde": "82",
+   "alinti": [
+    "Ekonomik faaliyeti, sermayesinden ziyade bedenî çalışmasına dayanan borçlunun mesleğini sürdürebilmesi için gerekli olan her türlü eşya",
+    "Borçlu çiftçi ise kendisinin ve ailesinin geçimi için zaruri olan arazi ve çift hayvanları ve nakil vasıtaları",
+    "sanat ve mesleki için lüzumlu olan alat ve edevat ve kitapları ve arabacı, kayıkçı, hamal gibi küçük nakliye erbabının geçimlerini temin eden nakil vasıtaları",
+    "bir süt veren mandası veya ineği veyahut üç keçi veya koyunu ve bunların üç aylık yem ve yataklıkları",
+    "Borçlunun ve ailesinin iki aylık yiyecek ve yakacakları",
+    "Vücut veya sıhhat üzerine ika edilen zararlar için tazminat olarak",
+    "Bir muavenet sandığı veya cemiyeti tarafından hastalık, zaruret ve ölüm gibi hallerde bağlanan maaşlar",
+    "ordu ve zabıta hizmetlerinde malül olanlara bağlanan emeklilik maaşları",
+    "Borçlunun haline münasip evi",
+    "Öğrenci bursları",
+    "Devlet malları ile mahsus kanunlarında haczi caiz olmadığı gösterilen mallar"
+   ]
+  },
+  {
+   "iddia": "İcra memuru haczin caiz olup olmadığını değerlendirir",
+   "kanun": "İİK",
+   "madde": "82",
+   "alinti": [
+    "İcra memuru, haczi talep edilen mal veya hakların haczinin caiz olup olmadığını değerlendirir ve talebin kabulüne veya reddine karar verir"
+   ]
+  },
+  {
+   "iddia": "Maaş ve ücretler kısmen haczedilir; dörtte birden az olamaz; hacizler sıraya konur",
+   "kanun": "İİK",
+   "madde": "83",
+   "alinti": [
+    "borçlu ve ailesinin geçinmeleri için icra memurunca lüzumlu olarak takdir edilen miktar tenzil edildikten sonra haczolunabilir",
+    "haczolunacak miktar bunların dörtte birinden az olamaz",
+    "Birden fazla haciz var ise sıraya konur"
+   ]
+  },
+  {
+   "iddia": "İşçi ücretinin dörtte birinden fazlası haczedilemez; nafaka alacaklılarının hakları saklı",
+   "kanun": "İş K.",
+   "madde": "35",
+   "alinti": [
+    "İşçilerin aylık ücretlerinin dörtte birinden fazlası haczedilemez",
+    "Nafaka borcu alacaklılarının hakları saklıdır"
+   ]
+  },
+  {
+   "iddia": "Emekli aylığı Kurum alacakları ve nafaka dışında haczedilemez; rıza yoksa talep reddedilir",
+   "kanun": "5510 s. K.",
+   "madde": "93",
+   "alinti": [
+    "Gelir, aylık ve ödenekler; 88 inci maddeye göre takip ve tahsili gereken alacaklar ile nafaka borçları dışında haczedilemez",
+    "borçlunun muvafakati bulunmaması halinde, icra müdürü tarafından reddedilir"
+   ]
+  },
+  {
+   "iddia": "Haczedilemezlikten önceden vazgeçme anlaşması geçersiz",
+   "kanun": "İİK",
+   "madde": "83/a",
+   "alinti": [
+    "82 ve 83 üncü maddelerde yazılı mal ve hakların haczolunabileceğine dair önceden yapılan anlaşmalar muteber değildir"
+   ]
+  },
+  {
+   "iddia": "İcra işlemine karşı öğrenmeden itibaren yedi gün içinde icra mahkemesine şikâyet; hakkın yerine getirilmemesinde süre yok",
+   "kanun": "İİK",
+   "madde": "16",
+   "alinti": [
+    "kanuna muhalif olmasından veya hadiseye uygun bulunmamasından dolayı icra mahkemesine şikayet olunabilir. Şikayet bu muamelelerin öğrenildiği tarihten yedi gün içinde yapılır",
+    "Bir hakkın yerine getirilmemesinden veya sebepsiz sürüncemede bırakılmasından dolayı her zaman şikayet olunabilir"
+   ]
+  },
+  {
+   "iddia": "Tebliğden itibaren yedi gün içinde icra dairesine dilekçeyle veya sözlü itiraz; kısmi itirazda miktar, imza inkârında açık beyan",
+   "kanun": "İİK",
+   "madde": "62",
+   "alinti": [
+    "ödeme emrinin tebliği tarihinden itibaren yedi gün içinde dilekçe ile veya sözlü olarak icra dairesine bildirmeye mecburdur",
+    "başka bir icra dairesine yapıldığı takdirde bu daire gereken masrafı itirazla birlikte alarak itirazı derhal yetkili icra dairesine gönderir",
+    "borçluya ait yurt içinde bir adresi itirazla birlikte bildirmek zorundadır",
+    "Borcun bir kısmına itiraz eden borçlunun o kısman cihet ve miktarını açıkca göstermesi lazımdır. Aksi takdirde itiraz edilmemiş sayılır",
+    "bunu itirazında ayrıca ve açıkça beyan etmelidir. Aksi takdirde icra takibi yönünden senetteki imzayı kabul etmiş sayılır",
+    "Borçluya, itiraz eylediğine dair bedava ve pulsuz bir belge verilir"
+   ]
+  },
+  {
+   "iddia": "Gecikmiş itiraz: kusursuz engel, engelin kalkmasından itibaren üç gün, paraya çevirme bitinceye kadar",
+   "kanun": "İİK",
+   "madde": "65",
+   "alinti": [
+    "Borçlu kusuru olmaksızın bir mani sebebiyle müddeti içinde itiraz edememiş ise paraya çevirme muamelesi bitinceye kadar itiraz edebilir",
+    "maniin kalktığı günden itibaren üç gün içinde, mazeretini gösterir delillerle birlikte itiraz ve sebeplerini",
+    "takibin tatilini tensip edebilir",
+    "Mazeretin kabulü halinde icra takibi durur"
+   ]
+  },
+  {
+   "iddia": "Kesinleşmeden sonra ödeme veya süre verildiğini noter onaylı ya da imzası kabul edilmiş belgeyle ispat; zamanaşımı",
+   "kanun": "İİK",
+   "madde": "71",
+   "alinti": [
+    "borcun ve ferilerinin itfa edildiğini yahut alacaklının kendisine bir mühlet verdiğini noterden tasdikli veya imzası ikrar edilmiş bir belge ile ispat ederse, takibin iptal veya talikini her zaman icra mahkemesinden istiyebilir",
+    "takibin kesinleşmesinden sonraki devrede borcun zamanaşımına uğradığını ileri sürecek olursa, 33 a. Maddesi hükmü kıyasen uygulanır"
+   ]
+  },
+  {
+   "iddia": "Menfi tespit davası takipten önce veya takip sırasında açılabilir; ödenen para için bir yıl içinde istirdat",
+   "kanun": "İİK",
+   "madde": "72",
+   "alinti": [
+    "Borçlu, icra takibinden önce veya takip sırasında borçlu bulunmadığını ispat için menfi tesbit davası açabilir",
+    "borçlu olmadığı bir parayı tamamen ödemek mecburiyetinde kalan şahıs, ödediği tarihten itibaren bir sene içinde"
+   ]
+  },
+  {
+   "iddia": "Taksitle ödeme taahhüdünün şartları; taksit sözleşmesi; taksit aksarsa takip devam eder",
+   "kanun": "İİK",
+   "madde": "111",
+   "alinti": [
+    "alacaklının satış talebinden evvel borcunu muntazam taksitlerle ödemeği taahüt eder ve birinci taksiti de derhal verirse icra muamelesi durur",
+    "borçlunun kafi miktar malı haczedilmiş bulunması ve her taksitin borcun dörtte biri miktarından aşağı olmaması ve nihayet aydan aya verilmesi ve müddetin üç aydan fazla olmaması şarttır",
+    "Borçlu ile alacaklının borcun taksitlendirilmesi için icra dairesinde yapacakları sözleşme",
+    "Taksitlerden biri zamanında verilmezse icra muamelesi ve süreler kaldığı yerden devam eder"
+   ]
+  },
+  {
+   "iddia": "Hacizden itibaren bir yıl içinde satış istenir; üçüncü kişideki alacak da kapsamdadır",
+   "kanun": "İİK",
+   "madde": "106",
+   "alinti": [
+    "hacizden itibaren bir yıl içinde haczolunan malın satışını isteyebilir. Borçlunun üçüncü şahıslardaki alacağı da bu hükme tabidir"
+   ]
+  },
+  {
+   "iddia": "Süresinde satış istenmezse haciz kalkar",
+   "kanun": "İİK",
+   "madde": "110",
+   "alinti": [
+    "Bir malın satılması kanuni müddet içinde istenmez",
+    "o mal üzerindeki haciz kalkar"
+   ]
+  }
+ ],
+ "kararlar": []
+}

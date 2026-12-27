@@ -30,7 +30,7 @@ Tek seferde ödenemiyorsa iki tür taksit vardır:
 - **Alacaklıyla anlaşma.** Taraflar, icra dairesinde borcu taksitlendiren bir sözleşme yapabilir (İİK m. 111).
 - **Borçlunun tek taraflı taahhüdü.** Alacaklı satış istemeden önce borçlu düzenli taksitle ödemeyi üstlenir ve ilk taksiti derhal öderse icra işlemi durur. Bunun için borçlunun yeterli malı haczedilmiş olmalı, her taksit borcun en az dörtte biri kadar olmalı, taksitler ayda bir ödenmeli ve süre üç ayı geçmemelidir (İİK m. 111).
 
-Taksitlerden biri zamanında ödenmezse icra işlemleri kaldığı yerden devam eder (İİK m. 111).
+Taksitlerden biri zamanında ödenmezse icra işlemleri kaldığı yerden devam eder (İİK m. 111). İcra dairesinde kararlaştırılan ödeme şartını geçerli bir sebep olmadan ihlal eden borçlu hakkında, alacaklının şikâyeti üzerine üç aya kadar tazyik hapsi, yani ödemeye zorlama amaçlı hapis de gündeme gelebilir (İİK m. 340).
 
 ## Borç yanlışsa veya tutar fazlaysa
 

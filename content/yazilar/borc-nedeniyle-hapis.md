@@ -1,0 +1,62 @@
+---
+baslik: "Borç Nedeniyle Hapis Cezası Olur mu?"
+ozet: "Yalnızca borcunu ödeyemediği için kimse hapsedilemez. Mal beyanı, taksit taahhüdü ve nafaka gibi yükümlülüklere uymamak ise hapse yol açabilir."
+kategori: İcra
+kontrol: 2026-12-27
+---
+
+Hiç kimse, yalnızca sözleşmeden doğan bir borcunu ödeyemediği için özgürlüğünden yoksun bırakılamaz. Bu, anayasal bir kuraldır (Anayasa m. 38). Kredi, kredi kartı veya senet borcunun ödenememesi tek başına hapis sebebi değildir.
+
+Buna karşılık icra takibi sırasında kanunun yüklediği bazı görevlere uymamak veya nafaka kararını yerine getirmemek hapisle sonuçlanabilir.
+
+## Hangi davranışlar hapse yol açabilir?
+
+| Davranış | Yaptırım |
+|---|---|
+| Mal beyanında bulunmamak | Beyanda bulununcaya kadar, en çok üç ay hapisle zorlama (İİK m. 76) |
+| Gerçeğe aykırı mal beyanı | Üç aydan bir yıla kadar hapis cezası (İİK m. 338) |
+| İcra dairesindeki ödeme taahhüdünü ihlal | Üç aya kadar tazyik hapsi (İİK m. 340) |
+| Nafaka kararına uymamak | Üç aya kadar tazyik hapsi (İİK m. 344) |
+| Alacaklıyı zarara sokmak için mal kaçırmak | Altı aydan üç yıla kadar hapis ve adli para cezası (İİK m. 331) |
+
+Bu yaptırımların tamamı alacaklının talebine veya şikâyetine bağlıdır (İİK m. 76, 331, 338, 340, 344).
+
+Tazyik hapsi, kişiyi yükümlülüğünü yerine getirmeye zorlamak için uygulanan hapistir. Yükümlülük yerine getirilirse borçlu serbest bırakılır (İİK m. 340, 344).
+
+## Mal beyanı
+
+Mal beyanında bulunmayan borçlu, alacaklının talebi üzerine icra mahkemesi kararıyla hapsedilebilir. Bu yola bir defa başvurulabilir. Beyan verilince hapis sona erer (İİK m. 76).
+
+Sonradan mal edinen veya geliri artan borçlunun da bunu yedi gün içinde bildirmesi gerekir. Geçerli bir mazereti olmadan bildirmeyen borçluya, malın durumuna göre on gün veya bir aya kadar disiplin hapsi verilebilir. Takip konusu borç tamamen ödenirse bu ceza düşer (İİK m. 339).
+
+## Taksit taahhüdü
+
+İcra dairesinde kararlaştırılan ödeme şartını geçerli bir sebep olmadan ihlal eden borçlu hakkında, üç aya kadar tazyik hapsine karar verilir. Bu şart, borçlunun kanundaki koşullarla verdiği taksit taahhüdü veya alacaklının kabulüyle yapılan anlaşma olabilir (İİK m. 111, 340).
+
+Borçlu, borcun tamamını veya o güne kadar yatırması gereken tutarı öderse tahliye edilir. Ödemeyi yeniden keserse tekrar hapis kararı verilir; ancak bir borç için toplam süre üç ayı geçemez (İİK m. 340).
+
+## Nafaka borcu
+
+Nafaka, sözleşmeden doğan sıradan borçlardan farklı bir kurala bağlıdır. Nafaka kararının gereğini yerine getirmeyen borçlu, alacaklının şikâyeti üzerine üç aya kadar tazyik hapsiyle karşılaşabilir. Kararın gereği yerine getirilirse tahliye edilir (İİK m. 344).
+
+Borçlu, nafakanın kaldırılması veya azaltılması için dava açmışsa hapsin uygulanması bu davanın sonuna bırakılabilir (İİK m. 344).
+
+## Mal kaçırma
+
+Takip talebinden sonra veya önceki iki yıl içinde, alacaklıyı zarara sokmak amacıyla mallarını elden çıkaran, gizleyen veya gerçekte olmayan borçlar kabul eden borçlu cezalandırılabilir. Alacaklının, borçlu hakkında aciz belgesi aldığını veya alacağını alamadığını ispat etmesi gerekir (İİK m. 331).
+
+## Tutarı düşük takiplerde kural
+
+Alacak miktarı, aylık en yüksek brüt asgari ücretin altında kalan takiplerde İcra ve İflas Kanunu'ndaki disiplin ve tazyik hapsi uygulanmaz. Nafaka alacakları bu kuralın dışındadır (İİK m. 354). Asgari ücret değiştikçe bu sınır da değişir.
+
+## Şikâyet, itiraz ve cezanın düşmesi
+
+- **Şikâyet süresi.** İcra suçlarında şikâyet hakkı, fiilin öğrenilmesinden itibaren üç ay ve her hâlde fiilin işlenmesinden itibaren bir yıl geçince düşer (İİK m. 347).
+- **Karar veren yer.** Disiplin ve tazyik hapsine icra mahkemesi karar verir (İİK m. 346).
+- **İtiraz.** Tazyik ve disiplin hapsi kararlarına, tebliğden itibaren iki hafta içinde itiraz edilebilir (İİK m. 353).
+- **Ödeme veya vazgeçme.** Şikâyete bağlı icra suçlarında alacaklı vazgeçer veya borcun ödendiği belirlenirse dava ve ceza düşer (İİK m. 354).
+- **İki yıllık süre.** Tazyik veya disiplin hapsi kararı, kesinleştiği tarihten itibaren iki yıl geçtikten sonra uygulanmaz (İİK m. 354).
+
+## Bu yazının kapsamı
+
+Vergi gibi kamu alacaklarında ayrı bir takip kanunu uygulanır. O kanunda da mal bildiriminde bulunmayan borçlu için üç ayı geçmeyen hapisle zorlama öngörülmüştür (6183 s. K. m. 55). Karşılıksız çeke ilişkin yaptırımlar ise ayrı bir kanunda düzenlenir ve burada ele alınmamıştır.

@@ -1,0 +1,108 @@
+{
+ "yazan": "yaz-icra",
+ "iddialar": [
+  {
+   "iddia": "Ev eşyası haczedilemez; para, altın ve benzeri kıymetli şeyler hariç",
+   "kanun": "İİK",
+   "madde": "82",
+   "alinti": [
+    "Para, kıymetli evrak, altın, gümüş, değerli taş, antika veya süs eşyası gibi kıymetli şeyler hariç olmak üzere, borçlu ve aynı çatı altında yaşayan aile bireylerine ait kişisel eşya ile ailenin ortak kullanımına hizmet eden tüm ev eşyası",
+    "aynı amaçla kullanılan eşyanın birden fazla olması durumunda bunlardan biri"
+   ]
+  },
+  {
+   "iddia": "İcra memuru haczin caiz olup olmadığını değerlendirir",
+   "kanun": "İİK",
+   "madde": "82",
+   "alinti": [
+    "İcra memuru, haczi talep edilen mal veya hakların haczinin caiz olup olmadığını değerlendirir ve talebin kabulüne veya reddine karar verir"
+   ]
+  },
+  {
+   "iddia": "Haczedilemezlikten önceden vazgeçme anlaşması geçersiz",
+   "kanun": "İİK",
+   "madde": "83/a",
+   "alinti": [
+    "82 ve 83 üncü maddelerde yazılı mal ve hakların haczolunabileceğine dair önceden yapılan anlaşmalar muteber değildir"
+   ]
+  },
+  {
+   "iddia": "Konutta haciz: icra müdürünün kararı ve icra mahkemesinin onayı",
+   "kanun": "İİK",
+   "madde": "79/a",
+   "alinti": [
+    "haciz yapılması talep edilen yerin konut olduğunu tespit ederse, bu yerde haciz yapılmasına karar verir ve bu kararı derhal icra mahkemesinin onayına sunar",
+    "en geç üç gün içinde dosya üzerinden yapacağı inceleme",
+    "Bu kararın icra dairesine bildirilmesi üzerine haciz işlemleri yapılır",
+    "bu yerin konut olduğu anlaşılır ve borçlu da haczin yapılmasına rıza göstermez ise haciz işlemine son verilir",
+    "İhtiyati haciz hakkında, bu madde hükmü uygulanmaz"
+   ]
+  },
+  {
+   "iddia": "Gece haciz yapılamaz; mal kaçırma istisnası; tatilde haciz yapılabilir",
+   "kanun": "İİK",
+   "madde": "51",
+   "alinti": [
+    "Güneşin batmasından bir saat sonra ile güneşin doğmasından bir saat önceye kadarki devrede (Gece vakti) ve tatil günlerinde takip muameleleri yapılamaz",
+    "Tatil günlerinde haciz ve tebligat yapılabileceği gibi",
+    "Borçlunun mal kaçırdığı anlaşılırsa gece vakti dahi haciz yapılması caizdir"
+   ]
+  },
+  {
+   "iddia": "Borçlu yokken haciz; kilitli yerler zorla açtırılabilir",
+   "kanun": "İİK",
+   "madde": "80",
+   "alinti": [
+    "hemen bulundurulması mümkün olmazsa haciz, gıyabında yapılır",
+    "borçlu kilitli yerleri ve dolapları açmağa vesair eşyayı göstermeğe mecburdur. Bu yerler icabında zorla açtırılır"
+   ]
+  },
+  {
+   "iddia": "Birlikte elde bulundurulan mal borçlunun elinde sayılır; niteliği gereği kişilere ait eşya",
+   "kanun": "İİK",
+   "madde": "97/a",
+   "alinti": [
+    "Borçlu ile üçüncü şahısların taşınır malı birlikte ellerinde bulundurmaları halinde dahi mal borçlu elinde addolunur",
+    "mahiyetleri itibariyle kadın, erkek ve çocuklara aidiyetleri açıkça anlaşılanlar",
+    "Bu karinenin aksini ispat külfeti iddia eden kişiye düşer"
+   ]
+  },
+  {
+   "iddia": "İstihkak iddiası haczin öğrenilmesinden itibaren yedi gün içinde",
+   "kanun": "İİK",
+   "madde": "96",
+   "alinti": [
+    "ıttıla tarihinden itibaren yedi gün içinde istihkak iddiasında bulunmadığı takdirde, aynı takipte bu iddiayı ileri sürmek hakkını kaybeder",
+    "üçüncü bir şahıs tarafından o mal üzerinde mülkiyet veya rehin hakkı iddia edildiği takdirde, icra dairesi bunu haciz ve icra tutanaklarına geçirir"
+   ]
+  },
+  {
+   "iddia": "İtiraz üzerine icra mahkemesi karar verir; üçüncü kişi yedi gün içinde istihkak davası açar",
+   "kanun": "İİK",
+   "madde": "97",
+   "alinti": [
+    "İstihkak iddiasına karşı alacaklı veya borçlu tarafından itiraz edilirse, icra memuru dosyayı hemen icra mahkemesine verir",
+    "icra mahkemesi kararının tefhim veya tebliğinden itibaren yedi gün içinde icra mahkemesinde istihkak davası açmaya mecburdur"
+   ]
+  },
+  {
+   "iddia": "İcra işlemine karşı öğrenmeden itibaren yedi gün içinde icra mahkemesine şikâyet; hakkın yerine getirilmemesinde süre yok",
+   "kanun": "İİK",
+   "madde": "16",
+   "alinti": [
+    "kanuna muhalif olmasından veya hadiseye uygun bulunmamasından dolayı icra mahkemesine şikayet olunabilir. Şikayet bu muamelelerin öğrenildiği tarihten yedi gün içinde yapılır",
+    "Bir hakkın yerine getirilmemesinden veya sebepsiz sürüncemede bırakılmasından dolayı her zaman şikayet olunabilir"
+   ]
+  },
+  {
+   "iddia": "Haciz alacağa yetecek miktarla sınırlıdır; masrafını karşılamayacak şey haczedilmez",
+   "kanun": "İİK",
+   "madde": "85",
+   "alinti": [
+    "bütün alacaklarına yetecek miktarı haczolunur; ancak bu miktarı aşacak şekilde haciz yapılamaz",
+    "Hasılatı paraya çevirme masraflarını ve icabında muhafaza ve idare masraflarını tecavüz etmeyeceği muhakkak olan şeyler haczolunmaz"
+   ]
+  }
+ ],
+ "kararlar": []
+}

@@ -1,0 +1,105 @@
+{
+ "yazan": "yaz-icra",
+ "iddialar": [
+  {
+   "iddia": "Menfi tespit davası takipten önce veya takip sırasında açılabilir; ödenen para için bir yıl içinde istirdat",
+   "kanun": "İİK",
+   "madde": "72",
+   "alinti": [
+    "Borçlu, icra takibinden önce veya takip sırasında borçlu bulunmadığını ispat için menfi tesbit davası açabilir",
+    "borçlu olmadığı bir parayı tamamen ödemek mecburiyetinde kalan şahıs, ödediği tarihten itibaren bir sene içinde"
+   ]
+  },
+  {
+   "iddia": "Menfi tespit davasında tedbir ve teminat",
+   "kanun": "İİK",
+   "madde": "72",
+   "alinti": [
+    "alacağın yüzde onbeşinden aşağı olmamak üzere gösterilecek teminat mukabilinde, icra takibinin durdurulması hakkında ihtiyati tedbir kararı verebilir",
+    "İcra takibinden sonra açılan menfi tesbit davasında ihtiyati tedbir yolu ile takibin durdurulmasına karar verilemez",
+    "mahkemeden ihtiyati tedbir yoluyle icra veznesindeki paranın alacaklıya verilmemesini istiyebilir"
+   ]
+  },
+  {
+   "iddia": "Menfi tespit davasının sonuçları, tazminat, istirdada dönüşme, yetki ve istirdatta ispat",
+   "kanun": "İİK",
+   "madde": "72",
+   "alinti": [
+    "Dava borçlu lehine hükme bağlanırsa derhal takip durur. İlamın kesinleşmesi üzerine münderecatına göre ve ayrıca hükme hacet kalmadan icra kısmen veya tamamen eski hale iade edilir",
+    "takibin haksız ve kötü niyetli olduğu",
+    "takip konusu alacağın yüzde yirmisinden aşağı olamaz",
+    "Dava alacaklı lehine neticelenirse ihtiyati tedbir kararı kalkar",
+    "Bu zarar herhalde yüzde yirmiden aşağı tayin edilemez",
+    "tedbir kararı almamış ve borç da ödenmiş olursa, davaya istirdat davası olarak devam edilir",
+    "Takibe itiraz etmemiş veya itirazının kaldırılmış olması yüzünden",
+    "takibi yapan icra dairesinin bulunduğu yer mahkemesinde açılabileceği gibi, davalının yerleşim yeri mahkemesinde de açılabilir",
+    "istirdat davasında yalnız paranın verilmesi lazımgelmediğini ispata mecburdur"
+   ]
+  },
+  {
+   "iddia": "Ticari davalarda itirazın iptali, menfi tespit ve istirdatta arabuluculuk dava şartı",
+   "kanun": "TTK",
+   "madde": "5/A",
+   "alinti": [
+    "konusu bir miktar para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında, dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır"
+   ]
+  },
+  {
+   "iddia": "İşçi-işveren alacağında itirazın iptali, menfi tespit ve istirdat için arabuluculuk şartı",
+   "kanun": "7036 s. K.",
+   "madde": "3",
+   "alinti": [
+    "işçi veya işveren alacağı ve tazminatı ile işe iade talebiyle açılan davalarda, arabulucuya başvurulmuş olması dava şartıdır",
+    "itirazın iptali, menfi tespit ve istirdat davaları hakkında birinci cümle hükmü uygulanır"
+   ]
+  },
+  {
+   "iddia": "Tüketici mahkemesindeki uyuşmazlıklarda arabuluculuk şartı ve hakem heyeti istisnası",
+   "kanun": "TKHK",
+   "madde": "73/A",
+   "alinti": [
+    "Tüketici mahkemelerinde görülen uyuşmazlıklarda dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır",
+    "Tüketici hakem heyetinin görevi kapsamında olan uyuşmazlıklar"
+   ]
+  },
+  {
+   "iddia": "Kira ve kat mülkiyeti uyuşmazlıklarında arabuluculuk şartı",
+   "kanun": "HUAK",
+   "madde": "18/B",
+   "alinti": [
+    "dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır",
+    "kira ilişkisinden kaynaklanan uyuşmazlıklar",
+    "Kat Mülkiyeti Kanunundan kaynaklanan uyuşmazlıklar"
+   ]
+  },
+  {
+   "iddia": "Arabuluculuk sürecinde hak düşürücü süre işlemez; başvurmadan dava açılırsa ret",
+   "kanun": "HUAK",
+   "madde": "18/A",
+   "alinti": [
+    "Arabuluculuk bürosuna başvurulmasından son tutanağın düzenlendiği tarihe kadar geçen sürede zamanaşımı durur ve hak düşürücü süre işlemez",
+    "Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir"
+   ]
+  },
+  {
+   "iddia": "Arabuluculuk başvurusundan sonra başlatılan takipte iki hafta içinde menfi tespit davası ve durdurma",
+   "kanun": "HUAK",
+   "madde": "18/A",
+   "alinti": [
+    "başvuran taraf aleyhine uyuşmazlık konusuyla ilgili olarak icra takibi yapılması durumunda",
+    "son tutanağın düzenlendiği tarihten itibaren iki hafta içinde 2004 sayılı Kanunun 72 nci maddesi uyarınca menfi tespit davası açması ve talep etmesi halinde 2004 sayılı Kanunun 72 nci maddesinin ikinci fıkrası hükmü uygulanır"
+   ]
+  },
+  {
+   "iddia": "İhbarnamelere itiraz etmeyen üçüncü kişinin on beş gün içinde menfi tespit davası ve ispat yükü",
+   "kanun": "İİK",
+   "madde": "89",
+   "alinti": [
+    "onbeş gün içinde parayı icra dairesine ödemesi veya yedinde sayılan malı teslim etmesi yahut bu süre içinde menfi tespit davası açması",
+    "bildirimin yapıldığı tarihten itibaren yirmi gün içinde ilgili icra dairesine teslim ettiği takdirde",
+    "Bu davada üçüncü şahıs, takip borçlusuna borçlu olmadığını veya malın takip borçlusuna ait olmadığını ispat etmeye mecburdur"
+   ]
+  }
+ ],
+ "kararlar": []
+}

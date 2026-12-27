@@ -1,0 +1,127 @@
+{
+ "yazan": "yaz-icra",
+ "iddialar": [
+  {
+   "iddia": "Yalnızca sözleşmeden doğan borç nedeniyle özgürlükten yoksun bırakma yasağı",
+   "kanun": "Anayasa",
+   "madde": "38",
+   "alinti": [
+    "yalnızca sözleşmeden doğan bir yükümlülüğü yerine getirememesinden dolayı özgürlüğünden alıkonulamaz"
+   ]
+  },
+  {
+   "iddia": "Mal beyanında bulunmayan borçlu bir defaya mahsus, en çok üç ay hapisle tazyik edilir",
+   "kanun": "İİK",
+   "madde": "76",
+   "alinti": [
+    "alacaklının talebi üzerine beyanda bulununcaya kadar icra mahkemesi hakimi tarafından bir defaya mahsus olmak üzere hapisle tazyik olunur",
+    "bu hapis üç ayı geçemez"
+   ]
+  },
+  {
+   "iddia": "Gerçeğe aykırı beyan: üç aydan bir yıla kadar hapis",
+   "kanun": "İİK",
+   "madde": "338",
+   "alinti": [
+    "Bu Kanuna göre istenen beyanı, hakikate aykırı surette yapan kimse, alacaklının şikâyeti üzerine, üç aydan bir yıla kadar hapis cezası ile cezalandırılır"
+   ]
+  },
+  {
+   "iddia": "Sonradan kazanılan malı bildirmeme: disiplin hapsi; borç ödenirse düşer",
+   "kanun": "İİK",
+   "madde": "339",
+   "alinti": [
+    "makbul bir mazereti olmaksızın yedi gün içinde",
+    "mevcut olduğu takdirde, on gün",
+    "bir aya kadar disiplin hapsi ile cezalandırılır",
+    "icra takibine konu olan borcu tamamen ödediği takdirde, bu ceza düşer"
+   ]
+  },
+  {
+   "iddia": "Taksit şartını ihlal: üç aya kadar tazyik hapsi",
+   "kanun": "İİK",
+   "madde": "340",
+   "alinti": [
+    "111 inci madde mucibince veya alacaklının muvafakati ile icra dairesinde kararlaştırılan borcu ödeme şartını, makbul bir sebep olmaksızın ihlal eden borçlunun, alacaklının şikâyeti üzerine, üç aya kadar tazyik hapsine karar verilir",
+    "borcun tamamını veya o tarihe kadar icra veznesine yatırmak zorunda olduğu meblağı öderse tahliye edilir",
+    "bir borçtan dolayı tazyik hapsinin süresi üç ayı geçemez"
+   ]
+  },
+  {
+   "iddia": "Taksitle ödeme taahhüdünün şartları; taksit sözleşmesi; taksit aksarsa takip devam eder",
+   "kanun": "İİK",
+   "madde": "111",
+   "alinti": [
+    "alacaklının satış talebinden evvel borcunu muntazam taksitlerle ödemeği taahüt eder ve birinci taksiti de derhal verirse icra muamelesi durur",
+    "borçlunun kafi miktar malı haczedilmiş bulunması ve her taksitin borcun dörtte biri miktarından aşağı olmaması ve nihayet aydan aya verilmesi ve müddetin üç aydan fazla olmaması şarttır",
+    "Borçlu ile alacaklının borcun taksitlendirilmesi için icra dairesinde yapacakları sözleşme",
+    "Taksitlerden biri zamanında verilmezse icra muamelesi ve süreler kaldığı yerden devam eder"
+   ]
+  },
+  {
+   "iddia": "Nafaka kararına uymama: üç aya kadar tazyik hapsi; dava açılmışsa erteleme",
+   "kanun": "İİK",
+   "madde": "344",
+   "alinti": [
+    "Nafakaya ilişkin kararların gereğini yerine getirmeyen borçlunun, alacaklının şikâyeti üzerine, üç aya kadar tazyik hapsine karar verilir. Hapsin tatbikine başlandıktan sonra kararın gereği yerine getirilirse, borçlu tahliye edilir",
+    "nafakanın kaldırılması veya azaltılması talebiyle dava açmış olması halinde",
+    "tazyik hapsinin uygulanması bu davanın sonuna bırakılabilir"
+   ]
+  },
+  {
+   "iddia": "Alacaklıyı zarara sokmak amacıyla mal kaçırma suçu",
+   "kanun": "İİK",
+   "madde": "331",
+   "alinti": [
+    "Haciz yolu ile takip talebinden sonra veya bu talepten önceki iki yıl içinde borçlu; alacaklısını zarara sokmak maksadıyla",
+    "aleyhine aciz belgesi aldığını veya alacaklı alacağını alamadığını ispat ettiği takdirde, altı aydan üç yıla kadar hapis ve bin güne kadar adlî para cezası",
+    "Bu suçlar alacaklının şikâyeti üzerine takip olunur"
+   ]
+  },
+  {
+   "iddia": "Şikâyet süresi: öğrenmeden üç ay, fiilden bir yıl",
+   "kanun": "İİK",
+   "madde": "347",
+   "alinti": [
+    "fiilin öğrenildiği tarihten itibaren üç ay ve her halde fiilin işlendiği tarihten itibaren bir yıl geçmekle düşer"
+   ]
+  },
+  {
+   "iddia": "Tazyik ve disiplin hapsine icra mahkemesi karar verir",
+   "kanun": "İİK",
+   "madde": "346",
+   "alinti": [
+    "disiplin veya tazyik hapsine icra mahkemesi karar verir"
+   ]
+  },
+  {
+   "iddia": "Tazyik ve disiplin hapsi kararına tebliğden itibaren iki hafta içinde itiraz",
+   "kanun": "İİK",
+   "madde": "353",
+   "alinti": [
+    "tazyik ve disiplin hapsine ilişkin kararlara karşı",
+    "tebliğ tarihinden itibaren iki hafta içinde itiraz edilebilir"
+   ]
+  },
+  {
+   "iddia": "Feragat veya ödeme cezayı düşürür; iki yıl; asgari ücretin altındaki takiplerde uygulanmaz",
+   "kanun": "İİK",
+   "madde": "354",
+   "alinti": [
+    "müştekisi feragat eder veya borcun itfa edildiği sabit olursa dava ve bütün neticeleriyle beraber ceza düşer",
+    "kesinleştiği tarihten itibaren iki yıl geçtikten sonra yerine getirilmez",
+    "Nafaka alacaklarına ilişkin takipler hariç",
+    "aylık en yüksek brüt asgari ücret tutarının altında kalan takiplerde bu Kanunda öngörülen disiplin ve tazyik hapsi uygulanmaz"
+   ]
+  },
+  {
+   "iddia": "Kamu alacağında ödeme emri 15 gün süre verir",
+   "kanun": "6183 s. K.",
+   "madde": "55",
+   "alinti": [
+    "Amme alacağını vadesinde ödemiyenlere, 15 gün içinde borçlarını ödemeleri veya mal bildiriminde bulunmaları lüzumu bir “ödeme emri” ile tebliğ olunur"
+   ]
+  }
+ ],
+ "kararlar": []
+}

@@ -1,0 +1,219 @@
+{
+ "yazan": "yaz-icra",
+ "iddialar": [
+  {
+   "iddia": "Genel zamanaşımı on yıl",
+   "kanun": "TBK",
+   "madde": "146",
+   "alinti": [
+    "Kanunda aksine bir hüküm bulunmadıkça, her alacak on yıllık zamanaşımına tabidir"
+   ]
+  },
+  {
+   "iddia": "Beş yıllık zamanaşımına tabi alacaklar",
+   "kanun": "TBK",
+   "madde": "147",
+   "alinti": [
+    "Kira bedelleri, anapara faizleri ve ücret gibi diğer dönemsel edimler",
+    "konaklama bedelleri ile lokanta ve benzeri yerlerdeki yeme içme bedelleri",
+    "Küçük sanat işlerinden ve küçük çapta perakende satışlardan doğan alacaklar",
+    "Vekâlet, komisyon ve acentalık sözleşmelerinden",
+    "ağır kusuruyla hiç ya da gereği gibi ifa etmemesi dışında, eser sözleşmesinden doğan alacaklar"
+   ]
+  },
+  {
+   "iddia": "Zamanaşımı muaccel olmayla başlar",
+   "kanun": "TBK",
+   "madde": "149",
+   "alinti": [
+    "Zamanaşımı, alacağın muaccel olmasıyla işlemeye başlar"
+   ]
+  },
+  {
+   "iddia": "Haksız fiil tazminatında iki ve on yıl; ceza zamanaşımı",
+   "kanun": "TBK",
+   "madde": "72",
+   "alinti": [
+    "öğrendiği tarihten başlayarak iki yılın ve her hâlde fiilin işlendiği tarihten başlayarak on yılın geçmesiyle zamanaşımına uğrar",
+    "tazminat ceza kanunlarının daha uzun bir zamanaşımı öngördüğü cezayı gerektiren bir fiilden doğmuşsa, bu zamanaşımı uygulanır"
+   ]
+  },
+  {
+   "iddia": "Sebepsiz zenginleşmede iki ve on yıl",
+   "kanun": "TBK",
+   "madde": "82",
+   "alinti": [
+    "geri isteme hakkı olduğunu öğrendiği tarihten başlayarak iki yılın ve her hâlde zenginleşmenin gerçekleştiği tarihten başlayarak on yılın"
+   ]
+  },
+  {
+   "iddia": "Kıdem, ihbar ve yıllık izin ücretinde beş yıl",
+   "kanun": "İş K.",
+   "madde": "ek 3",
+   "alinti": [
+    "yıllık izin ücreti ve aşağıda belirtilen tazminatların zamanaşımı süresi beş yıldır",
+    "Kıdem tazminatı",
+    "İş sözleşmesinin bildirim şartına uyulmaksızın feshinden kaynaklanan tazminat"
+   ]
+  },
+  {
+   "iddia": "Poliçeyi kabul edene karşı vadeden itibaren üç yıl",
+   "kanun": "TTK",
+   "madde": "749",
+   "alinti": [
+    "Poliçeyi kabul edene karşı ileri sürülecek poliçeden doğan istemler, vadenin geldiği tarihten itibaren üç yıl geçmekle zamanaşımına uğrar"
+   ]
+  },
+  {
+   "iddia": "Poliçenin zamanaşımı hükümleri bonoya da uygulanır",
+   "kanun": "TTK",
+   "madde": "778",
+   "alinti": [
+    "Zamanaşımına dair 749 ilâ 751",
+    "maddeler hükümleri bonolar hakkında da geçerlidir"
+   ]
+  },
+  {
+   "iddia": "Bonoyu düzenleyen, poliçeyi kabul eden gibi sorumludur",
+   "kanun": "TTK",
+   "madde": "779",
+   "alinti": [
+    "Bir bonoyu düzenleyen kişi, tıpkı bir poliçeyi kabul eden gibi sorumludur"
+   ]
+  },
+  {
+   "iddia": "Çekte ibraz süresinin bitiminden itibaren üç yıl",
+   "kanun": "TTK",
+   "madde": "814",
+   "alinti": [
+    "ibraz süresinin bitiminden itibaren üç yıl geçmekle zamanaşımına uğrar"
+   ]
+  },
+  {
+   "iddia": "Kamu alacağında beş yıl",
+   "kanun": "6183 s. K.",
+   "madde": "102",
+   "alinti": [
+    "vadesinin rasladığı takvim yılını takip eden takvim yılı başından itibaren 5 yıl içinde tahsil edilmezse zamanaşımına uğrar"
+   ]
+  },
+  {
+   "iddia": "İlama dayalı takip son işlemden itibaren on yılda zamanaşımına uğrar",
+   "kanun": "İİK",
+   "madde": "39",
+   "alinti": [
+    "İlama müstenit takip, son muamele üzerinden on sene geçmekle zamanaşımına uğrar"
+   ]
+  },
+  {
+   "iddia": "Zamanaşımının kesilmesi",
+   "kanun": "TBK",
+   "madde": "154",
+   "alinti": [
+    "Borçlu borcu ikrar etmişse, özellikle faiz ödemiş veya kısmen ifada bulunmuşsa ya da rehin vermiş veya kefil göstermişse",
+    "icra takibinde bulunmuşsa"
+   ]
+  },
+  {
+   "iddia": "Kesilince yeni süre; senetle ikrar veya mahkeme kararında on yıl",
+   "kanun": "TBK",
+   "madde": "156",
+   "alinti": [
+    "Zamanaşımının kesilmesiyle, yeni bir süre işlemeye başlar",
+    "Borç bir senetle ikrar edilmiş veya bir mahkeme ya da hakem kararına bağlanmış ise, yeni süre her zaman on yıldır"
+   ]
+  },
+  {
+   "iddia": "İcra takibinde her işlemden sonra süre yeniden başlar",
+   "kanun": "TBK",
+   "madde": "157",
+   "alinti": [
+    "Zamanaşımı, icra takibiyle kesilmişse, alacağın takibine ilişkin her işlemden sonra yeniden işlemeye başlar"
+   ]
+  },
+  {
+   "iddia": "Zamanaşımının durması",
+   "kanun": "TBK",
+   "madde": "153",
+   "alinti": [
+    "Evlilik devam ettiği sürece, eşlerin diğerinden olan alacakları için",
+    "Velayet süresince, çocukların ana ve babalarından olan alacakları için",
+    "işlemeye başlar veya durmadan önce başlamış olan işlemesini sürdürür"
+   ]
+  },
+  {
+   "iddia": "Hâkim zamanaşımını kendiliğinden dikkate alamaz",
+   "kanun": "TBK",
+   "madde": "161",
+   "alinti": [
+    "Zamanaşımı ileri sürülmedikçe, hâkim bunu kendiliğinden göz önüne alamaz"
+   ]
+  },
+  {
+   "iddia": "Tebliğden itibaren yedi gün içinde icra dairesine dilekçeyle veya sözlü itiraz; kısmi itirazda miktar, imza inkârında açık beyan",
+   "kanun": "İİK",
+   "madde": "62",
+   "alinti": [
+    "ödeme emrinin tebliği tarihinden itibaren yedi gün içinde dilekçe ile veya sözlü olarak icra dairesine bildirmeye mecburdur",
+    "başka bir icra dairesine yapıldığı takdirde bu daire gereken masrafı itirazla birlikte alarak itirazı derhal yetkili icra dairesine gönderir",
+    "borçluya ait yurt içinde bir adresi itirazla birlikte bildirmek zorundadır",
+    "Borcun bir kısmına itiraz eden borçlunun o kısman cihet ve miktarını açıkca göstermesi lazımdır. Aksi takdirde itiraz edilmemiş sayılır",
+    "bunu itirazında ayrıca ve açıkça beyan etmelidir. Aksi takdirde icra takibi yönünden senetteki imzayı kabul etmiş sayılır",
+    "Borçluya, itiraz eylediğine dair bedava ve pulsuz bir belge verilir"
+   ]
+  },
+  {
+   "iddia": "Kambiyo takibinde on günde ödeme, beş günde icra mahkemesine itiraz veya şikâyet",
+   "kanun": "İİK",
+   "madde": "168",
+   "alinti": [
+    "Borcun ve takip masraflarının on gün içinde ödeme emrinde yazılı olan icra dairesine ait banka hesabına ödenmesi ihtarı",
+    "senet kambiyo senedi vasfını haiz değilse, beş gün içinde icra mahkemesine şikayet etmesi lüzumu",
+    "bunu beş gün içinde açıkça bir dilekçe ile icra mahkemesine bildirmesi",
+    "sebepleri ile birlikte beş gün içinde icra mahkemesine bir dilekçe ile bildirerek"
+   ]
+  },
+  {
+   "iddia": "Kesinleşmeden sonra ödeme veya süre verildiğini noter onaylı ya da imzası kabul edilmiş belgeyle ispat; zamanaşımı",
+   "kanun": "İİK",
+   "madde": "71",
+   "alinti": [
+    "borcun ve ferilerinin itfa edildiğini yahut alacaklının kendisine bir mühlet verdiğini noterden tasdikli veya imzası ikrar edilmiş bir belge ile ispat ederse, takibin iptal veya talikini her zaman icra mahkemesinden istiyebilir",
+    "takibin kesinleşmesinden sonraki devrede borcun zamanaşımına uğradığını ileri sürecek olursa, 33 a. Maddesi hükmü kıyasen uygulanır"
+   ]
+  },
+  {
+   "iddia": "Zamanaşımına uğramış borcun ödenmesi geri istenemez",
+   "kanun": "TBK",
+   "madde": "78",
+   "alinti": [
+    "Zamanaşımına uğramış bir borcun ifasından"
+   ]
+  },
+  {
+   "iddia": "Süreler sözleşmeyle değiştirilemez",
+   "kanun": "TBK",
+   "madde": "148",
+   "alinti": [
+    "Bu ayırımda belirlenen zamanaşımı süreleri, sözleşmeyle değiştirilemez"
+   ]
+  },
+  {
+   "iddia": "Zamanaşımından önceden feragat edilemez",
+   "kanun": "TBK",
+   "madde": "160",
+   "alinti": [
+    "Zamanaşımından önceden feragat edilemez"
+   ]
+  },
+  {
+   "iddia": "Asıl alacakla birlikte faiz de zamanaşımına uğrar",
+   "kanun": "TBK",
+   "madde": "152",
+   "alinti": [
+    "Asıl alacak zamanaşımına uğrayınca, ona bağlı faiz ve diğer alacaklar da zamanaşımına uğramış olur"
+   ]
+  }
+ ],
+ "kararlar": []
+}
