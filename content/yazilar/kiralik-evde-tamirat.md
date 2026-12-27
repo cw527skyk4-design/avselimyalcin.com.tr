@@ -19,7 +19,7 @@ Kiracı, evin olağan kullanımı için gerekli temizlik ve bakım giderlerini �
 
 | Durum | Kural olarak kim öder? |
 |---|---|
-| Olağan kullanımın gerektirdiği temizlik ve küçük bakım | Kiracı |
+| Olağan kullanımın gerektirdiği temizlik ve bakım | Kiracı |
 | Evi kullanıma elverişli tutmak için gereken onarım | Ev sahibi |
 | Sözleşmeye uygun kullanımdan doğan eskime | Kiracı sorumlu değildir |
 | Sözleşmeye aykırı kullanımdan doğan zarar | Kiracı |
@@ -52,4 +52,4 @@ Evet. Kiracı, ayıpların giderilmesine ve zararların önlenmesine yönelik ç
 
 ## Kiracı evi yenilerse masrafını alabilir mi?
 
-Yenilik ve değişiklik, onarımdan farklıdır. Kiracı bunları ancak ev sahibinin yazılı rızasıyla yapabilir. Aksine yazılı bir anlaşma yoksa, evin değerinde bu nedenle oluşan artışın karşılığını isteyemez. Ev sahibi de yazılı olarak kararlaştırılmadıkça evin eski durumuna getirilmesini isteyemez (TBK m. 321).
+Yenilik ve değişiklik, onarımdan farklıdır. Kiracı bunları ancak ev sahibinin yazılı rızasıyla yapabilir. Aksine yazılı bir anlaşma yoksa, evin değerinde bu nedenle oluşan artışın karşılığını isteyemez. Yeniliğe rıza gösteren ev sahibi de yazılı olarak kararlaştırılmadıkça evin eski durumuna getirilmesini isteyemez (TBK m. 321).

@@ -19,7 +19,7 @@ Bu ayrım on yıllık süre bakımından önemlidir. Belirsiz süreli sözleşme
 
 ## Yazılı sözleşme ispat bakımından ne sağlar?
 
-Kanunda yazan tutarı aşan hukuki işlemlerin senetle (yazılı belgeyle) ispatlanması gerekir. Bu durumda tanık, ancak karşı tarafın açık onayıyla dinlenebilir (HMK m. 200). Söz konusu sınır her yıl yeniden belirlenir (HMK ek m. 1).
+Kanunda yazan tutarı aşan hukuki işlemlerin kural olarak senetle (yazılı belgeyle) ispatlanması gerekir. Bu durumda karşı taraf açıkça onay verirse tanık dinlenebilir (HMK m. 200). Karşı taraftan gelen ve işlemi muhtemel gösteren bir belge (delil başlangıcı) varsa da tanık dinlenebilir (HMK m. 202). Altsoy, üstsoy, kardeşler ve eşler arasındaki işlemler gibi kanunda sayılan hâllerde de tanık dinlenmesi mümkündür (HMK m. 203). Parasal sınır her yıl yeniden belirlenir (HMK ek m. 1).
 
 Kira bedeli, başlangıç tarihi, süre ve artış konusunda anlaşmazlık çıktığında yazılı sözleşme, tarafların neyi kararlaştırdığını gösterir.
 
@@ -43,7 +43,7 @@ Sözleşmenin kendisi sözlü olabilir, ancak kanun bazı işlemler için yazıl
 | Kira ilişkisinin başkasına devri için rıza | (TBK m. 323) |
 | Kiracıya kefil olunması | (TBK m. 583) |
 
-Kefalette yalnızca yazılı belge yetmez. Kefilin sorumlu olacağı en yüksek tutar ve kefalet tarihi de belirtilmeli, kefil bunları kendi el yazısıyla yazmalıdır. Müteselsil kefalet varsa bu da el yazısıyla belirtilir (TBK m. 583). Müteselsil kefil, borçtan borçluyla birlikte sorumlu olmayı üstlenen kişidir.
+Kefalette yalnızca yazılı belge yetmez. Kefilin sorumlu olacağı en yüksek tutar ve kefalet tarihi de belirtilmeli, kefil bunları kendi el yazısıyla yazmalıdır. Müteselsil kefalet varsa bu da el yazısıyla belirtilir (TBK m. 583). Müteselsil kefil, borçtan borçluyla birlikte sorumlu olmayı üstlenen kişidir. Kefil evliyse kural olarak eşinin yazılı rızası da gerekir; bu rıza en geç sözleşme kurulurken verilmelidir (TBK m. 584).
 
 ## Kiracının sonradan yazılı sözleşme imzalaması zorunlu mu?
 

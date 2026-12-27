@@ -14,11 +14,12 @@ Hayır. Günlük dilde "aidat" denen ödeme, farklı giderlerden oluşabilir. Bu
 | Gider | Kural olarak kime ait? |
 |---|---|
 | Isıtma, aydınlatma ve su gibi kullanma giderleri | Kiracı (TBK m. 341) |
+| Evin kullanımıyla ilgili olup ev sahibinin veya üçüncü kişinin yaptığı yan giderler | Genel kural olarak ev sahibi (TBK m. 303) |
 | Evin olağan kullanımı için gerekli temizlik ve bakım | Kiracı (TBK m. 317) |
 | Zorunlu sigorta, vergi ve benzeri yükümlülükler | Ev sahibi (TBK m. 302) |
 | Evi kullanıma elverişli tutmak için gereken onarım | Ev sahibi (TBK m. 301) |
 
-Kullanma giderleri ile sigorta ve vergi konusunda sözleşmeyle farklı bir düzenleme yapılabilir (TBK m. 302, 341). Ev sahibinin evi kullanıma elverişli tutma borcu ise konut ve çatılı işyeri kiralarında kiracı aleyhine değiştirilemez (TBK m. 301).
+Yan giderlere ilişkin genel kural ev sahibini, konut ve çatılı işyeri kiralarındaki özel kural ise ısıtma, aydınlatma ve su gibi kullanma giderlerinde kiracıyı sorumlu tutar (TBK m. 303, 341). Kullanma giderleri ile sigorta ve vergi konusunda sözleşmeyle farklı bir düzenleme yapılabilir (TBK m. 302, 341). Ev sahibinin evi kullanıma elverişli tutma borcu ise konut ve çatılı işyeri kiralarında kiracı aleyhine değiştirilemez (TBK m. 301).
 
 Bu nedenle önce kira sözleşmesinde aidata ilişkin ne yazdığına bakılır.
 

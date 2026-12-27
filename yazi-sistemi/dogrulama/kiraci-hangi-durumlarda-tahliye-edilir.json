@@ -100,7 +100,64 @@
     "dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır",
     "Kiralanan taşınmazların 2004 sayılı Kanuna göre ilamsız icra yoluyla tahliyesine ilişkin hükümler hariç olmak üzere, kira ilişkisinden kaynaklanan uyuşmazlıklar"
    ]
+  },
+  {
+   "iddia": "Özenle kullanma borcuna aykırılıkta otuz günlük yazılı ihtar; ağır hâllerde hemen fesih",
+   "kanun": "TBK",
+   "madde": "316",
+   "alinti": [
+    "en az otuz gün süre vererek, aykırılığın giderilmesi, aksi takdirde sözleşmeyi feshedeceği konusunda yazılı bir ihtarda bulunur",
+    "kiraya veren, yazılı bir bildirimle sözleşmeyi hemen feshedebilir"
+   ]
+  },
+  {
+   "iddia": "Geçici kullanıma özgülenmiş taşınmazların altı ay ve daha kısa kiralanması kapsam dışı",
+   "kanun": "TBK",
+   "madde": "339",
+   "alinti": [
+    "niteliği gereği geçici kullanıma özgülenmiş taşınmazların altı ay ve daha kısa süreyle kiralanmalarında uygulanmaz"
+   ]
+  },
+  {
+   "iddia": "İki haklı ihtarda ihtar dönemi ve dava süresi",
+   "kanun": "TBK",
+   "madde": "352",
+   "alinti": [
+    "bir yıldan kısa süreli kira sözleşmelerinde kira süresi içinde; bir yıl ve daha uzun süreli kira sözleşmelerinde ise bir kira yılı veya bir kira yılını aşan süre içinde kira bedelini ödemediği için",
+    "kira süresinin ve bir yıldan uzun süreli kiralarda ihtarların yapıldığı kira yılının bitiminden başlayarak bir ay içinde"
+   ]
+  },
+  {
+   "iddia": "Belirsiz süreli sözleşmede ihtiyaç davasının başlangıcı",
+   "kanun": "TBK",
+   "madde": "350",
+   "alinti": [
+    "belirsiz süreli sözleşmelerde kiraya ilişkin genel hükümlere göre fesih dönemine ve fesih bildirimi için öngörülen sürelere uyularak belirlenecek tarihten başlayarak"
+   ]
+  },
+  {
+   "iddia": "Belirsiz süreli sözleşmede on yıl sonra fesih",
+   "kanun": "TBK",
+   "madde": "347",
+   "alinti": [
+    "kiraya veren ise kiranın başlangıcından on yıl geçtikten sonra, genel hükümlere göre fesih bildirimiyle"
+   ]
+  },
+  {
+   "iddia": "Yeniden inşa ve imarda kiralama yasağı ve öncelik hakkı",
+   "kanun": "TBK",
+   "madde": "355",
+   "alinti": [
+    "eski hâli ile, haklı sebep olmaksızın üç yıl geçmedikçe başkasına kiralanamaz",
+    "yeni durumu ve yeni kira bedeli ile kiralama konusunda öncelik hakkı vardır",
+    "yazılı bildirimi izleyen bir ay içinde kullanılması gerekir"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-kira",
+  "tarih": "2026-12-27",
+  "ozet": "9ea91350fc9ca7787deb98f3c786a83fff8fb5549b0e55f5363a5876cb95f3b5"
+ }
 }

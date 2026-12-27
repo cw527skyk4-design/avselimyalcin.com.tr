@@ -98,7 +98,21 @@
     "haklı sebep olmaksızın, kiralananı üç yıl geçmedikçe eski kiracısından başkasına kiralayamaz",
     "son kira yılında ödenmiş olan bir yıllık kira bedelinden az olmamak üzere tazminat ödemekle yükümlüdür"
    ]
+  },
+  {
+   "iddia": "Belirsiz süreli sözleşmede dönem ve süreye uyma; hesap başlangıcı",
+   "kanun": "TBK",
+   "madde": "328",
+   "alinti": [
+    "daha uzun bir fesih bildirim süresi veya başka bir fesih dönemi kararlaştırılmış olmadıkça",
+    "Fesih dönemlerinin hesabında, kira sözleşmesinin başlangıç tarihi esas alınır"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-kira",
+  "tarih": "2026-12-27",
+  "ozet": "32ef301791103fc1bf5a55355330820bb035e2125869e440eaa2aa5505e8514d"
+ }
 }

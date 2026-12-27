@@ -110,7 +110,29 @@
     "dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır",
     "Kiralanan taşınmazların 2004 sayılı Kanuna göre ilamsız icra yoluyla tahliyesine ilişkin hükümler hariç olmak üzere, kira ilişkisinden kaynaklanan uyuşmazlıklar"
    ]
+  },
+  {
+   "iddia": "Belirsiz süreli sözleşmede dönem ve süreye uyma; hesap başlangıcı",
+   "kanun": "TBK",
+   "madde": "328",
+   "alinti": [
+    "daha uzun bir fesih bildirim süresi veya başka bir fesih dönemi kararlaştırılmış olmadıkça",
+    "Fesih dönemlerinin hesabında, kira sözleşmesinin başlangıç tarihi esas alınır"
+   ]
+  },
+  {
+   "iddia": "Kurtulunan giderler indirilir",
+   "kanun": "TBK",
+   "madde": "324",
+   "alinti": [
+    "kiraya verenin yapmaktan kurtulduğu giderler kira bedelinden indirilir"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-kira",
+  "tarih": "2026-12-27",
+  "ozet": "03a315db83d175c83c689c714c4874cfc3f139fa4b6fca1eedb6040d43867527"
+ }
 }

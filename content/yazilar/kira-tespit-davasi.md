@@ -31,7 +31,7 @@ Dava açmak için beş yılın dolması şart değildir; dava her zaman açılab
 
 **İlk beş yıl içinde.** Taraflar artış konusunda anlaşmışsa bu anlaşma, tüketici fiyat endeksinin (TÜFE) on iki aylık ortalamalara göre değişim oranını aşmadığı ölçüde geçerlidir. Anlaşma yoksa kirayı hâkim, aynı sınırı aşmadan, evin durumuna bakarak hakkaniyete göre belirler (TBK m. 344).
 
-**Beş yıldan sonra.** Beş yıldan uzun süreli veya beş yıldan sonra yenilenen sözleşmelerde hâkim, artış konusunda anlaşma olup olmadığına bakmaz. TÜFE'nin on iki aylık ortalamalara göre değişim oranını, evin durumunu ve emsal kira bedellerini birlikte göz önünde tutar. Aynı yol sonraki her beş yılın sonunda da açıktır (TBK m. 344).
+**Beş yıldan sonra.** Beş yıldan uzun süreli veya beş yıldan sonra yenilenen sözleşmelerde hâkim, artış konusunda anlaşma olup olmadığına bakmaz. TÜFE'nin on iki aylık ortalamalara göre değişim oranını, evin durumunu ve emsal kira bedellerini birlikte göz önünde tutarak hakkaniyete uygun bir bedel belirler. Aynı yol sonraki her beş yılın sonunda da açıktır (TBK m. 344).
 
 | | İlk beş yıl | Beş yıldan sonra |
 |---|---|---|
@@ -49,4 +49,4 @@ Türk parasının kıymetini korumaya ilişkin kurallar saklı kalmak üzere, be
 
 ## Dava nerede açılır, önce ne gerekir?
 
-Görevli mahkeme sulh hukuk mahkemesidir (HMK m. 4). Kira ilişkisinden kaynaklanan bu uyuşmazlıkta dava açmadan önce arabulucuya başvurmak zorunludur (HUAK m. 18/B). Taraflar arabuluculukta anlaşırsa kira, dava açılmadan belirlenmiş olur.
+Görevli mahkeme sulh hukuk mahkemesidir (HMK m. 4). Kira ilişkisinden kaynaklanan bu uyuşmazlıkta dava açmadan önce arabulucuya başvurmak zorunludur (HUAK m. 18/B).

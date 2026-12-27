@@ -98,7 +98,21 @@
     "on yıllık uzama süresi sonunda kiraya veren, bu süreyi izleyen her uzama yılının bitiminden en az üç ay önce bildirimde bulunmak koşuluyla, herhangi bir sebep göstermeksizin sözleşmeye son verebilir",
     "kiracı her zaman, kiraya veren ise kiranın başlangıcından on yıl geçtikten sonra, genel hükümlere göre fesih bildirimiyle"
    ]
+  },
+  {
+   "iddia": "İtiraz edilmez veya kaldırılırsa zorla tahliye",
+   "kanun": "İİK",
+   "madde": "273",
+   "alinti": [
+    "Müddeti içinde itiraz olunmaz veya itiraz kaldırılırsa kiralanan taşınmaz müddetin hitamında zorla tahliye",
+    "tahliye emrindeki müddetin geçmesi lazımdır"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-kira",
+  "tarih": "2026-12-27",
+  "ozet": "379924b16a5e1d7d1cefb992528a1c1acfa2755e330f44edac16a69cb877de1c"
+ }
 }

@@ -5,7 +5,7 @@ kategori: Kira
 kontrol: 2026-12-27
 ---
 
-Kira ödenmezse ev sahibinin üç yolu vardır: kiracıya yazılı süre verip bu sürenin sonunda sözleşmeyi feshetmek, tahliye istemli icra takibi yapmak veya iki haklı ihtara dayanarak dava açmak (TBK m. 315, 352; İİK m. 269). Bir ayın kirasının gecikmesi, kiracının o gün evden çıkarılabileceği anlamına gelmez.
+Kira ödenmediği için kiracının çıkarılmasını isteyen ev sahibinin üç yolu vardır: kiracıya yazılı süre verip bu sürenin sonunda sözleşmeyi feshetmek, tahliye istemli icra takibi yapmak veya iki haklı ihtara dayanarak dava açmak (TBK m. 315, 352; İİK m. 269). Bir ayın kirasının gecikmesi, kiracının o gün evden çıkarılabileceği anlamına gelmez.
 
 ## Kira ne zaman gecikmiş sayılır?
 
@@ -25,9 +25,13 @@ Ev sahibi, takip talebinde isterse kiracıya gönderilen ödeme emri aynı zaman
 
 **Kiracı itiraz etmez ve ödemezse.** İhtar süresinin bitiminden sonraki altı ay içinde ev sahibinin talebi üzerine icra mahkemesi tahliyeye karar verir (İİK m. 269/a).
 
-**Kiracı itiraz ederse.** İtiraz süresi, ödeme emrinin tebliğinden itibaren yedi gündür ve itiraz takibi durdurur. Kiracı itirazında kira sözleşmesini ve varsa sözleşmedeki imzasını açıkça reddetmezse sözleşmeyi kabul etmiş sayılır (İİK m. 269).
+**Kiracı itiraz ederse.** İtiraz süresi, ödeme emrinin tebliğinden itibaren yedi gündür ve itiraz takibi durdurur. Kiracı itirazında kira sözleşmesini ve varsa sözleşmedeki imzasını açık ve kesin olarak reddetmezse sözleşmeyi kabul etmiş sayılır. Ev sahibi, itirazın kendisine tebliğinden itibaren altı ay içinde itirazın kaldırılmasını istemezse aynı alacak için bir daha ilamsız icra (mahkeme kararı olmadan yürütülen takip) yapamaz (İİK m. 269).
 
-**Kiracı "ödedim" derse.** Bu itirazın noterde düzenlenmiş veya imzası onaylanmış, ev sahibince kabul edilmiş ya da resmî makamlarca usulüne göre verilmiş bir belgeyle ispatlanması gerekir. İcra mahkemesinin tahliye kararının yerine getirilmesi için kesinleşmesi beklenmez; ancak kararın kiracıya bildirilmesinden itibaren on gün geçmelidir (İİK m. 269/c).
+**Kiracı sözleşmeyi reddederse.** Ev sahibi, ancak noterde düzenlenmiş veya imzası noterce onaylanmış bir sözleşmeye dayanıyorsa icra mahkemesinden itirazın kaldırılmasını ve tahliyeyi isteyebilir. Böyle bir belge yoksa genel hükümlere göre dava açması gerekir (İİK m. 269/b).
+
+**Kiracı "ödedim" derse.** Bu itirazın noterde düzenlenmiş veya imzası onaylanmış, ev sahibince kabul edilmiş ya da resmî makamlarca usulüne göre verilmiş bir belgeyle ispatlanması gerekir (İİK m. 269/c).
+
+İcra mahkemesinin tahliye kararının yerine getirilmesi için kesinleşmesi beklenmez; ancak kararın kiracıya bildirilmesinden itibaren on gün geçmelidir (İİK m. 269/c).
 
 ## İki haklı ihtar nedir?
 

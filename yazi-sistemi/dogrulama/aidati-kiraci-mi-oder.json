@@ -81,7 +81,20 @@
    "alinti": [
     "sayılı Kat Mülkiyeti Kanunundan kaynaklanan uyuşmazlıklar"
    ]
+  },
+  {
+   "iddia": "Yan giderlere genel kural olarak kiraya veren katlanır",
+   "kanun": "TBK",
+   "madde": "303",
+   "alinti": [
+    "kiralananın kullanımıyla ilgili olmak üzere, kendisi veya üçüncü kişi tarafından yapılan yan giderlere katlanmakla yükümlüdür"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-kira",
+  "tarih": "2026-12-27",
+  "ozet": "d91c8223703607e8f3dd420b256e1059f5c6d6807a723925c92f675cd595087b"
+ }
 }

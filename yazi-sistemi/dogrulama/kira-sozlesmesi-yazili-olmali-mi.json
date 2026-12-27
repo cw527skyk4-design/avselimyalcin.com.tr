@@ -165,7 +165,38 @@
    "alinti": [
     "kira bedelinin belirlenmesi dışında, kiracı aleyhine değişiklik yapılamaz"
    ]
+  },
+  {
+   "iddia": "Delil başlangıcı varsa tanık",
+   "kanun": "HMK",
+   "madde": "202",
+   "alinti": [
+    "delil başlangıcı bulunursa tanık dinlenebilir",
+    "söz konusu hukuki işlemi muhtemel gösteren ve kendisine karşı ileri sürülen kimse veya temsilcisi tarafından verilmiş veya gönderilmiş belgedir"
+   ]
+  },
+  {
+   "iddia": "Senetle ispatın istisnaları",
+   "kanun": "HMK",
+   "madde": "203",
+   "alinti": [
+    "Altsoy ve üstsoy, kardeşler, eşler, kayınbaba, kaynana ile gelin ve damat arasındaki işlemler"
+   ]
+  },
+  {
+   "iddia": "Kefalette eşin yazılı rızası",
+   "kanun": "TBK",
+   "madde": "584",
+   "alinti": [
+    "ancak diğerinin yazılı rızasıyla kefil olabilir",
+    "sözleşmenin kurulmasından önce ya da en geç kurulması anında verilmiş olması şarttır"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-kira",
+  "tarih": "2026-12-27",
+  "ozet": "d182b37e422351ebb3ee534a1e06a4fc84548b198cf988629d960903ba9ca798"
+ }
 }

@@ -103,7 +103,29 @@
     "Aşağıdaki alacaklar için beş yıllık zamanaşımı uygulanır",
     "Kira bedelleri, anapara faizleri ve ücret gibi diğer dönemsel edimler"
    ]
+  },
+  {
+   "iddia": "Sözleşme inkâr edilirse noterlikçe düzenlenmiş veya imzası onaylı sözleşme aranır",
+   "kanun": "İİK",
+   "madde": "269/b",
+   "alinti": [
+    "noterlikçe re’sen tanzim veya imzası tastik edilmiş bir mukavelenameye istinat ediyorsa icra mahkemesinden",
+    "alacaklı umumi hükümler dairesinde dava açmaya mecbur kalırsa"
+   ]
+  },
+  {
+   "iddia": "İtirazın kaldırılması için altı ay",
+   "kanun": "İİK",
+   "madde": "269",
+   "alinti": [
+    "altı ay içinde itirazın kaldırılmasını istemiyen alacaklı, bir daha aynı alacaktan dolayı ilamsız icra yoliyle takip yapamaz"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-kira",
+  "tarih": "2026-12-27",
+  "ozet": "d893ba73bc34ac52ab05bf97ff6e0bb973ddd05bb72081faae5b9160d14e220e"
+ }
 }

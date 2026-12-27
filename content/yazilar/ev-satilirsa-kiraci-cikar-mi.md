@@ -15,7 +15,7 @@ Kanun "herhangi bir sebeple" el değiştirmeden söz eder. Bu nedenle ev bağı�
 
 Yeni malik mevcut sözleşmenin tarafı olduğu için sözleşmedeki kira bedeli, süre ve diğer koşullar devam eder (TBK m. 310). Kira bedelinin belirlenmesi dışında, sözleşmede kiracı aleyhine değişiklik yapılamaz (TBK m. 343).
 
-Kira artışında da olağan sınır geçerlidir. Yenilenen dönemdeki artış, tüketici fiyat endeksinin (TÜFE) on iki aylık ortalamalara göre değişim oranını aşamaz (TBK m. 344). Evin satılması bu sınırı kaldırmaz.
+Kira artışında da olağan sınır geçerlidir. Tarafların yenilenen dönem için kararlaştıracağı artış, tüketici fiyat endeksinin (TÜFE) on iki aylık ortalamalara göre değişim oranını aşamaz. Beş yıldan sonra ise kirayı hâkim, emsal kiraları da göz önünde tutarak belirleyebilir (TBK m. 344). Evin satılması bu kuralları değiştirmez.
 
 ## Yeni malik hangi durumda tahliye isteyebilir?
 
@@ -36,7 +36,7 @@ Taşınmaz mülkiyeti kural olarak tapuya tescille kazanılır. Bu yüzden satı
 
 ## Yeni malik sürenin bittiğini söyleyerek kiracıyı çıkarabilir mi?
 
-Hayır. Kiraya veren, yalnızca sözleşme süresinin bitmesine dayanarak sözleşmeyi sona erdiremez. Kiracı, süre bitmeden en az on beş gün önce çıkacağını bildirmezse belirli süreli sözleşme bir yıl uzar (TBK m. 347). Bu kural yeni malik için de geçerlidir.
+Hayır. Kiraya veren, yalnızca sözleşme süresinin bitmesine dayanarak sözleşmeyi sona erdiremez. Kiracı, süre bitmeden en az on beş gün önce çıkacağını bildirmezse belirli süreli sözleşme bir yıl uzar (TBK m. 347). Bu kural yeni malik için de geçerlidir. Sebep göstermeden son verme hakkı, ancak on yıllık uzama süresi dolduktan sonra, izleyen her uzama yılının bitiminden en az üç ay önce yapılacak bildirimle kullanılabilir (TBK m. 347).
 
 ## Satış sırasında eve bakmak isteyenlere izin vermek gerekir mi?
 

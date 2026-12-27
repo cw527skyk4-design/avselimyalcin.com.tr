@@ -73,7 +73,22 @@
     "dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır",
     "Kiralanan taşınmazların 2004 sayılı Kanuna göre ilamsız icra yoluyla tahliyesine ilişkin hükümler hariç olmak üzere, kira ilişkisinden kaynaklanan uyuşmazlıklar"
    ]
+  },
+  {
+   "iddia": "Yabancı para kirada aşırı ifa güçlüğü saklı; beş yıl sonrası; anlaşmaya bakılmaması",
+   "kanun": "TBK",
+   "madde": "344",
+   "alinti": [
+    "“Aşırı ifa güçlüğü” başlıklı 138 inci maddesi hükmü saklıdır",
+    "yabancı paranın değerindeki değişiklikler de göz önünde tutularak",
+    "bu konuda bir anlaşma yapılıp yapılmadığına bakılmaksızın"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-kira",
+  "tarih": "2026-12-27",
+  "ozet": "a2a0adb2a287f25d23e310a2e29705f03d2ffebb61ced61f547f34412bb8d358"
+ }
 }

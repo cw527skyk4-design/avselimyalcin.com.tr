@@ -30,7 +30,7 @@ Bildirim bu tarihe kadar yapılmazsa sözleşme bir yıl daha uzar. Ev sahibi ay
 
 Belirsiz süreli sözleşmede on yıl, kiranın başlangıcından itibaren sayılır. Bu süre geçtikten sonra ev sahibi, genel hükümlere göre fesih bildirimiyle sözleşmeyi sona erdirebilir (TBK m. 347).
 
-Genel hükümlere göre, farklı bir yerel âdet yoksa bildirim altı aylık kira döneminin sonu için ve üç ay önceden yapılır (TBK m. 329). Dönemlerin hesabında kiranın başlangıç tarihi esas alınır. Bildirim geç kalırsa bir sonraki dönem için geçerli olur (TBK m. 328).
+Genel hükümlere göre, farklı bir yerel âdet yoksa bildirim altı aylık kira döneminin sonu için ve üç ay önceden yapılır (TBK m. 329). Sözleşmede daha uzun bir bildirim süresi veya başka bir fesih dönemi kararlaştırılmışsa ona uyulur. Dönemlerin hesabında kiranın başlangıç tarihi esas alınır. Bildirim geç kalırsa bir sonraki dönem için geçerli olur (TBK m. 328).
 
 ## Bildirim nasıl yapılır?
 

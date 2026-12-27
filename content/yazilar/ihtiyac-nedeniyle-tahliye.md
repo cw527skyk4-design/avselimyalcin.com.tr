@@ -27,7 +27,7 @@ Maddede geçen ölçüt "kullanma zorunluluğu"dur (TBK m. 350). Evi daha yükse
 
 **Belirli süreli sözleşmede.** Dava, sürenin bitiminden başlayarak bir ay içinde açılır (TBK m. 350). Sözleşme bir yıl uzamışsa (TBK m. 347) uzayan sürenin sonuna bakılır. Örnek olarak kira süresi 31 Ağustos'ta doluyorsa dava eylül ayı içinde açılır.
 
-**Belirsiz süreli sözleşmede.** Önce genel kurallara göre bir fesih dönemi ve bildirim süresi hesaplanır; dava, bu şekilde bulunan tarihten başlayarak bir ay içinde açılır (TBK m. 350). Yerel âdet farklı değilse fesih dönemi altı ay, bildirim süresi üç aydır (TBK m. 329). Dönemlerin hesabında sözleşmenin başlangıç tarihi esas alınır (TBK m. 328).
+**Belirsiz süreli sözleşmede.** Önce genel kurallara göre bir fesih dönemi ve bildirim süresi hesaplanır; dava, bu şekilde bulunan tarihten başlayarak bir ay içinde açılır (TBK m. 350). Farklı bir yerel âdet yoksa fesih dönemi altı ay, bildirim süresi üç aydır (TBK m. 329). Sözleşmede daha uzun bir bildirim süresi veya başka bir fesih dönemi kararlaştırılmışsa ona uyulur. Dönemlerin hesabında sözleşmenin başlangıç tarihi esas alınır (TBK m. 328).
 
 ## Süre kaçırılırsa ne olur?
 

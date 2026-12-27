@@ -67,7 +67,20 @@
     "dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır",
     "Kiralanan taşınmazların 2004 sayılı Kanuna göre ilamsız icra yoluyla tahliyesine ilişkin hükümler hariç olmak üzere, kira ilişkisinden kaynaklanan uyuşmazlıklar"
    ]
+  },
+  {
+   "iddia": "Üçüncü kişi sayılmayanlar",
+   "kanun": "İİK",
+   "madde": "276",
+   "alinti": [
+    "ikinci dereceye kadar kan ve sıhri hısımları ve iş ortakları ile borçluya tebaan mecurda oturdukları anlaşılan diğer şahıslar"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-kira",
+  "tarih": "2026-12-27",
+  "ozet": "8943449b89764da68525452ef27a4941dd9df02a4d48b519d34b54991e71dbbe"
+ }
 }

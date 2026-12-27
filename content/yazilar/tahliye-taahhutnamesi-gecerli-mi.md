@@ -9,7 +9,7 @@ Tahliye taahhütnamesi, kiracının evi belli bir tarihte boşaltacağını yaz�
 
 ## Taahhüt ne zaman verilmiş olmalı?
 
-Kanun, kiracının bu yükümlülüğü "kiralananın teslim edilmesinden sonra" üstlenmesini arar (TBK m. 352). Ev teslim edilmeden, örneğin kira sözleşmesi imzalanırken verilen taahhüt bu koşulu karşılamaz.
+Kanun, kiracının bu yükümlülüğü "kiralananın teslim edilmesinden sonra" üstlenmesini arar (TBK m. 352). Ev henüz teslim edilmemişken, örneğin ilk kira sözleşmesi imzalanırken verilen taahhüt bu koşulu karşılamaz.
 
 Bu nedenle belgede iki tarih önemlidir: taahhüdün verildiği tarih ve evin boşaltılacağı tarih. Birincisi taahhüdün teslimden sonra verilip verilmediğini, ikincisi ev sahibinin başvuru süresinin ne zaman başladığını gösterir.
 
@@ -29,9 +29,9 @@ Ev sahibi, dava açacağını en geç bu süre içinde kiracıya yazılı olarak
 
 ## İcra yolu nasıl işler?
 
-İcra dairesi kiracıya bir tahliye emri gönderir ve evin on beş gün içinde boşaltılmasını ister (İİK m. 272). Kiracı, emrin tebliğinden itibaren yedi gün içinde dilekçeyle veya sözlü olarak icra dairesine itiraz edebilir. İtiraz, takibi durdurur (İİK m. 274).
+İcra dairesi kiracıya bir tahliye emri gönderir ve evin on beş gün içinde boşaltılmasını ister (İİK m. 272). Kiracı, emrin tebliğinden itibaren yedi gün içinde dilekçeyle veya sözlü olarak icra dairesine itiraz edebilir. İtiraz, takibi durdurur (İİK m. 274). Süresinde itiraz edilmez veya itiraz kaldırılırsa ev, emirdeki süre geçtikten sonra zorla boşaltılır (İİK m. 273).
 
-Bu durumda ev sahibi, icra mahkemesinden itirazın kaldırılmasını isteyebilir. İcra mahkemesinde sonuç alınması belgenin niteliğine bağlıdır. Dayanılan belge noterde düzenlenmişse, tarihi ve imzası noterce onaylanmışsa ya da kiracı tarafından kabul edilmişse itirazın kaldırılması mümkündür. Kiracı, kiranın yenilendiğini veya uzatıldığını aynı güçte bir belgeyle gösterirse itiraz kaldırılmaz. Belge bu nitelikte değilse talep reddedilir; tarafların genel mahkemede dava açma hakkı saklıdır (İİK m. 275).
+İtiraz hâlinde ev sahibi, icra mahkemesinden itirazın kaldırılmasını isteyebilir. İcra mahkemesinde sonuç alınması belgenin niteliğine bağlıdır. Dayanılan belge noterde düzenlenmişse, tarihi ve imzası noterce onaylanmışsa ya da kiracı tarafından kabul edilmişse itirazın kaldırılması mümkündür. Kiracı, kiranın yenilendiğini veya uzatıldığını aynı güçte bir belgeyle gösterirse itiraz kaldırılmaz. Belge bu nitelikte değilse talep reddedilir; tarafların genel mahkemede dava açma hakkı saklıdır (İİK m. 275).
 
 ## Dava yolu nasıl işler?
 

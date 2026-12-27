@@ -34,17 +34,17 @@ Hayır. Devirde yeni kişi, sözleşmede kiracının yerine geçer. Bunun için 
 | İlk kiracının ev sahibine borçları | Devam eder | Konutta sona erer |
 | Kanun | (TBK m. 322) | (TBK m. 323) |
 
-İşyeri kiralarında devir için iki ek kural vardır. Ev sahibi konumundaki kiraya veren, haklı bir sebep olmadıkça rıza vermekten kaçınamaz. Devreden kiracı da sözleşmenin bitimine kadar ve en fazla iki yıl süreyle yeni kiracıyla birlikte sorumlu olur (TBK m. 323).
+İşyeri kiralarında devir için iki ek kural vardır. Kiraya veren, haklı bir sebep olmadıkça rıza vermekten kaçınamaz. Devreden kiracı da sözleşmenin bitimine kadar ve en fazla iki yıl süreyle yeni kiracıyla birlikte sorumlu olur (TBK m. 323).
 
 ## İzinsiz kiraya verilirse ne olur?
 
-Kiracı evi sözleşmeye uygun ve özenle kullanmakla yükümlüdür. Bu yükümlülüğe aykırılıkta ev sahibi, konut ve çatılı işyeri kirasında en az otuz gün süre vererek aykırılığın giderilmesini, aksi hâlde sözleşmeyi feshedeceğini yazılı olarak ihtar eder (TBK m. 316).
+Alt kirayı düzenleyen madde, izinsiz kiralama için ayrı bir yaptırım yazmaz (TBK m. 322). Genel kurala göre kiracı evi sözleşmeye uygun ve özenle kullanmakla yükümlüdür. İzinsiz kiralama bu yükümlülüğe aykırılık oluşturuyorsa ev sahibi, konut ve çatılı işyeri kirasında en az otuz gün süre vererek aykırılığın giderilmesini, aksi hâlde sözleşmeyi feshedeceğini yazılı olarak ihtar eder (TBK m. 316).
 
 Bazı ağır durumlarda süre verilmeden, yazılı bildirimle hemen fesih mümkündür. Kiracının eve kasten ağır zarar vermesi, süre vermenin yararsız olacağının anlaşılması veya davranışın ev sahibi ya da komşular için çekilmez olması bu durumlardandır (TBK m. 316).
 
 ## Tahliyede alt kiracının durumu nedir?
 
-İcra yoluyla tahliye sırasında evde kiracıdan başka biri bulunur ve oturmakta haklı olduğunu resmî bir belgeyle gösteremezse ev kural olarak hemen boşaltılır. Bu kişi, takipte sunulan sözleşmenin tarihinden önce de orada oturduğunu ileri sürer ve bu durum yerinde yapılan araştırmayla doğrulanırsa tahliye ertelenir, konu icra mahkemesine bildirilir (İİK m. 276).
+İcra yoluyla tahliye sırasında evde kiracıdan başka biri bulunur ve oturmakta haklı olduğunu resmî bir belgeyle gösteremezse ev kural olarak hemen boşaltılır. Bu kişi, takipte sunulan sözleşmenin tarihinden önce de orada oturduğunu ileri sürer ve bu durum yerinde yapılan araştırmayla doğrulanırsa tahliye ertelenir, konu icra mahkemesine bildirilir. Kiracının eşi, altsoyu, üstsoyu, ikinci dereceye kadar hısımları, iş ortakları ve evde kiracıya bağlı olarak oturduğu anlaşılan kişiler bu kuralda üçüncü kişi sayılmaz (İİK m. 276).
 
 ## Uyuşmazlık nerede çözülür?
 

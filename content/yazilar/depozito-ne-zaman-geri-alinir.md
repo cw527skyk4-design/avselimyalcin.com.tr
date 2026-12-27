@@ -15,7 +15,7 @@ Güvence, üç aylık kira bedelini aşamaz. Kiracının güvence verme borcu, s
 
 ## Para kime verilir?
 
-Kanunun öngördüğü yol, paranın ev sahibine elden verilmesi değildir. Kiracı parayı, ev sahibinin onayı olmadan çekilmemek üzere vadeli bir tasarruf hesabına yatırır. Güvence olarak kıymetli evrak (örneğin senet) verilecekse bu evrak bir bankaya depo edilir (TBK m. 342).
+Kanunun öngördüğü yol, paranın ev sahibine elden verilmesi değildir. Kiracı parayı, ev sahibinin onayı olmadan çekilmemek üzere vadeli bir tasarruf hesabına yatırır. Güvence olarak kıymetli evrak (örneğin bono) verilecekse bu evrak bir bankaya depo edilir (TBK m. 342).
 
 ## Banka depozitoyu hangi hâllerde geri verir?
 
@@ -25,7 +25,7 @@ Banka güvenceyi şu hâllerden birinde geri verebilir (TBK m. 342):
 - İcra takibi kesinleşmişse
 - Kesinleşmiş bir mahkeme kararı varsa
 
-Bunlardan ayrı olarak, yukarıda anlatılan üç aylık süre kuralı uygulanır. Süre, kira sözleşmesinin sona ermesiyle başlar. Ev sahibi bu süre içinde kira sözleşmesiyle ilgili bir dava açtığını ya da icra veya iflas yoluyla takibe giriştiğini bankaya yazılı olarak bildirmemişse banka, kiracı isteyince güvenceyi geri vermek zorundadır (TBK m. 342).
+Bunlardan ayrı olarak, yukarıda anlatılan üç aylık süre kuralı uygulanır. Süre, kira sözleşmesinin sona ermesiyle başlar. Ev sahibi bu süre içinde kiracıya karşı kira sözleşmesiyle ilgili bir dava açtığını ya da icra veya iflas yoluyla takibe giriştiğini bankaya yazılı olarak bildirmemişse banka, kiracı isteyince güvenceyi geri vermek zorundadır (TBK m. 342).
 
 ## Depozito elden verildiyse üç aylık süre uygulanır mı?
 
