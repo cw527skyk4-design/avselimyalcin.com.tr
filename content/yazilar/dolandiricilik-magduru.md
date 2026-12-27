@@ -11,10 +11,10 @@ Dolandırıcılığa uğrayan kişi Cumhuriyet başsavcılığına, polise veya 
 
 Hileli davranışlarla bir kişiyi aldatıp onun veya başkasının zararına yarar sağlamaktır. Cezası bir yıldan beş yıla kadar hapis ve adli para cezasıdır (TCK m. 157). Hile yoksa, örneğin yalnızca bir borç ödenmemişse, bu suçun tanımı gerçekleşmez.
 
-Bazı hâllerde ceza üç yıldan on yıla kadar hapse çıkar. Sık karşılaşılanlar şunlardır (TCK m. 158):
+Bazı hâllerde ceza üç yıldan on yıla kadar hapse çıkar. Bunlardan bazıları şunlardır (TCK m. 158):
 
 - Bilişim sistemlerinin, banka veya kredi kurumlarının araç olarak kullanılması
-- Kişinin kendisini kamu görevlisi ya da banka, sigorta veya kredi kurumu çalışanı olarak tanıtması
+- Kişinin kendisini kamu görevlisi ya da banka, sigorta veya kredi kurumu çalışanı olarak tanıtması ya da bu kurumlarla ilişkili olduğunu söylemesi
 - Basın ve yayın araçlarının sağladığı kolaylıktan yararlanılması
 - Dinî inanç ve duyguların istismar edilmesi
 
@@ -22,7 +22,7 @@ Bazı hâllerde ceza üç yıldan on yıla kadar hapse çıkar. Sık karşılaş
 
 ## Hesap nasıl dondurulur?
 
-Bilişim sistemi veya banka araç kılınarak ya da kendini görevli veya banka çalışanı gibi tanıtarak işlenen dolandırıcılıkta özel bir usul vardır. Makul şüphe varsa banka, ödeme kuruluşu veya kripto varlık hizmet sağlayıcısı, suçta kullanılan hesabı kırk sekiz saate kadar askıya alabilir ve durumu savcılığa bildirir (CMK m. 128/A).
+Bilişim sistemi veya banka araç kılınarak ya da kendini görevli veya banka çalışanı gibi tanıtarak işlenen dolandırıcılıkta özel bir usul vardır. Makul şüphe varsa banka, ödeme kuruluşu veya kripto varlık hizmet sağlayıcısı, suçta kullanılan hesabı kırk sekiz saate kadar askıya alabilir ve durumu savcılığa bildirir. Hesap, savcının yazılı emriyle de askıya alınabilir. Hesap sahibi, askının kaldırılması için savcılığa başvurabilir (CMK m. 128/A).
 
 Askı süresi içinde hesaptaki suça konu paraya hâkim kararıyla, gecikmesinde sakınca bulunan hâllerde savcının yazılı emriyle el konulabilir. Paranın mağdura ait olduğu anlaşılırsa soruşturma veya kovuşturma sırasında iade edilir (CMK m. 128/A).
 
@@ -30,7 +30,7 @@ Kanun askıya almayı kuruma bir yetki olarak verir; her başvuruda hesabın don
 
 ## Başvuruda ne anlatılır?
 
-Başvuru yazılı veya tutanağa geçirilmek üzere sözlü yapılabilir. Soyut ve genel nitelikteki başvuruda soruşturma yapılmasına yer olmadığına karar verilebilir (CMK m. 158). Bu nedenle olayın tarihi, gönderilen tutar, hesap bilgisi, telefon numarası, yazışma ve dekont gibi somut bilgiler önemlidir.
+Başvuru yazılı veya tutanağa geçirilmek üzere sözlü yapılabilir. Soyut ve genel nitelikteki başvuruda soruşturma yapılmasına yer olmadığına karar verilir (CMK m. 158). Bu nedenle olayın tarihi, gönderilen tutar, hesap bilgisi, telefon numarası, yazışma ve dekont gibi somut bilgiler önemlidir.
 
 Mağdur, soruşturmada delillerin toplanmasını ve soruşturmanın gizliliğini bozmamak koşuluyla belge örneği isteyebilir (CMK m. 234).
 
@@ -49,7 +49,7 @@ Bu durumlarda şikâyet süresi, fiilin ve failin öğrenildiği günden başlay
 
 Fail pişmanlık göstererek zararı tamamen giderirse cezası indirilir. Kovuşturma (dava aşaması) başlamadan önce indirim cezanın üçte ikisine kadar, başladıktan sonra ve hükümden önce yarısına kadardır. Zarar kısmen giderilmişse indirim için mağdurun rızası aranır (TCK m. 168).
 
-Dolandırıcılığın temel hâli uzlaştırma kapsamındadır; nitelikli hâlleri bu listede yer almaz (CMK m. 253).
+Dolandırıcılığın temel hâli ile şikâyete bağlı hâlleri uzlaştırma kapsamındadır; şikâyete bağlı olmayan nitelikli hâller kapsamda sayılmamıştır (CMK m. 253).
 
 ## Zarar ayrıca istenebilir mi?
 

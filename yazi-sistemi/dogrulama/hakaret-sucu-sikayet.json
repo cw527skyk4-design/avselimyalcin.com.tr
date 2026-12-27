@@ -128,7 +128,39 @@
     "öğrendiği tarihten başlayarak iki yılın ve her hâlde fiilin işlendiği tarihten başlayarak on yılın geçmesiyle zamanaşımına uğrar",
     "bu zamanaşımı uygulanır"
    ]
+  },
+  {
+   "iddia": "Alt sınırı bir yıl olan hâller",
+   "kanun": "TCK",
+   "madde": "125",
+   "alinti": [
+    "İşlenmesi halinde, cezanın alt sınırı bir yıldan az olamaz",
+    "Kişinin mensup bulunduğu dine göre kutsal sayılan değerlerden bahisle"
+   ]
+  },
+  {
+   "iddia": "Geçiş hükmü",
+   "kanun": "CMK",
+   "madde": "geçici 8",
+   "alinti": [
+    "uzlaşmanın sağlanmış olduğu dosyalar bakımından",
+    "değişiklikten önceki hükümlerine göre sonuçlandırılır"
+   ]
+  },
+  {
+   "iddia": "Taksit ve mahkeme aşaması",
+   "kanun": "TCK",
+   "madde": "75",
+   "alinti": [
+    "Taksitlerin süresinde ödenmemesi hâlinde önödeme hükümsüz kalır ve soruşturmaya devam edilir",
+    "önödeme işlemi yapılmadan dava açılması"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-diger",
+  "tarih": "2026-12-27",
+  "ozet": "5ae73344d5e6d5a0d424309f56a68d6c6efce81188e1e37fec09a1e77e46233e"
+ }
 }

@@ -175,7 +175,28 @@
     "mülkiyet tescilden önce kazanılır",
     "mülkiyetin tapu kütüğüne tescil edilmiş olmasına bağlıdır"
    ]
+  },
+  {
+   "iddia": "Üçüncü kişinin aldatması",
+   "kanun": "TBK",
+   "madde": "36",
+   "alinti": [
+    "karşı tarafın aldatmayı bilmesi veya bilecek durumda olması hâlinde, sözleşmeyle bağlı değildir"
+   ]
+  },
+  {
+   "iddia": "Birden fazla taşınmaz",
+   "kanun": "HMK",
+   "madde": "12",
+   "alinti": [
+    "birden fazla taşınmaza ilişkinse, taşınmazlardan birinin bulunduğu yerde, diğerleri hakkında da açılabilir"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-diger",
+  "tarih": "2026-12-27",
+  "ozet": "475ab04cbfab5f660091b185cd09b418cabd0fa68bada854df90508ecf384846"
+ }
 }

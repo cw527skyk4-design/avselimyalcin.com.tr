@@ -99,7 +99,29 @@
     "serbestçe tasarruf edebilecekleri iş veya işlemlerden doğan özel hukuk uyuşmazlıklarının",
     "aile içi şiddet iddiasını içeren uyuşmazlıklar arabuluculuğa elverişli değildir"
    ]
+  },
+  {
+   "iddia": "İki tarafın da katılmaması",
+   "kanun": "HUAK",
+   "madde": "18/A",
+   "alinti": [
+    "Her iki tarafın da ilk toplantıya katılmaması sebebiyle sona eren arabuluculuk faaliyeti üzerine açılacak davalarda tarafların yaptıkları yargılama giderleri kendi üzerlerinde bırakılır"
+   ]
+  },
+  {
+   "iddia": "İşçi alacağında itirazın iptali, menfi tespit, istirdat; iş kazası istisnası",
+   "kanun": "7036 s. K.",
+   "madde": "3",
+   "alinti": [
+    "Bu alacak ve tazminatla ilgili itirazın iptali, menfi tespit ve istirdat davaları hakkında birinci cümle hükmü uygulanır",
+    "bunlarla ilgili tespit, itiraz ve rücu davaları hakkında birinci fıkra hükmü uygulanmaz"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-diger",
+  "tarih": "2026-12-27",
+  "ozet": "a9c7c09c4efd6f361b5e4d1cdd61a016f504c9c0c73c0b2f9796c8a07c1285e1"
+ }
 }

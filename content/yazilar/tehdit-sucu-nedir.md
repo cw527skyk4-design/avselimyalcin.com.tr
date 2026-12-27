@@ -36,13 +36,13 @@ Kanundaki tanım, tehdidin hangi araçla yapıldığına göre ayrım yapmaz. Bu
 
 ## Tehdit ile şantaj arasındaki fark nedir?
 
-Şantajda amaç, kişiyi bir şeye zorlamak veya çıkar sağlamaktır. Hakkı ya da yükümlülüğü olan bir şeyi yapacağını veya yapmayacağını söyleyerek kişiyi kanuna aykırı ya da yükümlü olmadığı bir davranışa zorlamak şantajdır. Yarar sağlamak amacıyla, kişinin şeref veya saygınlığına zarar verecek bir hususu açıklama tehdidi de böyledir (TCK m. 107).
+Şantajda amaç, kişiyi bir şeye zorlamak veya çıkar sağlamaktır. Hakkı ya da yükümlülüğü olan bir şeyi yapacağını veya yapmayacağını söyleyerek kişiyi kanuna aykırı ya da yükümlü olmadığı bir davranışa ya da haksız çıkar sağlamaya zorlamak şantajdır. Yarar sağlamak amacıyla, kişinin şeref veya saygınlığına zarar verecek bir hususu açıklama tehdidi de böyledir (TCK m. 107).
 
 Şantajın cezası bir yıldan üç yıla kadar hapis ve adli para cezasıdır. Maddede şikâyet şartı yer almaz (TCK m. 107).
 
 ## Şikâyet süresi ve başvuru yeri nedir?
 
-Şikâyete bağlı tehditte süre, fiilin ve failin öğrenildiği günden başlayarak altı aydır (TCK m. 73). Şikâyete bağlı olmayan hâllerde bu altı aylık süre uygulanmaz; ancak dava zamanaşımı işler. Bu süre kural olarak temel hâlde sekiz yıl, ağır hâllerde on beş yıldır (TCK m. 66).
+Şikâyete bağlı tehditte süre, fiilin ve failin öğrenildiği günden başlayarak altı aydır (TCK m. 73). Şikâyete bağlı olmayan hâllerde bu altı aylık süre uygulanmaz; ancak dava zamanaşımı işler. Bu süre kural olarak temel hâlde sekiz yıl, ağır hâllerde on beş yıldır; fiili işlediği sırada on sekiz yaşını doldurmamış kişiler için daha kısadır (TCK m. 66).
 
 Başvuru, Cumhuriyet başsavcılığına veya kolluğa yazılı ya da tutanağa geçirilmek üzere sözlü yapılabilir (CMK m. 158).
 

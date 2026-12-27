@@ -5,7 +5,7 @@ kategori: Gayrimenkul
 kontrol: 2026-12-27
 ---
 
-Gürültü, komşular arasında hoş görülebilecek dereceyi aşıyorsa yasaktır (TMK m. 737). Rahatsız olan kişi polise, jandarmaya veya belediye zabıtasına bildirimde bulunabilir, sulh hukuk mahkemesine başvurabilir. Gürültü sırf huzur bozmak için ısrarla yapılıyorsa şikâyetçi de olabilir (Kabahatler K. m. 36; KMK m. 33; TCK m. 123).
+Gürültü, komşular arasında hoş görülebilecek dereceyi aşıyorsa yasaktır (TMK m. 737). Rahatsız olan kişi polise, jandarmaya veya belediye zabıtasına bildirimde bulunabilir. Apartmanda kat maliki, sulh mahkemesinden hâkimin müdahalesini isteyebilir. Gürültü sırf huzur bozmak için ısrarla yapılıyorsa şikâyetçi de olabilir (Kabahatler K. m. 36; KMK m. 33; TCK m. 123).
 
 ## Hangi gürültü hukuka aykırıdır?
 
@@ -21,7 +21,7 @@ Ceza alan kişi, kararın tebliği veya kendisine sözlü bildirilmesinden itiba
 
 ## Gürültü ne zaman suç olur?
 
-**Huzur ve sükûnu bozma.** Sırf bir kişinin huzurunu bozmak amacıyla ısrarla gürültü yapılması suçtur. Soruşturma, mağdurun şikâyetine bağlıdır (TCK m. 123). Şikâyet süresi, fiilin ve failin öğrenildiği günden başlayarak altı aydır (TCK m. 73).
+**Huzur ve sükûnu bozma.** Sırf bir kişinin huzur ve sükûnunu bozmak amacıyla ona karşı ısrarla gürültü yapılması suçtur. Soruşturma, mağdurun şikâyetine bağlıdır (TCK m. 123). Şikâyet süresi, fiilin ve failin öğrenildiği günden başlayarak altı aydır (TCK m. 73).
 
 **Gürültüye neden olma.** İlgili kanunlardaki yükümlülüklere aykırı olarak, başkasının sağlığına zarar vermeye elverişli gürültü çıkarmak da suçtur. Bu maddede şikâyet şartı aranmamıştır (TCK m. 183).
 
@@ -31,7 +31,7 @@ Aynı davranış hem kabahat hem suç sayılıyorsa yalnızca suçtan dolayı ya
 
 **Hâkimin müdahalesi.** Kat mülkiyetine tabi binalarda, yükümlülüğünü yerine getirmeyen malik veya kiracı yüzünden zarar gören kat maliki, sulh mahkemesinden müdahale isteyebilir. Hâkim, belirlediği kısa süre içinde kararının yerine getirilmesini ister. Uymayana idari para cezası verilir (KMK m. 33).
 
-**Komşuluk hukukuna dayanan dava.** Mülkiyet hakkının sınırlarını aşan komşu yüzünden zarar gören veya zarar tehlikesiyle karşılaşan kişi; durumun eski hâline getirilmesini, tehlikenin ve zararın giderilmesini dava edebilir (TMK m. 730).
+**Komşuluk hukukuna dayanan dava.** Mülkiyet hakkının sınırlarını aşan komşu yüzünden zarar gören veya zarar tehlikesiyle karşılaşan kişi; durumun eski hâline getirilmesini, tehlikenin ve zararın giderilmesini dava edebilir. Taşkınlık yerel âdete uygun ve kaçınılmazsa hâkim, zararın uygun bir bedelle denkleştirilmesine karar verebilir (TMK m. 730).
 
 Her iki tür uyuşmazlıkta da dava açmadan önce arabulucuya başvurmak zorunludur (HUAK m. 18/B).
 

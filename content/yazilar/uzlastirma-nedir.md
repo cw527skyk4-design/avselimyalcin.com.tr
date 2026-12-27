@@ -15,24 +15,28 @@ Kural olarak şikâyete bağlı suçlar uzlaştırma kapsamındadır. Şikâyete
 - Tehdidin ilk fıkradaki hâlleri
 - Konut dokunulmazlığının ihlali
 - Hırsızlığın ve dolandırıcılığın temel hâlleri
-- Güveni kötüye kullanma (konusu motorlu taşıt olan hâl dışında)
+- Güveni kötüye kullanma (konusu motorlu kara, deniz veya hava taşıtı olan hâl dışında)
+
+Türk Ceza Kanunu dışındaki kanunlarda yer alan ve şikâyete bağlı olmayan suçlarda ise uzlaştırma için o kanunda açık hüküm bulunması gerekir (CMK m. 253).
 
 Adli süreçteki çocuklar bakımından, mağdur gerçek kişi veya özel hukuk tüzel kişisi olmak koşuluyla, üst sınırı üç yılı geçmeyen hapis veya adli para cezasını gerektiren suçlar da kapsamdadır (CMK m. 253).
 
 ## Hangi suçlarda uygulanmaz?
 
-Şikâyete bağlı olsalar bile cinsel dokunulmazlığa karşı suçlarda, ısrarlı takipte ve hakarette uzlaştırma yapılmaz. Kapsamdaki bir suç, kapsam dışı başka bir suçla birlikte aynı mağdura karşı işlenmişse de kural olarak uygulanmaz. Diğer suç önödeme kapsamındaysa uzlaştırma yine mümkündür (CMK m. 253).
+Şikâyete bağlı olsalar bile cinsel dokunulmazlığa karşı suçlarda, ısrarlı takipte ve hakarette uzlaştırma yapılmaz. Kapsamdaki bir suç, kapsam dışı başka bir suçla birlikte aynı mağdura karşı işlenmişse de kural olarak uygulanmaz. Diğer suç önödeme kapsamındaysa kapsamdaki suç için uzlaştırma yine uygulanır (CMK m. 253).
+
+Hakaretin tümünün kapsam dışında kalması ve önödemeye ilişkin bu istisna 25 Aralık 2025'te yürürlüğe girmiştir. O tarihte uzlaşmanın sağlanmış olduğu dosyalar önceki hükme göre sonuçlandırılır (CMK geçici m. 8).
 
 ## Süreç nasıl işler?
 
 | Aşama | Kural |
 |---|---|
 | Başlangıç | Yeterli şüphe varsa dosya uzlaştırma bürosuna gönderilir |
-| Teklif | Uzlaştırmacı her iki tarafa teklifte bulunur; karar yedi gün içinde bildirilmezse teklif reddedilmiş sayılır |
+| Teklif | Uzlaştırmacı her iki tarafa, reşit olmayanlarda kanuni temsilciye teklifte bulunur; karar yedi gün içinde bildirilmezse teklif reddedilmiş sayılır |
 | Görüşme | Belgeler uzlaştırmacıya verildikten sonra en geç otuz gün; en fazla iki kez, her defasında yirmi günü geçmemek üzere uzatılabilir |
 | Sonuç | Uzlaştırmacı rapor hazırlar, savcı anlaşmanın özgür iradeye ve hukuka uygunluğunu denetler |
 
-Bu kurallar soruşturma aşaması için yazılmıştır (CMK m. 253). Suçun kapsamda olduğu dava açıldıktan sonra anlaşılırsa mahkeme dosyayı uzlaştırma bürosuna gönderir (CMK m. 254).
+Bu kurallar soruşturma aşaması için yazılmıştır. Adreste bulunmama, yurt dışında olma veya başka bir nedenle taraflardan birine ulaşılamazsa uzlaştırmaya gidilmeden soruşturma sonuçlandırılır (CMK m. 253). Suçun kapsamda olduğu dava açıldıktan sonra anlaşılırsa mahkeme dosyayı uzlaştırma bürosuna gönderir (CMK m. 254).
 
 ## Uzlaşmayı kabul etmek zorunlu mu?
 
@@ -48,8 +52,8 @@ Hayır. Müzakereler gizlidir. Buradaki açıklamalar hiçbir soruşturmada, kov
 
 ## Uzlaşılırsa sonuç ne olur?
 
-- **Soruşturmada.** Üstlenilen edim (yapılması kararlaştırılan şey) bir defada yerine getirilirse kovuşturmaya yer olmadığına karar verilir. Edim ileri tarihe bırakılmış veya taksitlendirilmişse kamu davasının açılması ertelenir; gereği yapılmazsa dava açılır (CMK m. 253).
-- **Dava sırasında.** Edim bir defada yerine getirilirse dava düşer. İleri tarihe bırakılmış veya taksitlendirilmişse durma kararı verilir; gereği yapılmazsa yargılama kaldığı yerden devam eder (CMK m. 254).
+- **Soruşturmada.** Üstlenilen edim (yapılması kararlaştırılan şey) bir defada yerine getirilirse kovuşturmaya yer olmadığına karar verilir. Edim ileri tarihe bırakılmış, taksitlendirilmiş veya süreklilik gösteriyorsa kamu davasının açılması ertelenir; gereği yapılmazsa dava açılır (CMK m. 253).
+- **Dava sırasında.** Edim bir defada yerine getirilirse dava düşer. İleri tarihe bırakılmış, taksitlendirilmiş veya süreklilik gösteriyorsa durma kararı verilir; gereği yapılmazsa yargılama kaldığı yerden devam eder (CMK m. 254).
 
 Birden çok fail varsa uzlaşmadan yalnızca uzlaşan kişi yararlanır (CMK m. 255).
 

@@ -14,6 +14,7 @@ Bir kişiye onur, şeref ve saygınlığını incitebilecek nitelikte somut bir 
 - **Mesajla hakaret.** Mağdura yöneltilen sesli, yazılı veya görüntülü iletiyle işlenen hakarete de aynı ceza verilir (TCK m. 125).
 - **Kişinin yokluğunda hakaret.** Cezalandırılabilmesi için sözün en az üç kişiye ulaştırılmış olması gerekir (TCK m. 125).
 - **Alenen hakaret.** Herkese açık biçimde işlenirse ceza altıda biri oranında artırılır (TCK m. 125).
+- **Alt sınırı bir yıl olan hâller.** Hakaret kamu görevlisine görevinden dolayı, kişinin dinî, siyasi, sosyal veya felsefi inanç ve düşüncesini açıklamasından ya da dininin gereklerine uymasından dolayı yahut mensup olduğu dine göre kutsal sayılan değerlerden söz edilerek işlenirse ceza bir yıldan az olamaz (TCK m. 125).
 - **İsim verilmemesi.** Sözün kime yönelik olduğunda duraksama yoksa isim belirtilmemiş olması sonucu değiştirmez (TCK m. 126).
 
 ## Şikâyet her zaman gerekir mi?
@@ -28,7 +29,7 @@ Mağdur şikâyet edemeden ölmüşse veya hakaret ölmüş bir kişinin hatıra
 
 ## Şikâyetten sonra ne olur?
 
-Hakaret için uzlaştırma yoluna gidilmez (CMK m. 253). Buna karşılık hakaret, kamu görevlisine görevinden dolayı işlenen hâli dışında, önödeme kapsamındadır. Önödeme, failin savcılığın bildirdiği tutarı ve soruşturma giderlerini ödemesiyle dava açılmamasıdır. Tutar, bildirimin tebliğinden itibaren on gün içinde ödenir; bu süre içinde istenirse birer ay arayla üç eşit taksit de yapılabilir (TCK m. 75).
+Yaşayan bir kişiye yönelik hakarette uzlaştırma yoluna gidilmez (CMK m. 253). Buna karşılık bu suç, kamu görevlisine görevinden dolayı işlenen hâli dışında önödeme kapsamındadır. Kuralın bugünkü hâli 25 Aralık 2025'te yürürlüğe girmiştir; o tarihte uzlaşmanın sağlanmış olduğu dosyalar önceki hükümlere göre sonuçlandırılır (CMK geçici m. 8). Önödeme, failin savcılığın bildirdiği tutarı ve soruşturma giderlerini ödemesiyle dava açılmamasıdır. Tutar, bildirimin tebliğinden itibaren on gün içinde ödenir; bu süre içinde istenirse birer ay arayla üç eşit taksit de yapılabilir. Taksit süresinde ödenmezse önödeme hükümsüz kalır ve soruşturma sürer. Önödeme yapılmadan dava açılmışsa ödeme mahkeme aşamasında da mümkündür ve dava düşer (TCK m. 75).
 
 Aynı suç beş yıl içinde tekrar işlenirse fail aynı suç için önödemeden yararlanamaz (TCK m. 75).
 

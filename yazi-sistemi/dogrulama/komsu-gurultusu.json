@@ -135,7 +135,20 @@
     "devamlı olarak bir yıl ısrar edilmesi",
     "diğer kat maliklerinin sayı ve arsa payı çoğunluğuyla karar vermesine bağlıdır"
    ]
+  },
+  {
+   "iddia": "Denkleştirme",
+   "kanun": "TMK",
+   "madde": "730",
+   "alinti": [
+    "kaçınılmaz taşkınlıklardan doğan zararların uygun bir bedelle denkleştirilmesine karar verebilir"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-diger",
+  "tarih": "2026-12-27",
+  "ozet": "6353d50c2cab17265af927009592ad26805bc6f353fb10446b7a779920d99318"
+ }
 }

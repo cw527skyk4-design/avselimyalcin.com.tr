@@ -7,6 +7,8 @@ kontrol: 2026-12-27
 
 Ev kararlaştırılan tarihte teslim edilmezse alıcı, evin teslimini ve gecikme yüzünden uğradığı zararın karşılanmasını isteyebilir. Uygun bir süre verdiği hâlde teslim yine yapılmazsa sözleşmeden dönme hakkı da vardır (TBK m. 123, 125).
 
+Bu yazı, müteahhitten ev alan kişiyi esas alır. Arsa sahibinin müteahhitle yaptığı arsa payı karşılığı inşaat sözleşmesine özgü sorunlar kapsam dışıdır.
+
 ## Müteahhit ne zaman gecikmiş sayılır?
 
 Teslim günü sözleşmede birlikte belirlenmişse o günün geçmesiyle müteahhit temerrüde düşer; ayrıca ihtar gerekmez. Temerrüt, borcun zamanında yerine getirilmemesidir. Gün belirlenmemişse alıcının ihtarı gerekir (TBK m. 117).
@@ -29,7 +31,9 @@ Müteahhit, gecikmede kusuru olmadığını ispat ederse gecikme zararından ve 
 
 Sözleşmede gecikilen her ay için bir bedel yazıyorsa buna ceza koşulu denir. Alıcı hiç zarara uğramamış olsa bile bu tutarı isteyebilir. Zarar ceza tutarını aşıyorsa aşan kısım için müteahhidin kusurunu ispat etmesi gerekir (TBK m. 180).
 
-Teslim sırasında dikkat edilecek bir nokta vardır. Ev, ceza hakkı saklı tutulmadan çekincesiz teslim alınırsa gecikme cezası istenemez (TBK m. 179). Hâkim, aşırı gördüğü ceza koşulunu kendiliğinden indirir (TBK m. 182).
+Teslim sırasında dikkat edilecek bir nokta vardır. Ev, ceza hakkı saklı tutulmadan çekincesiz teslim alınırsa gecikme cezası istenemez. Alıcı ceza hakkından açıkça vazgeçmişse sonuç aynıdır (TBK m. 179).
+
+Hâkim, aşırı gördüğü ceza koşulunu kendiliğinden indirir (TBK m. 182). Ancak borçlu müteahhit tacirse cezanın aşırı olduğunu ileri sürerek indirim isteyemez (TTK m. 22).
 
 ## İnşaatın yetişmeyeceği belliyse beklemek gerekir mi?
 
@@ -39,13 +43,13 @@ Teslim sırasında dikkat edilecek bir nokta vardır. Ev, ceza hakkı saklı tut
 
 Evet. Ön ödemeli konut satışında tüketici, sözleşme tarihinden itibaren yirmi dört aya kadar gerekçe göstermeden sözleşmeden dönebilir. Bu durumda satıcı vergi, harç gibi masrafları ve bir tazminat isteyebilir. Tazminatın üst sınırı, geçen süreye göre sözleşme bedelinin yüzde ikisi ile yüzde sekizi arasında değişir (TKHK m. 45).
 
-Satıcı yükümlülüğünü hiç veya gereği gibi yerine getirmemişse tüketiciden bedel isteyemez. İade, dönme bildiriminin satıcıya ulaşmasından itibaren en geç yüz seksen gün içinde yapılır (TKHK m. 45).
+Satıcı yükümlülüğünü hiç veya gereği gibi yerine getirmemişse tüketiciden bedel isteyemez. İade, dönme bildiriminin satıcıya ulaşmasından itibaren en geç yüz seksen gün içinde yapılır. Tüketicinin ölmesi veya kazançtan sürekli yoksun kalması nedeniyle ön ödemeleri yapamayacak duruma düşmesi hâlinde de tüketiciden bedel istenemez (TKHK m. 45).
 
 ## Kentsel dönüşümde inşaat durursa ne olur?
 
-Riskli yapı kapsamındaki dönüşümlerde malikler için ayrı bir yol vardır. Müteahhitten kaynaklanan sebeple bir yıl içinde işe başlanmamışsa malikler, hisseleri oranında salt çoğunlukla sözleşmenin feshine karar verebilir. İş belirli bir seviyede durmuş ve en az altı aydır yeterli ekip ve ekipmanla sürmüyorsa da aynı karar alınabilir (6306 s. K. m. 6).
+Riskli yapı kapsamındaki dönüşümlerde malikler için ayrı bir yol vardır. Maliklerin anlaşmasından veya salt çoğunlukla karar almasından sonra müteahhitten kaynaklanan sebeple bir yıl içinde işe başlanmamışsa malikler, hisseleri oranında salt çoğunlukla sözleşmenin feshine karar verebilir. İş belirli bir seviyede durmuş ve en az altı aydır yeterli ekip ve ekipmanla sürmüyorsa da aynı karar alınabilir (6306 s. K. m. 6).
 
-Başkanlık durumu tespit ederse müteahhide otuz gün süre verir. İş bu sürede de başlamaz veya sürmezse sözleşme feshedilmiş sayılır (6306 s. K. m. 6).
+Bu kararla Kentsel Dönüşüm Başkanlığı'na başvurulup durumun tespiti istenir. Başkanlık durumu tespit ederse müteahhide otuz gün süre verir. İş bu sürede de başlamaz veya sürmezse sözleşme feshedilmiş sayılır (6306 s. K. m. 6).
 
 ## Dava nerede açılır?
 

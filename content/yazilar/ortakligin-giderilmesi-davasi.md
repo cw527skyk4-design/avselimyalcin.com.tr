@@ -7,6 +7,8 @@ kontrol: 2026-12-27
 
 Ortaklığın giderilmesi davası, birden çok kişiye ait bir malda ortaklığı sona erdiren davadır. Eski adı izale-i şuyudur. Paydaşlar anlaşamazsa hâkim malın bölünerek paylaştırılmasına, bu uygun değilse açık artırmayla satılmasına karar verir (TMK m. 699).
 
+Bu yazı genel kuralları anlatır. Tarım arazilerinde Toprak Koruma ve Arazi Kullanımı Kanunu'nun ayrı hükümleri vardır; özellikle miras kalan tarım arazisinin devri ve bölünmesi farklı kurallara bağlıdır. Bu hükümler yazının kapsamı dışındadır.
+
 ## Davayı kim açabilir?
 
 Paylı mülkiyette paydaşlardan her biri paylaşma isteyebilir. Payın büyüklüğü önemli değildir; diğerlerinin onayı da aranmaz (TMK m. 698). Paylı mülkiyet, herkesin payının belli olduğu ortaklıktır (TMK m. 688).
@@ -20,9 +22,9 @@ Miras kalan mallarda da her mirasçı, sözleşme veya kanun gereği ortaklığ�
 - Sözleşmeden doğan elbirliği ortaklığı devam ediyorsa (TMK m. 702). Elbirliği, ortakların ayrı paylarının bulunmadığı mülkiyet türüdür (TMK m. 701).
 - Bina, kat mülkiyetine veya kat irtifakına tabiyse binanın bütünü için istenemez. Buna karşılık birden çok kişiye ait tek bir daire için istenebilir (KMK m. 7).
 
-Paydaşlar, paylaşma isteme hakkını sözleşmeyle en çok on yıl için sınırlandırabilir. Taşınmazlarda bu sözleşmenin resmî şekilde yapılması gerekir (TMK m. 698).
+Paydaşlar, paylaşma isteme hakkını sözleşmeyle en çok on yıl için sınırlandırabilir. Taşınmazlarda paylı mülkiyetin devamına ilişkin sözleşmenin resmî şekilde yapılması gerekir (TMK m. 698).
 
-Mirasta, paylaşmanın hemen yapılması malın değerini önemli ölçüde azaltacaksa sulh hâkimi, bir mirasçının istemi üzerine paylaşmayı erteleyebilir (TMK m. 642).
+Mirasta, paylaşmanın hemen yapılması malın değerini önemli ölçüde azaltacaksa sulh hâkimi, bir mirasçının istemi üzerine paylaşmayı erteleyebilir (TMK m. 642). Mirasın açıldığı tarihte mirasçı olabilecek, henüz doğmamış bir çocuk varsa paylaşma doğuma kadar ertelenir (TMK m. 643).
 
 ## Mal nasıl paylaşılır?
 
@@ -44,7 +46,7 @@ Mahkeme, satış için bir memur görevlendirir. Satış, İcra ve İflas Kanunu
 
 ## Dava nerede açılır?
 
-Malın değerine bakılmaksızın sulh hukuk mahkemesi görevlidir (HMK m. 4). Taşınmazlarda taşınmazın bulunduğu yer mahkemesi kesin yetkilidir (HMK m. 12). Birden fazla taşınmaz varsa dava, bunlardan birinin bulunduğu yerde diğerleri için de açılabilir (HMK m. 12).
+Malın değerine bakılmaksızın sulh hukuk mahkemesi görevlidir (HMK m. 4). Taşınmazlarda taşınmazın bulunduğu yer mahkemesi kesin yetkilidir (HMK m. 12). Birden fazla taşınmaz varsa dava, bunlardan birinin bulunduğu yerde diğerleri için de açılabilir (HMK m. 12). Terekenin, yani ölenin bıraktığı mal, hak ve borçların bütününün paylaşılmasına ilişkin davalarda ise ölenin son yerleşim yeri mahkemesi kesin yetkilidir (HMK m. 11).
 
 Dava açmadan önce arabulucuya başvurmak zorunludur (HUAK m. 18/B). Taraflar arabuluculukta veya daha önce anlaşırsa malı kendi belirledikleri şekilde bölüşebilir ya da pazarlıkla satıp bedelini paylaşabilir (TMK m. 699).
 
@@ -52,4 +54,4 @@ Dava açmadan önce arabulucuya başvurmak zorunludur (HUAK m. 18/B). Taraflar a
 
 Sorun yalnızca malın nasıl kullanılacağıysa hâkimden kullanma şeklini belirlemesi istenebilir. Hâkim, kullanımı zaman veya yer bakımından paydaşlar arasında bölebilir (TMK m. 693).
 
-Miras ortaklığında ise bir mirasçı, paylaşma yerine elbirliği mülkiyetinin paylı mülkiyete çevrilmesini isteyebilir (TMK m. 644). Paylı mülkiyette her paydaş kendi payını devredebilir (TMK m. 688).
+Miras ortaklığında ise bir mirasçı, paylaşma yerine elbirliği mülkiyetinin paylı mülkiyete çevrilmesini isteyebilir. Elbirliğinin devamını haklı kılacak bir itiraz ileri sürülmezse veya mirasçılardan biri verilen sürede paylaşma davası açmazsa hâkim çevirmeye karar verir (TMK m. 644). Paylı mülkiyette her paydaş kendi payını devredebilir (TMK m. 688).

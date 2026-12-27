@@ -21,7 +21,7 @@ Bu Kanun'a göre yapılan idari işlemlere karşı dava açma süresi, tebliğde
 
 ## Bina ne zaman boşaltılır?
 
-Riskli yapının yıktırılması için maliklere doksan günü geçmeyen bir süre verilir. Bina bu sürede yıktırılmazsa tahliye ve yıkım idare eliyle yapılır. Tahliye engellenirse mülki amirin yazılı izniyle kolluk gücü kullanılarak bina boşaltılabilir (6306 s. K. m. 5).
+Riskli yapılarda öncelikle maliklerle anlaşma yoluna gidilir. Yıkım için maliklere doksan günü geçmeyen bir süre verilir. Bina bu sürede yıktırılmazsa tahliye ve yıkım idare eliyle yapılır. Tahliye engellenirse mülki amirin yazılı izniyle kolluk gücü kullanılarak bina boşaltılabilir (6306 s. K. m. 5).
 
 Çökme, heyelan, yangın gibi nedenlerle ağır hasarlı veya yıkılacak derecede riskli yapılarda daha hızlı bir yol uygulanabilir. Bu yapılarda ilan süresi iki gündür ve Başkanlığın verdiği sürede çıkmak zorunludur (6306 s. K. m. 6/A). Buradaki Başkanlık, Kentsel Dönüşüm Başkanlığı'dır (6306 s. K. m. 2).
 
@@ -30,7 +30,7 @@ Riskli yapının yıktırılması için maliklere doksan günü geçmeyen bir s�
 | Destek | Koşul |
 |---|---|
 | Geçici konut veya işyeri ya da kira yardımı | Yapının anlaşma ile tahliye edilmesi (6306 s. K. m. 5) |
-| Konut, işyeri, kredi veya konut sertifikası gibi imkânlar | Kiracının yapıda en az bir yıldır oturduğunun veya işyeri bulunduğunun tespit edilmesi (6306 s. K. m. 6) |
+| Konut, işyeri, kredi veya konut sertifikası gibi imkânlar | Yapının anlaşma ile tahliye edilmiş, yıktırılmış veya kamulaştırılmış olması; kiracının en az bir yıldır orada oturduğunun veya işyeri bulunduğunun tespit edilmesi (6306 s. K. m. 6) |
 | Taşınma yardımı | Ağır hasarlı veya yıkılacak derecede riskli yapılardaki özel uygulama (6306 s. K. m. 6/A) |
 
 Bu desteklerin tümünde kanun "verilebilir" veya "yapılabilir" ifadesini kullanır. Hangi desteğin, ne tutarda ve hangi belgelerle verileceği ayrıca belirlenir.
@@ -39,12 +39,12 @@ Bu desteklerin tümünde kanun "verilebilir" veya "yapılabilir" ifadesini kulla
 
 Borçlar Kanunu'nda böyle bir hak vardır. Yeniden inşa ve imar amacıyla boşaltılması sağlanan taşınmaz yenilenince, eski kiracı onu yeni durumu ve yeni kira bedeliyle kiralamada önceliklidir. Bu hak, ev sahibinin yazılı bildirimini izleyen bir ay içinde kullanılır (TBK m. 355).
 
-Öncelik hakkı sona erdirilmedikçe taşınmaz üç yıl geçmeden başkasına kiralanamaz. Buna uymayan ev sahibi eski kiracıya, son kira yılında ödenmiş bir yıllık kiradan az olmamak üzere tazminat öder (TBK m. 355).
+Öncelik hakkı sona erdirilmedikçe taşınmaz üç yıl geçmeden başkasına kiralanamaz. Taşınmazın eski hâliyle kiralanması da haklı bir sebep olmadıkça üç yıl boyunca yasaktır. Bu kurallara uymayan ev sahibi eski kiracıya, son kira yılında ödenmiş bir yıllık kiradan az olmamak üzere tazminat öder (TBK m. 355).
 
-Bu kural ev sahibinin inşa ve imar nedeniyle tahliyesi için yazılmıştır. Riskli yapıların dönüşümünü düzenleyen Kanun'da ise kiracıya yeni binada kiralama önceliği tanıyan ayrı bir hüküm yer almaz.
+Bu kural, ev sahibinin yeniden inşa ve imar amacıyla sağladığı boşaltma için yazılmıştır. Riskli yapıların dönüşümünü düzenleyen 6306 sayılı Kanun'un kendi metninde ise kiracıya yeni binada kiralama önceliği tanıyan bir hüküm yer almaz. Borçlar Kanunu'ndaki önceliğin, riskli yapının idari yoldan tahliyesinde uygulanıp uygulanmayacağı da bu hükümlerde açıkça yazmaz (TBK m. 355; 6306 s. K. m. 5).
 
 ## Bina riskli değilse ev sahibi yenileme için çıkarabilir mi?
 
-Bu durumda kira hukukunun kuralları uygulanır. Ev sahibinin tahliye isteyebilmesi için yeniden inşa veya imar amaçlı esaslı onarım, genişletme ya da değiştirme gerekli olmalı ve bu sırada evin kullanılması imkânsız bulunmalıdır. Belirli süreli sözleşmelerde dava, sürenin sonundan başlayarak bir ay içinde açılır (TBK m. 350). Davadan önce arabulucuya başvurmak zorunludur (HUAK m. 18/B).
+Bu durumda kira hukukunun kuralları uygulanır. Ev sahibinin tahliye isteyebilmesi için yeniden inşa veya imar amaçlı esaslı onarım, genişletme ya da değiştirme gerekli olmalı ve bu sırada evin kullanılması imkânsız bulunmalıdır. Belirli süreli sözleşmelerde dava, sürenin sonundan başlayarak bir ay içinde açılır. Belirsiz süreli sözleşmelerde bir aylık süre, fesih dönemi ve bildirim sürelerine göre belirlenen tarihten başlar (TBK m. 350). Ev sahibi dava açacağını en geç bu süre içinde kiracıya yazılı olarak bildirirse dava açma süresi bir kira yılı uzar (TBK m. 353). Davadan önce arabulucuya başvurmak zorunludur (HUAK m. 18/B).
 
 Aradaki fark önemlidir: Riskli yapıda tahliye idari bir işleme, diğerinde ise mahkeme kararına dayanır (6306 s. K. m. 5; TBK m. 350).

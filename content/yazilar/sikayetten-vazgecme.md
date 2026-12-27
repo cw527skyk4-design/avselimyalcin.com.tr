@@ -14,7 +14,7 @@ Bir suçun şikâyete bağlı olup olmadığı, o suçu düzenleyen kanun hükm�
 | Suç | Şikâyete bağlı hâl | Şikâyet aranmayan hâl |
 |---|---|---|
 | Hakaret (TCK m. 131) | Kural olarak | Kamu görevlisine görevinden dolayı işlenen |
-| Yaralama (TCK m. 86) | Basit tıbbi müdahaleyle giderilebilecek hafif yaralama | Bu ölçüyü aşan yaralama ile silahla ya da eşe, kardeşe, altsoya veya üstsoya karşı işlenen gibi ağır hâller |
+| Yaralama (TCK m. 86) | Basit tıbbi müdahaleyle giderilebilecek hafif yaralama | Bu ölçüyü aşan yaralama ile silahla ya da eşe, boşanılan eşe, kardeşe, altsoya veya üstsoya karşı işlenen gibi ağır hâller |
 | Tehdit (TCK m. 106) | Malvarlığına büyük zarar veya sair bir kötülük tehdidi | Hayata, vücut veya cinsel dokunulmazlığa yönelik saldırı tehdidi |
 | Konuta girme (TCK m. 116) | Temel hâl | Cebir veya tehditle ya da gece vakti işlenen |
 
@@ -38,7 +38,7 @@ Ayrıca derhâl beraat kararı verilebilecek durumlarda mahkeme düşme kararı 
 
 ## Birden fazla sanık veya mağdur varsa ne olur?
 
-Suçu birlikte işleyen sanıklardan biri hakkındaki şikâyetten vazgeçme diğerlerini de kapsar. Yani yalnızca bir sanık için vazgeçip ötekinin yargılanmasını sürdürmek mümkün değildir (TCK m. 73).
+Suçu birlikte işleyen sanıklardan biri hakkındaki şikâyetten vazgeçme diğerlerini de kapsar. Yani şikâyete bağlı bir suçta yalnızca bir sanık için vazgeçip ötekiler hakkındaki şikâyeti sürdürmek mümkün değildir (TCK m. 73).
 
 Birden fazla kişinin şikâyet hakkı varsa birinin altı aylık süreyi kaçırması diğerlerinin hakkını düşürmez (TCK m. 73).
 
@@ -54,4 +54,4 @@ Bu suçlarda dava kamu adına yürür ve savcı tarafından açılır (CMK m. 17
 
 ## Vazgeçme ile uzlaşma aynı şey mi?
 
-Değildir. Uzlaşma, uzlaştırmacı aracılığıyla yürüyen ve tarafların anlaşmasına dayanan ayrı bir yoldur. Uzlaşma sağlanınca, o sırada tespit edilemeyen veya sonradan ortaya çıkan zararlar dışında tazminat davası da açılamaz (CMK m. 253). Vazgeçmede ise tazminat hakkı, ayrıca vazgeçilmedikçe devam eder (TCK m. 73).
+Değildir. Uzlaşma, kural olarak uzlaştırmacı aracılığıyla yürüyen ve tarafların anlaşmasına dayanan ayrı bir yoldur. Uzlaşma sağlanınca, o sırada tespit edilemeyen veya sonradan ortaya çıkan zararlar dışında tazminat davası da açılamaz (CMK m. 253). Vazgeçmede ise tazminat hakkı, ayrıca vazgeçilmedikçe devam eder (TCK m. 73).

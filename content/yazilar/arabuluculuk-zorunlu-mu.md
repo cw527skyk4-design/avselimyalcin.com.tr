@@ -15,7 +15,7 @@ Her davada değil. Arabulucuya başvurmak kural olarak isteğe bağlıdır (HUAK
 | Ortaklığın giderilmesi ve malların paylaştırılması (HUAK m. 18/B) | – |
 | Kat Mülkiyeti Kanunu'ndan doğan uyuşmazlıklar (HUAK m. 18/B) | – |
 | Komşu hakkı (HUAK m. 18/B) | – |
-| İşçi veya işveren alacağı ve tazminatı, işe iade (7036 s. K. m. 3) | İş kazası veya meslek hastalığından doğan maddi ve manevi tazminat davaları |
+| İşçi veya işveren alacağı ve tazminatı, bunlara ilişkin itirazın iptali, menfi tespit ve istirdat davaları, işe iade (7036 s. K. m. 3) | İş kazası veya meslek hastalığından doğan maddi ve manevi tazminat davaları ile bunlarla ilgili tespit, itiraz ve rücu davaları |
 | Ticari davalardan konusu para olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davaları (TTK m. 5/A) | Konusu bir miktar para olmayan ticari davalar |
 | Tüketici mahkemesinde görülen uyuşmazlıklar (TKHK m. 73/A) | Tüketici hakem heyetinin görev alanı, hakem heyeti kararına itiraz, taşınmazın aynından (mülkiyet gibi doğrudan taşınmaz üzerindeki haktan) doğan uyuşmazlıklar |
 
@@ -41,7 +41,7 @@ Arabuluculuk bürosuna başvurulmasından son tutanağın düzenlendiği tarihe 
 
 Hayır. Zorunlu olan başvurudur. Taraflar süreci sonuçlandırmak veya süreçten vazgeçmek konusunda serbesttir (HUAK m. 3).
 
-Bununla birlikte ilk toplantıya geçerli bir mazeret göstermeden katılmamanın sonucu vardır. Faaliyet bu yüzden sona ererse katılmayan taraf, davada haklı çıksa bile karşı tarafın ödemekle yükümlü olduğu yargılama giderlerinin yarısından sorumlu tutulur. Lehine hükmedilecek vekâlet ücreti de yarıya iner (HUAK m. 18/A). Bu yaptırım tüketici aleyhine uygulanmaz (TKHK m. 73/A).
+Bununla birlikte ilk toplantıya geçerli bir mazeret göstermeden katılmamanın sonucu vardır. Faaliyet bu yüzden sona ererse katılmayan taraf, davada haklı çıksa bile karşı tarafın ödemekle yükümlü olduğu yargılama giderlerinin yarısından sorumlu tutulur. Lehine hükmedilecek vekâlet ücreti de yarıya iner (HUAK m. 18/A). İki taraf da ilk toplantıya katılmamışsa sonraki davada herkes yaptığı yargılama giderini kendisi karşılar (HUAK m. 18/A). Bu kurallar tüketici aleyhine uygulanmaz (TKHK m. 73/A).
 
 ## Zorunlu olmayan uyuşmazlıklarda gidilebilir mi?
 

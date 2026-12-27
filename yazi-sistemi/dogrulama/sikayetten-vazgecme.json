@@ -106,7 +106,20 @@
    "alinti": [
     "uzlaşma anında tespit edilemeyen veya uzlaşmadan sonra ortaya çıkan zararlar hariç"
    ]
+  },
+  {
+   "iddia": "Boşanılan eşe karşı yaralama",
+   "kanun": "TCK",
+   "madde": "86",
+   "alinti": [
+    "Üstsoya, altsoya, eşe, boşandığı eşe veya kardeşe karşı"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-diger",
+  "tarih": "2026-12-27",
+  "ozet": "078ab89e0c12fba8b8b9a2476d2c3b4f28bb7c8822260b6cddafa5ad7d141df5"
+ }
 }

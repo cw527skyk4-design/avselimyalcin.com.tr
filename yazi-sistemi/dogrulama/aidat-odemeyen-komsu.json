@@ -102,7 +102,29 @@
    "alinti": [
     "kat maliklerine karşı aynen bir vekil gibi sorumludur"
    ]
+  },
+  {
+   "iddia": "Geçici projede artış sınırı ve bildirim",
+   "kanun": "KMK",
+   "madde": "37",
+   "alinti": [
+    "değerleme oranından fazla olmamak kaydıyla belirlenir",
+    "imzaları karşılığında veya taahhütlü mektupla bildirilir"
+   ]
+  },
+  {
+   "iddia": "Altı aylık sürenin kaçırılması",
+   "kanun": "İİK",
+   "madde": "68",
+   "alinti": [
+    "Bu süre içerisinde itirazın kaldırılması istenilmediği takdirde yeniden ilâmsız takip yapılamaz"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-diger",
+  "tarih": "2026-12-27",
+  "ozet": "fca54d50f9446ec7df049d4b9ae3bdadcad812e367e7c3dced75eab44777d502"
+ }
 }

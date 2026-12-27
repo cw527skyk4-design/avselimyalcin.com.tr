@@ -24,13 +24,13 @@ Borcun dayanağı işletme projesi veya kat malikleri kurulunun gider kararıdı
 
 Kesinleşen işletme projesi ve kurulun işletme giderlerine ilişkin kararı, icra hukukunda güçlü belgelerden sayılır (KMK m. 37). Borçlu takibe itiraz ederse alacaklı, bu belgelere dayanarak icra mahkemesinden itirazın kaldırılmasını isteyebilir (İİK m. 68).
 
-Onaylı proje yoksa yönetici gecikmeden geçici bir işletme projesi yapar. Geçici proje en geç üç ay içinde kat malikleri kurulunun onayına sunulur (KMK m. 37).
+Onaylı proje yoksa yönetici gecikmeden geçici bir işletme projesi yapar. Geçici proje en geç üç ay içinde kat malikleri kurulunun onayına sunulur. Önceden kabul edilmiş bir proje varsa geçici projedeki bedel, eskisine göre en çok yeniden değerleme oranı kadar artırılabilir. Proje, kat maliklerine veya daireden fiilen yararlananlara imza karşılığında ya da taahhütlü mektupla bildirilir (KMK m. 37).
 
 ## Borçlu itiraz ederse ne olur?
 
 Borçlu, ödeme emrinin tebliğinden itibaren yedi gün içinde icra dairesine itiraz edebilir (İİK m. 62). Süresinde yapılan itiraz takibi durdurur (İİK m. 66). Alacaklının önünde iki yol vardır:
 
-- **İtirazın kaldırılması.** Alacak yukarıdaki belgelerden birine dayanıyorsa itirazın tebliğinden itibaren altı ay içinde istenir (İİK m. 68).
+- **İtirazın kaldırılması.** Alacak yukarıdaki belgelerden birine dayanıyorsa itirazın tebliğinden itibaren altı ay içinde istenir. Bu sürede istenmezse aynı alacak için yeniden ilamsız takip yapılamaz (İİK m. 68).
 - **İtirazın iptali davası.** İtirazın tebliğinden itibaren bir yıl içinde açılır (İİK m. 67).
 
 Kat Mülkiyeti Kanunu'ndan doğan uyuşmazlıklarda dava açmadan önce arabulucuya başvurmak zorunludur (HUAK m. 18/B).

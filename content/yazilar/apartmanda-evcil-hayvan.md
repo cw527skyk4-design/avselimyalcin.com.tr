@@ -7,6 +7,8 @@ kontrol: 2026-12-27
 
 Kural olarak evet. Kat Mülkiyeti Kanunu'nda evde hayvan beslemeyi adıyla yasaklayan bir hüküm yoktur. Ancak binanın yönetim planına uymak ve komşuları rahatsız etmemek zorunludur (KMK m. 18). Bu nedenle ilk bakılacak yer yönetim planıdır.
 
+Bu yazı kat mülkiyeti ve kira kurallarını anlatır. Hayvanları Koruma Kanunu'nun, tehlike arz eden hayvanları besleme yasağı ve hayvan sahibinin yükümlülükleri gibi hükümleri ayrıca uygulanır; ayrıntıları yazının kapsamı dışındadır.
+
 ## Yönetim planında yasak varsa ne olur?
 
 Yönetim planı, binanın nasıl kullanılacağını ve yönetileceğini gösteren belgedir. Bütün kat maliklerini bağlayan bir sözleşme hükmündedir. Daireyi sonradan satın alanları da bağlar (KMK m. 28). Kiracılar ve dairede sürekli oturan diğer kişiler de bu kurallara uymakla yükümlüdür (KMK m. 18).
@@ -15,9 +17,11 @@ Planda evcil hayvanı yasaklayan bir hüküm varsa diğer kat malikleri bu hükm
 
 ## Yönetim planındaki yasak değiştirilebilir mi?
 
-Evet. Yönetim planının değiştirilmesi için bütün kat maliklerinin beşte dördünün oyu gerekir. Bu oran hem yasağı kaldırmak hem de yeni bir yasak eklemek için geçerlidir (KMK m. 28).
+Evet. Yönetim planının değiştirilmesi için kural olarak bütün kat maliklerinin beşte dördünün oyu gerekir. Bu oran hem yasağı kaldırmak hem de yeni bir yasak eklemek için geçerlidir (KMK m. 28).
 
-Örnek olarak yirmi kat maliki bulunan bir binada değişiklik için on altı oy gerekir. Yönetim planının tarihi ve sonraki değişikliklerin tarihi, kat mülkiyeti kütüğünün beyanlar hanesinde gösterilir (KMK m. 28).
+Birden çok yapıdan oluşan ve kanunda "toplu yapı" denen sitelerde oran farklıdır. Orada, toplu yapı temsilciler kurulu üyelerinin temsil ettiği bağımsız bölümlerin tamsayısının üçte ikisinin oyu aranır (KMK m. 70).
+
+Tek binalı bir örnek verilirse, yirmi kat maliki bulunan bir binada değişiklik için on altı oy gerekir. Yönetim planının tarihi ve sonraki değişikliklerin tarihi, kat mülkiyeti kütüğünün beyanlar hanesinde gösterilir (KMK m. 28).
 
 ## Yönetim planında hüküm yoksa beslemek serbest mi?
 
@@ -38,12 +42,12 @@ Kat Mülkiyeti Kanunu'ndan ve komşu hakkından doğan uyuşmazlıklarda dava a�
 
 ## Kurul kararıyla yasak konursa ne yapılır?
 
-Bütün kat malikleri, kurul kararlarına uymakla yükümlüdür (KMK m. 32). Karara itirazı olan kişi, kararın iptali için sulh mahkemesinde dava açabilir (KMK m. 33):
+Bütün kat malikleri, kurul kararlarına uymakla yükümlüdür (KMK m. 32). Karara karşı çıkan kat maliki, kararın iptali için sulh mahkemesinde dava açabilir (KMK m. 33):
 
 - Toplantıya katılıp aykırı oy kullanan malik, karar tarihinden başlayarak bir ay içinde dava açar.
 - Toplantıya katılmayan malik, kararı öğrenmesinden başlayarak bir ay içinde ve her hâlde karar tarihinden başlayarak altı ay içinde dava açar.
 
-Karar yok hükmündeyse veya kesin hükümsüzse bu süreler aranmaz (KMK m. 33). Kararın yönetim planında değişiklik anlamına gelip gelmediği de önemlidir; çünkü plan değişikliği için beşte dört çoğunluk aranır (KMK m. 28).
+Karar yok hükmündeyse veya kesin hükümsüzse bu süreler aranmaz (KMK m. 33). Kararın yönetim planında değişiklik anlamına gelip gelmediği de önemlidir; çünkü plan değişikliği için beşte dört, toplu yapılarda üçte iki çoğunluk aranır (KMK m. 28, 70).
 
 ## Kiracı evcil hayvan besleyebilir mi?
 

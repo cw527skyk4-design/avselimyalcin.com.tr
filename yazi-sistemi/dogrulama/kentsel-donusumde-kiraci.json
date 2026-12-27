@@ -77,7 +77,52 @@
    "alinti": [
     "kira ilişkisinden kaynaklanan uyuşmazlıklar"
    ]
+  },
+  {
+   "iddia": "Öncelikle anlaşma",
+   "kanun": "6306 s. K.",
+   "madde": "5",
+   "alinti": [
+    "öncelikli olarak malikler ile anlaşma yoluna gidilmesi esastır"
+   ]
+  },
+  {
+   "iddia": "Destek için yapının durumu",
+   "kanun": "6306 s. K.",
+   "madde": "6",
+   "alinti": [
+    "Anlaşma ile tahliye edilen, yıktırılan veya kamulaştırılan yapıların maliklerine"
+   ]
+  },
+  {
+   "iddia": "Eski hâliyle kiralama yasağı",
+   "kanun": "TBK",
+   "madde": "355",
+   "alinti": [
+    "eski hâli ile, haklı sebep olmaksızın üç yıl geçmedikçe başkasına kiralanamaz"
+   ]
+  },
+  {
+   "iddia": "Bildirimle uzama",
+   "kanun": "TBK",
+   "madde": "353",
+   "alinti": [
+    "dava açma süresi bir kira yılı için uzamış sayılır"
+   ]
+  },
+  {
+   "iddia": "Belirsiz süreli sözleşme",
+   "kanun": "TBK",
+   "madde": "350",
+   "alinti": [
+    "belirsiz süreli sözleşmelerde kiraya ilişkin genel hükümlere göre fesih dönemine"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-diger",
+  "tarih": "2026-12-27",
+  "ozet": "023ed25103e899051af9dbe91204f39f24f1d06553c51242b7df31c96da02518"
+ }
 }

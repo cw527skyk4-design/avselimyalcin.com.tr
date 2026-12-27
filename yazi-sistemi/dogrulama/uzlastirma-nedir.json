@@ -43,7 +43,40 @@
    "alinti": [
     "ancak uzlaşan kişi uzlaşmadan yararlanır"
    ]
+  },
+  {
+   "iddia": "Geçiş hükmü",
+   "kanun": "CMK",
+   "madde": "geçici 8",
+   "alinti": [
+    "uzlaşmanın sağlanmış olduğu dosyalar bakımından",
+    "değişiklikten önceki hükümlerine göre sonuçlandırılır"
+   ]
+  },
+  {
+   "iddia": "Diğer kanunlar, kanuni temsilci, ulaşılamama, taşıt istisnası",
+   "kanun": "CMK",
+   "madde": "253",
+   "alinti": [
+    "kanunda açık hüküm bulunması gerekir",
+    "reşit olmaması halinde, uzlaşma teklifi kanunî temsilcilerine yapılır",
+    "uzlaştırma yoluna gidilmeksizin soruşturma sonuçlandırılır",
+    "takside bağlanması veya süreklilik arzetmesi halinde"
+   ]
+  },
+  {
+   "iddia": "Güveni kötüye kullanmada taşıt",
+   "kanun": "TCK",
+   "madde": "155",
+   "alinti": [
+    "Suçun konusunun motorlu kara, deniz veya hava taşıtı olması halinde"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-diger",
+  "tarih": "2026-12-27",
+  "ozet": "0d241816f69c896c5fbd9e8d51ef50fb0dc9e71d21fad19d9d13ae0903daef24"
+ }
 }

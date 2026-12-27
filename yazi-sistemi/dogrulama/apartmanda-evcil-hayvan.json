@@ -70,7 +70,21 @@
     "en az otuz gün süre vererek, aykırılığın giderilmesi, aksi takdirde sözleşmeyi feshedeceği konusunda yazılı bir ihtarda bulunur",
     "çekilmez olması durumlarında kiraya veren, yazılı bir bildirimle sözleşmeyi hemen feshedebilir"
    ]
+  },
+  {
+   "iddia": "Toplu yapıda yönetim planı değişikliği",
+   "kanun": "KMK",
+   "madde": "70",
+   "alinti": [
+    "toplu yapı temsilciler kurulu üyelerinin temsil ettikleri",
+    "tamsayısının üçte ikisinin oyu şarttır"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-diger",
+  "tarih": "2026-12-27",
+  "ozet": "72630bd4a5dfa655fd33f338d18ddeaa513369ef5ceca5b4547fcf4df432f97e"
+ }
 }

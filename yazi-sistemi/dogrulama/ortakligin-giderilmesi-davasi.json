@@ -140,7 +140,37 @@
    "alinti": [
     "elbirliği mülkiyetinin paylı mülkiyete dönüştürülmesi isteminde bulunduğu takdirde"
    ]
+  },
+  {
+   "iddia": "Cenin nedeniyle erteleme",
+   "kanun": "TMK",
+   "madde": "643",
+   "alinti": [
+    "mirasçı olabilecek bir cenin varsa paylaşma doğumuna kadar ertelenir"
+   ]
+  },
+  {
+   "iddia": "Terekenin paylaşılmasında kesin yetki",
+   "kanun": "HMK",
+   "madde": "11",
+   "alinti": [
+    "ölen kimsenin son yerleşim yeri mahkemesi kesin yetkilidir",
+    "Terekenin paylaşılmasına"
+   ]
+  },
+  {
+   "iddia": "Dönüştürmenin koşulu",
+   "kanun": "TMK",
+   "madde": "644",
+   "alinti": [
+    "Elbirliği mülkiyetinin devamını haklı kılacak bir itiraz ileri sürülmediği veya mirasçılardan biri belirlenen süre içinde paylaşma davası açmadığı takdirde"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-diger",
+  "tarih": "2026-12-27",
+  "ozet": "8163ac181db0cddac65e773e6bbb8a1b63d3f33fb17017411f4f8eb98f88f733"
+ }
 }

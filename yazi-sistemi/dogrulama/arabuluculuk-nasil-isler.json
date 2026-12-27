@@ -137,7 +137,53 @@
    "alinti": [
     "taraflarla arabulucu arasında sürecin devam ettirilmesi konusunda anlaşmaya varılıp bu durumun bir tutanakla belgelendirildiği tarihten itibaren işlemeye başlar"
    ]
+  },
+  {
+   "iddia": "Gizliliğin istisnası",
+   "kanun": "HUAK",
+   "madde": "5",
+   "alinti": [
+    "söz konusu bilgiler bir kanun hükmü tarafından emredildiği veya arabuluculuk süreci sonunda varılan anlaşmanın uygulanması ve icrası için gerekli olduğu ölçüde açıklanabilir"
+   ]
+  },
+  {
+   "iddia": "Şerhi verecek mahkeme",
+   "kanun": "HUAK",
+   "madde": "18",
+   "alinti": [
+    "arabulucunun görev yaptığı yer sulh hukuk mahkemesinden talep edilebilir",
+    "davanın görüldüğü mahkemeden talep edilebilir"
+   ]
+  },
+  {
+   "iddia": "Taşınmazda şerh mahkemesi",
+   "kanun": "HUAK",
+   "madde": "17/B",
+   "alinti": [
+    "bu şerh taşınmazın bulunduğu yer sulh hukuk mahkemesinden alınır"
+   ]
+  },
+  {
+   "iddia": "Taşınmazla ilgili belgede şerh mahkemesi",
+   "kanun": "HUAK",
+   "madde": "18/B",
+   "alinti": [
+    "bu şerh taşınmazla ilgili anlaşma belgeleri bakımından taşınmazın bulunduğu yer"
+   ]
+  },
+  {
+   "iddia": "Süreçte geçen süre",
+   "kanun": "HUAK",
+   "madde": "16",
+   "alinti": [
+    "zamanaşımı ve hak düşürücü sürelerin hesaplanmasında dikkate alınmaz"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-diger",
+  "tarih": "2026-12-27",
+  "ozet": "e0ccb7b3da73ccedc8bbfa24a1988d8d8b2bcf0c8bf80b19b9b772c15be98f6d"
+ }
 }

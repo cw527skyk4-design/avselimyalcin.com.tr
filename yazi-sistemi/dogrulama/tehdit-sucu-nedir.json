@@ -61,7 +61,28 @@
     "bu kapsama girmeyen bir başka suçla birlikte aynı mağdura karşı işlenmiş olması hâlinde de uzlaşma hükümleri uygulanmaz",
     "Ancak önödeme kapsamına giren bir suç ile uzlaştırma kapsamına giren bir suçun"
    ]
+  },
+  {
+   "iddia": "Haksız çıkar",
+   "kanun": "TCK",
+   "madde": "107",
+   "alinti": [
+    "haksız çıkar sağlamaya zorlayan kişi"
+   ]
+  },
+  {
+   "iddia": "Çocuklarda zamanaşımı",
+   "kanun": "TCK",
+   "madde": "66",
+   "alinti": [
+    "üçte ikisinin geçmesiyle kamu davası düşer"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-diger",
+  "tarih": "2026-12-27",
+  "ozet": "da390a11f2b08941132940ef305480b63358fe71d5601e91cae7f6041f354edd"
+ }
 }

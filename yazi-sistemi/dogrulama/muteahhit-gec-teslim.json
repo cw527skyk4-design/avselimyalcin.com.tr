@@ -134,7 +134,45 @@
     "Tüketici işlemi mahiyetinde olan ve taşınmazın aynından doğan uyuşmazlıklar",
     "Tüketici hakem heyetinin görevi kapsamında olan uyuşmazlıklar"
    ]
+  },
+  {
+   "iddia": "Tacir borçlunun indirim isteyememesi",
+   "kanun": "TTK",
+   "madde": "22",
+   "alinti": [
+    "Tacir sıfatını haiz borçlu",
+    "sözleşme cezasının indirilmesini mahkemeden isteyemez"
+   ]
+  },
+  {
+   "iddia": "Cezadan açık feragat",
+   "kanun": "TBK",
+   "madde": "179",
+   "alinti": [
+    "hakkından açıkça feragat etmiş veya ifayı çekincesiz olarak kabul etmiş olmadıkça"
+   ]
+  },
+  {
+   "iddia": "Ölüm veya kazançtan yoksunluk",
+   "kanun": "TKHK",
+   "madde": "45",
+   "alinti": [
+    "Tüketicinin ölmesi veya kazanç elde etmekten sürekli olarak yoksun kalması"
+   ]
+  },
+  {
+   "iddia": "Başkanlığa başvuru",
+   "kanun": "6306 s. K.",
+   "madde": "6",
+   "alinti": [
+    "Başkanlığa başvurularak yeni yapının yapım işine başlanıp başlanmadığının"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-diger",
+  "tarih": "2026-12-27",
+  "ozet": "c4a655afc9e8f711595577d84d1de88cec289d38e285c2120f7f71f2563e674a"
+ }
 }

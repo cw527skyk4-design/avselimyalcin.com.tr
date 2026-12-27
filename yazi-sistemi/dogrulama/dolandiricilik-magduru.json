@@ -145,7 +145,29 @@
    "alinti": [
     "rızası olmaksızın bunu kullanarak veya kullandırtarak kendisine veya başkasına yarar sağlarsa"
    ]
+  },
+  {
+   "iddia": "Savcının yazılı emriyle askı, hesap sahibinin başvurusu",
+   "kanun": "CMK",
+   "madde": "128/A",
+   "alinti": [
+    "savcısının yazılı emri üzerine askıya alınan hesapta",
+    "Hesap sahibi, askıya alma işleminin kaldırılması için Cumhuriyet başsavcılığına başvurabilir"
+   ]
+  },
+  {
+   "iddia": "Şikâyete bağlı suçlar uzlaştırmada",
+   "kanun": "CMK",
+   "madde": "253",
+   "alinti": [
+    "Soruşturulması ve kovuşturulması şikâyete bağlı suçlar"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-diger",
+  "tarih": "2026-12-27",
+  "ozet": "1f1e0c072715a3a6dfc25e0c3fd1ff8a33f339df8e0dc23f0c48ba764e9a8a93"
+ }
 }
