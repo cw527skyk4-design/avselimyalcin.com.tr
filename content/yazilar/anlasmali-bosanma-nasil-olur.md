@@ -28,7 +28,7 @@ Kanun, anlaşmanın iki başlığı kapsamasını arar: malî sonuçlar ve çocu
 | Tazminat ve nafakanın toptan mı, düzenli ödemeyle mi verileceği | (TMK m. 176) |
 | Velayet, çocukla görüşme ve çocuğun giderlerine katılma | (TMK m. 182) |
 
-Manevi tazminatın düzenli taksitler (irat) biçiminde ödenmesine karar verilemez (TMK m. 176). Eşlerin mal rejiminin tasfiyesinde ise bağlı oldukları rejimin hükümleri uygulanır (TMK m. 179).
+Manevi tazminatın düzenli ödeme (irat) biçiminde ödenmesine karar verilemez (TMK m. 176). Eşlerin mal rejiminin tasfiyesinde ise bağlı oldukları rejimin hükümleri uygulanır (TMK m. 179).
 
 ## Hâkim anlaşmayı değiştirebilir mi?
 
@@ -42,13 +42,13 @@ Eşler değişikliği kabul etmezse anlaşmalı boşanmanın şartı gerçekleş
 
 ## Bir yıl dolmadıysa veya anlaşma sağlanamadıysa
 
-Bu durumda boşanma, kanunda yazan sebeplerden birine dayanılarak istenebilir. Hâkimin, davanın dayandığı olayların varlığına vicdanen kanaat getirmesi gerekir. Eşlerin bu olaylar hakkındaki ikrarları (kabul beyanları) hâkimi bağlamaz (TMK m. 184). Anlaşmalı boşanmada ise bu son kural uygulanmaz (TMK m. 166).
+Bu durumda boşanma, kanunda yazan bir sebebe dayanılarak çekişmeli olarak istenebilir. Hâkimin, davanın dayandığı olayların varlığına vicdanen kanaat getirmesi gerekir. Eşlerin bu olaylar hakkındaki ikrarları (kabul beyanları) hâkimi bağlamaz (TMK m. 184). Anlaşmalı boşanmada ise bu son kural uygulanmaz (TMK m. 166).
 
 Çekişmeli olarak açılmış davada davalı eş davayı kabul ederse ve diğer şartlar da varsa anlaşmalı boşanma kararı verilebilir (TMK m. 166).
 
 ## Dava nerede açılır?
 
-Eşlerden birinin yerleşim yerindeki veya eşlerin davadan önce son defa altı aydan beri birlikte oturdukları yerdeki mahkeme yetkilidir (TMK m. 168). Davaya aile mahkemesi bakar (4787 s. K. m. 4).
+Eşlerden birinin yerleşim yerindeki veya eşlerin davadan önce son defa altı aydan beri birlikte oturdukları yerdeki mahkeme yetkilidir (TMK m. 168). Davaya aile mahkemesi bakar (4787 s. K. m. 4). Aile mahkemesi kurulamayan yerlerde bu görevi, belirlenen asliye hukuk mahkemesi yerine getirir (4787 s. K. m. 2).
 
 ## Karar ne zaman sonuç doğurur?
 

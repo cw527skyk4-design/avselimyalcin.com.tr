@@ -29,7 +29,7 @@ Yoksulluk sürüyor ama tarafların malî durumu değişmişse nafakanın kaldı
 
 ## Ödeyen taraf nafakayı kendisi kesebilir mi?
 
-Mahkeme kararı gereken hâllerde nafaka, karar verilinceye kadar kendiliğinden sona ermiş olmaz. Nafaka kararının gereğini yerine getirmeyen borçlu hakkında, alacaklının şikâyeti üzerine üç aya kadar tazyik hapsine (ödemeye zorlamak için uygulanan hapse) karar verilir (İİK m. 344).
+Mahkeme kararı gereken hâllerde nafaka, karar verilinceye kadar kendiliğinden sona ermiş olmaz. Nafaka kararının gereğini yerine getirmeyen borçlu hakkında ise alacaklının şikâyeti üzerine üç aya kadar tazyik hapsine (ödemeye zorlamak için uygulanan hapse) karar verilir (İİK m. 344).
 
 Borçlu nafakanın kaldırılması veya azaltılması için dava açmışsa, ileri sürdüğü sebepler göz önünde bulundurularak hapsin uygulanması bu davanın sonuna bırakılabilir (İİK m. 344). Bu, hâkime tanınmış bir yetkidir; dava açmak hapsin ertelenmesini tek başına sağlamaz.
 
@@ -41,7 +41,7 @@ O tarihe kadar mevcut hüküm yürürlüktedir. Bu yazının kontrol edildiği t
 
 ## Dava nerede açılır?
 
-Boşanmadan sonra açılacak nafaka davalarında nafaka alacaklısının yerleşim yeri mahkemesi yetkilidir (TMK m. 177). Davaya aile mahkemesi bakar (4787 s. K. m. 4).
+Boşanmadan sonra açılacak nafaka davalarında nafaka alacaklısının yerleşim yeri mahkemesi yetkilidir (TMK m. 177). Davaya aile mahkemesi bakar (4787 s. K. m. 4). Aile mahkemesi kurulamayan yerlerde bu görevi, belirlenen asliye hukuk mahkemesi yerine getirir (4787 s. K. m. 2).
 
 Dava dilekçesinde dayanılan olaylar ve her birinin hangi delille ispat edileceği gösterilir (HMK m. 119).
 

@@ -188,7 +188,28 @@
     "ancak alacaklıların rızasıyla takas edilebilir",
     "Nafaka ve işçi ücreti gibi, borçlunun ve ailesinin bakımı için zorunlu olup, özel niteliği gereği, doğrudan alacaklıya verilmesi gereken alacaklar"
    ]
+  },
+  {
+   "iddia": "Nafakada alt sınır uygulanmaz",
+   "kanun": "İİK",
+   "madde": "354",
+   "alinti": [
+    "Nafaka alacaklarına ilişkin takipler hariç"
+   ]
+  },
+  {
+   "iddia": "Uymayandan tahsil",
+   "kanun": "İİK",
+   "madde": "356",
+   "alinti": [
+    "icra dairesince maaşlarından veya sair mallarından alınır"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-aile-1",
+  "tarih": "2026-12-27",
+  "ozet": "296e984472cb20751705a19903ccc9244a863f259384898c9ccc97ba9aa6e7f2"
+ }
 }

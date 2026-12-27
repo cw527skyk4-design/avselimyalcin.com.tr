@@ -106,7 +106,20 @@
     "Nafaka kararlarında icranın geri bırakılmasına karar verilemez",
     "aile hukuku ve taşınmaz mal ile ilgili ayni haklara ilişkin kararlar kesinleşmedikçe yerine getirilemez"
    ]
+  },
+  {
+   "iddia": "Aile mahkemesi olmayan yer",
+   "kanun": "4787 s. K.",
+   "madde": "2",
+   "alinti": [
+    "belirlenen Asliye Hukuk Mahkemesince bakılır"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-aile-1",
+  "tarih": "2026-12-27",
+  "ozet": "bf2abfc04c27699392b20357e7aef8d5331804c72273818b780c4263ce6a65f3"
+ }
 }

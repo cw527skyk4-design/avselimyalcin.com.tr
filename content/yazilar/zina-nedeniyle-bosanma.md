@@ -5,7 +5,7 @@ kategori: Aile
 kontrol: 2026-12-27
 ---
 
-Eşlerden biri zina ederse diğer eş boşanma davası açabilir. Dava hakkı, zinayı öğrenmeden başlayarak altı ay ve her hâlde zina eyleminin üzerinden beş yıl geçmekle düşer. Affeden eşin dava hakkı yoktur (TMK m. 161).
+Eşlerden biri zina ederse diğer eş boşanma davası açabilir. Dava hakkı, zinayı öğrenmeden başlayarak altı ay ve her hâlde zina eyleminin üzerinden beş yıl geçmekle düşer. Affeden eşin dava hakkı yoktur (TMK m. 161). Madde zinayı ayrıca tanımlamaz.
 
 ## Dava ne kadar sürede açılır?
 
@@ -20,11 +20,11 @@ Hangisi önce dolarsa dava hakkı o anda düşer. Örnek olarak: Aldatma dört y
 
 ## Affetmek ne sonuç doğurur?
 
-Affeden eş, zinaya dayanarak boşanma davası açamaz (TMK m. 161). Kanun affın belli bir şekilde yapılmasını aramaz.
+Affeden eş, zinaya dayanarak boşanma davası açamaz (TMK m. 161). Madde, affın belli bir şekilde yapılmasını aramaz.
 
 ## Süre geçtiyse boşanma istenebilir mi?
 
-Zinaya dayanan dava hakkı düşmüş olsa da kanunda başka boşanma sebepleri vardır. Evlilik birliği, ortak hayatı sürdürmeleri eşlerden beklenmeyecek derecede temelinden sarsılmışsa her eş dava açabilir. Kanun bu sebep için ayrı bir dava süresi öngörmez. Davacının kusuru daha ağırsa davalının davaya itiraz hakkı vardır (TMK m. 166).
+Zinaya dayanan dava hakkı düşmüş olsa da kanunda başka boşanma sebepleri vardır. Evlilik birliği, ortak hayatı sürdürmeleri eşlerden beklenmeyecek derecede temelinden sarsılmışsa her eş dava açabilir. Madde bu sebep için genel bir dava süresi öngörmez. Davacının kusuru daha ağırsa davalının davaya itiraz hakkı vardır. İtiraz hakkın kötüye kullanılması niteliğindeyse ve evliliğin sürmesinde davalı ile çocuklar bakımından korunmaya değer bir yarar kalmamışsa yine de boşanmaya karar verilebilir (TMK m. 166).
 
 Eşler evlilik boyunca birbirine sadık kalmak zorundadır (TMK m. 185).
 
@@ -37,13 +37,13 @@ Kanun zina için belli bir delil türü aramaz. Hâkim kanıtları serbestçe ta
 - **İkrar tek başına bağlayıcı değildir.** Eşin aldattığını kabul etmesi hâkimi bağlamaz (TMK m. 184).
 - **Hukuka aykırı delil kullanılamaz.** Hukuka aykırı olarak elde edilmiş deliller, bir olayın ispatında dikkate alınamaz (HMK m. 189).
 
-Tanık da gösterilebilir. Tanık listesinde yer almayan kişi dinlenemez ve ikinci bir liste verilemez (HMK m. 240). Taraflardan birinin istemi üzerine duruşmanın gizli yapılmasına karar verilebilir (TMK m. 184).
+Tanık da gösterilebilir. Tanık listesinde yer almayan kişi dinlenemez ve ikinci bir liste verilemez (HMK m. 240). Liste için kesin süre verilmiş ve dinlenme günü belirlenmişse, liste vermemiş olan taraf tanığını o duruşmada hazır bulundurarak dinletebilir (HMK m. 243). Taraflardan birinin istemi üzerine duruşmanın gizli yapılmasına karar verilebilir (TMK m. 184).
 
 ## Zinanın mal paylaşımına etkisi var mı?
 
 Vardır. Edinilmiş mallara katılma rejiminde her eş, kural olarak diğer eşin artık değerinin (rejim sonunda hesaplanan net değerin) yarısı üzerinde hak sahibidir. Boşanma zina nedeniyle gerçekleşmişse hâkim, kusurlu eşin bu payının hakkaniyete uygun olarak azaltılmasına veya kaldırılmasına karar verebilir (TMK m. 236).
 
-Bu sonuç otomatik değildir; hâkimin takdirine bağlıdır. Kanun bu yetkiyi zina veya hayata kast nedeniyle boşanma için tanır (TMK m. 236). Boşanma başka bir sebebe dayanılarak gerçekleşmişse bu hüküm uygulanmaz.
+Bu sonuç otomatik değildir; hâkimin takdirine bağlıdır. Kanun bu yetkiyi zina veya hayata kast nedeniyle boşanma için tanır (TMK m. 236). Boşanma bu iki sebep dışında bir sebeple gerçekleşmişse maddedeki bu yetki söz konusu olmaz.
 
 ## Tazminat ve nafaka
 
@@ -53,7 +53,7 @@ Yoksulluk nafakası isteyebilmek için kusurun daha ağır olmaması gerekir (TM
 
 ## Velayet zinadan etkilenir mi?
 
-Kanun, zinayı velayete ilişkin ayrı bir ölçüt olarak saymaz. Mahkeme anne ve babayı olanak bulundukça dinler, onların haklarını ve çocukla kişisel ilişkilerini düzenler (TMK m. 182).
+Boşanmada çocuğun durumunu düzenleyen madde, zinayı ayrı bir ölçüt olarak saymaz. Mahkeme anne ve babayı olanak bulundukça dinler, onların haklarını ve çocukla kişisel ilişkilerini düzenler. Velayeti almayan eşin çocukla görüşmesinde çocuğun özellikle sağlık, eğitim ve ahlak bakımından yararları esas tutulur (TMK m. 182).
 
 ## Dava nerede açılır?
 

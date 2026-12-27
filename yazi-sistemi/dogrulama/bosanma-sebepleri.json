@@ -127,7 +127,28 @@
     "diğer eşe ait artık değerin yarısı üzerinde hak sahibi olurlar",
     "Zina veya hayata kast nedeniyle boşanma hâlinde hâkim, kusurlu eşin artık değerdeki pay oranının hakkaniyete uygun olarak azaltılmasına veya kaldırılmasına karar verebilir"
    ]
+  },
+  {
+   "iddia": "Ayrılık süresinin bitimi",
+   "kanun": "TMK",
+   "madde": "172",
+   "alinti": [
+    "Ortak hayat yeniden kurulmamışsa, eşlerden her biri boşanma davası açabilir"
+   ]
+  },
+  {
+   "iddia": "Ayrılık süresinin başlangıcı",
+   "kanun": "TMK",
+   "madde": "171",
+   "alinti": [
+    "Bu süre ayrılık kararının kesinleşmesiyle işlemeye başlar"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-aile-1",
+  "tarih": "2026-12-27",
+  "ozet": "fae11562ee4cedd69b6a317e47173c643bee6325e13e4a1a69c29fca4140b145"
+ }
 }

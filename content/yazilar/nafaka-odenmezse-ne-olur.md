@@ -11,15 +11,15 @@ Mahkeme kararıyla belirlenen nafaka ödenmezse alacaklı iki yola başvurabilir
 
 Alacaklı, nafaka kararıyla (ilamla) herhangi bir icra dairesine başvurabilir (İİK m. 34). İcra dairesi borçluya bir icra emri gönderir ve borcun yedi gün içinde ödenmesini ister. Bu sürede ödenmez ve icranın geri bırakılmasına dair bir karar da getirilmezse cebri icraya geçilir (İİK m. 32).
 
-İstinafa veya temyize başvurmak kararın icrasını durdurmaz ve nafaka kararlarında icranın geri bırakılmasına karar verilemez. Aile hukukuna ilişkin kararlar ise kesinleşmeden yerine getirilemez (HMK m. 350, 367).
+İstinafa veya temyize başvurmak kararın icrasını kural olarak durdurmaz ve nafaka kararlarında icranın geri bırakılmasına karar verilemez. Aynı maddeler, aile hukukuna ilişkin kararların kesinleşmedikçe yerine getirilemeyeceğini de söyler (HMK m. 350, 367). Boşanma kararıyla birlikte hükmedilen nafakada bu iki kuralın birlikte nasıl uygulanacağı maddelerde ayrıca açıklanmaz.
 
 ## Maaşa ve emekli aylığına haciz konabilir mi?
 
 Evet. İşçi ücretlerinde haciz kural olarak ücretin dörtte birini aşamaz; kanun nafaka alacaklılarının haklarını bu sınırdan saklı tutar (İş K. m. 35).
 
-Sosyal Güvenlik Kurumunun bağladığı gelir ve aylıklar kural olarak haczedilemez. Nafaka borçları bu yasağın istisnasıdır (5510 s. K. m. 93).
+Sosyal Güvenlik Kurumunun bağladığı gelir ve aylıklar kural olarak haczedilemez. Nafaka borçları bu yasağın istisnalarından biridir (5510 s. K. m. 93).
 
-İşveren, icra dairesinin yazısı üzerine haczedilen miktarı keserek icra dairesine gönderir (İİK m. 355). Kesmediği veya göndermediği para, ayrıca mahkeme kararı gerekmeden işverenden alınır (İİK m. 356).
+İşveren, icra dairesinin yazısı üzerine haczedilen miktarı keserek icra dairesine gönderir (İİK m. 355). Bu yükümlülüğe uymayanın kesmediği veya göndermediği para, ayrıca mahkeme kararı gerekmeden icra dairesince kendi maaşından veya diğer mallarından alınır (İİK m. 356).
 
 ## Başka alacaklılar varsa nafaka öne geçer mi?
 
@@ -40,7 +40,7 @@ Bu yolun başlıca kuralları şunlardır:
 - **İtiraz edilebilir.** Tazyik hapsi kararına karşı, tebliğinden itibaren iki hafta içinde itiraz yolu açıktır (İİK m. 353).
 - **Karar süresiz beklemez.** Kesinleştiği tarihten itibaren iki yıl geçtikten sonra yerine getirilmez (İİK m. 354).
 
-Şikâyetçi vazgeçerse veya borcun ödendiği sabit olursa ceza düşer (İİK m. 354).
+Şikâyetçi vazgeçerse veya borcun ödendiği sabit olursa ceza düşer. Kanun, düşük tutarlı takiplerde tazyik hapsi uygulanmayacağını söyler, ancak nafaka alacaklarını bu sınırın dışında tutar (İİK m. 354).
 
 ## Borçlu "ödeyemiyorum" derse ne olur?
 
@@ -50,7 +50,7 @@ Borçlu nafakanın kaldırılması veya azaltılması için dava açmışsa, ile
 
 ## Nafaka başka bir alacakla takas edilebilir mi?
 
-Nafaka gibi, bakım için zorunlu olup özel niteliği gereği doğrudan alacaklıya verilmesi gereken alacaklar ancak alacaklının rızasıyla takas edilebilir (TBK m. 144). Bu nedenle borçlu, "senin de bana borcun var" diyerek nafakayı tek taraflı olarak kesemez.
+Nafaka gibi, bakım için zorunlu olup özel niteliği gereği doğrudan alacaklıya verilmesi gereken alacaklar, takas hakkı doğduktan sonra ancak alacaklının rızasıyla takas edilebilir (TBK m. 144). Bu nedenle borçlu, "senin de bana borcun var" diyerek nafakayı tek taraflı olarak kesemez.
 
 ## Çocuk nafakası için güvence istenebilir mi?
 

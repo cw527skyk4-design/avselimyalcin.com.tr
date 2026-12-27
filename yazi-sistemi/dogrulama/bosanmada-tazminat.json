@@ -102,7 +102,20 @@
    "alinti": [
     "ondan fazlasına veya başka bir şeye karar veremez. Duruma göre, talep sonucundan daha azına karar verebilir"
    ]
+  },
+  {
+   "iddia": "Gelecek yıllar",
+   "kanun": "TMK",
+   "madde": "176",
+   "alinti": [
+    "gelecek yıllarda tarafların sosyal ve ekonomik durumlarına göre ne miktarda ödeneceğini karara bağlayabilir"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-aile-1",
+  "tarih": "2026-12-27",
+  "ozet": "b67a4b387d51ec43b83c59ba1e9b113471ada4a51afe1a638e125331ec846f6f"
+ }
 }

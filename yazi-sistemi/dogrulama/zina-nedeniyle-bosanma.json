@@ -103,7 +103,36 @@
     "dinlenilmesi istenen tanıkların adı ve soyadı ile tebliğe elverişli adreslerini içeren listeyi",
     "Bu listede gösterilmemiş olan kimseler tanık olarak dinlenemez ve ikinci bir liste verilemez"
    ]
+  },
+  {
+   "iddia": "Listesiz tanık",
+   "kanun": "HMK",
+   "madde": "243",
+   "alinti": [
+    "liste verilmemiş olsa dahi taraf, o duruşmada hazır bulundurursa tanıklar dinlenir"
+   ]
+  },
+  {
+   "iddia": "Kişisel ilişkide çocuğun yararı",
+   "kanun": "TMK",
+   "madde": "182",
+   "alinti": [
+    "çocuğun özellikle sağlık, eğitim ve ahlâk bakımından yararları esas tutulur"
+   ]
+  },
+  {
+   "iddia": "İtirazın sınırı",
+   "kanun": "TMK",
+   "madde": "166",
+   "alinti": [
+    "evlilik birliğinin devamında davalı ve çocuklar bakımından korunmaya değer bir yarar kalmamışsa boşanmaya karar verilebilir"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-aile-1",
+  "tarih": "2026-12-27",
+  "ozet": "993b0bc55dda6d2b4fbcb18f88885b70d2db8783aef509bab0d23c040d2706b8"
+ }
 }

@@ -91,7 +91,20 @@
     "sayılı Kararı ile bu fıkrada yer alan “…süresiz olarak…” ibaresi iptal edilmiştir",
     "dokuz ay sonra (30/6/2027) yürürlüğe gireceği hüküm altına alınmıştır"
    ]
+  },
+  {
+   "iddia": "Aile mahkemesi olmayan yer",
+   "kanun": "4787 s. K.",
+   "madde": "2",
+   "alinti": [
+    "belirlenen Asliye Hukuk Mahkemesince bakılır"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-aile-1",
+  "tarih": "2026-12-27",
+  "ozet": "d4f62bf2a39472fe4d734e03918da34636b8068e9e1f4cd67ce0693f1c3bb94a"
+ }
 }

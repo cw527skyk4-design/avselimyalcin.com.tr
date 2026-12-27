@@ -42,7 +42,7 @@ Maddi tazminatın toptan veya durumun gereklerine göre düzenli ödeme biçimin
 
 Düzenli ödenen maddi tazminat, alacaklının yeniden evlenmesi veya taraflardan birinin ölümü hâlinde kendiliğinden kalkar. Alacaklının evlenmeden fiilen evliymiş gibi yaşaması, yoksulluğunun ortadan kalkması veya haysiyetsiz hayat sürmesi hâlinde ise mahkeme kararıyla kaldırılır (TMK m. 176).
 
-Tarafların malî durumu değişirse veya hakkaniyet gerektirirse düzenli ödemenin artırılmasına ya da azaltılmasına karar verilebilir (TMK m. 176).
+Tarafların malî durumu değişirse veya hakkaniyet gerektirirse düzenli ödemenin artırılmasına ya da azaltılmasına karar verilebilir. Hâkim, istem hâlinde, gelecek yıllarda ne miktarda ödeneceğini de karara bağlayabilir (TMK m. 176).
 
 ## Boşanmadan sonra tazminat istenebilir mi?
 

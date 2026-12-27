@@ -128,7 +128,28 @@
     "dava dilekçesinin davalıya tebliğinden itibaren iki haftadır",
     "bir defaya mahsus olmak ve bir ayı geçmemek üzere ek bir süre verilebilir"
    ]
+  },
+  {
+   "iddia": "Cevaptan sonra ilk itiraz",
+   "kanun": "HMK",
+   "madde": "131",
+   "alinti": [
+    "cevap süresi dolmamış olsa bile ilk itirazlar ileri sürülemez"
+   ]
+  },
+  {
+   "iddia": "Ek süre",
+   "kanun": "HMK",
+   "madde": "127",
+   "alinti": [
+    "bir defaya mahsus olmak ve bir ayı geçmemek üzere ek bir süre verilebilir"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-aile-1",
+  "tarih": "2026-12-27",
+  "ozet": "708c7d2e00c99e27eb0fdef6578b2803fc8317a3831dc74aea947585225b9ad0"
+ }
 }

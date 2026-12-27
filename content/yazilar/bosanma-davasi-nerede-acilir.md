@@ -1,6 +1,6 @@
 ---
 baslik: Boşanma Davası Nerede Açılır?
-ozet: Boşanma davası eşlerden birinin yerleşim yerinde veya son altı aydır birlikte oturulan yerde, aile mahkemesinde açılır. Yetki itirazı.
+ozet: Boşanma davası, eşlerden birinin yerleşim yerinde veya davadan önce son defa altı aydan beri birlikte oturulan yerde, aile mahkemesinde açılır.
 kategori: Aile
 kontrol: 2026-12-27
 ---
@@ -35,7 +35,7 @@ Boşanmada yetkiyi düzenleyen hüküm birden fazla seçenek sunar ve yetkinin k
 - İtiraz eden taraf, yetkili mahkemeyi de bildirir. Birden fazla yetkili mahkeme varsa seçtiğini gösterir.
 - Süresi içinde ve usulüne uygun itiraz edilmezse davanın açıldığı mahkeme yetkili hâle gelir.
 
-Cevap süresi, dava dilekçesinin davalıya tebliğinden itibaren iki haftadır (HMK m. 127). Bu aşamada ileri sürülmeyen yetki itirazı sonradan dinlenmez (HMK m. 117).
+Cevap süresi, dava dilekçesinin davalıya tebliğinden itibaren iki haftadır; şartları varsa bir defaya mahsus, bir ayı geçmeyen ek süre verilebilir (HMK m. 127). Cevap dilekçesinde ileri sürülmeyen yetki itirazı sonradan dinlenmez (HMK m. 117). Cevap süresi dolmamış olsa bile, cevap dilekçesi verildikten sonra bu itiraz yapılamaz (HMK m. 131).
 
 ## Dava nasıl açılır?
 

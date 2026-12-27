@@ -20,7 +20,7 @@ Nafaka, bir kişinin geçimi veya bakımı için kanun gereği yapılan parasal 
 
 Boşanma veya ayrılık davası açılınca hâkim, dava süresince gerekli olan geçici önlemleri kendiliğinden alır. Eşlerin barınması ve geçimi ile çocukların bakımı bu önlemler arasındadır (TMK m. 169). Dava sırasında ödenmesine karar verilen nafakanın dayanağı budur.
 
-Boşanma davası olmadan da parasal katkı istenebilir. Birlikte yaşamaya ara verilmesi haklı bir sebebe dayanıyorsa hâkim, eşlerden birinin istemi üzerine birinin diğerine yapacağı parasal katkıyı belirler. Diğer eş haklı bir sebep olmadan birlikte yaşamaktan kaçınıyorsa da aynı istemde bulunulabilir (TMK m. 197).
+Boşanma davası olmadan da parasal katkı istenebilir. Birlikte yaşamaya ara verilmesi haklı bir sebebe dayanıyorsa hâkim, eşlerden birinin istemi üzerine birinin diğerine yapacağı parasal katkıyı belirler. Diğer eş haklı bir sebep olmadan birlikte yaşamaktan kaçınıyorsa veya ortak hayat başka bir sebeple olanaksız hâle gelmişse de aynı istemde bulunulabilir (TMK m. 197).
 
 ## Yoksulluk nafakası nedir?
 
@@ -34,20 +34,22 @@ Velayet kendisine verilmeyen eş, çocuğun bakım ve eğitim giderlerine gücü
 
 Anne ve babanın bakım borcu çocuk ergin olana kadar sürer. Çocuk ergin olduğu hâlde eğitimi devam ediyorsa, durum ve koşullara göre kendilerinden beklenebilecek ölçüde, eğitim bitene kadar bakmakla yükümlüdürler (TMK m. 328).
 
-Çocuk için nafaka yalnızca boşanmada söz konusu olmaz. Küçüğe fiilen bakan anne veya baba, diğerine karşı çocuk adına nafaka davası açabilir. Ayırt etme gücüne sahip olan küçük de bu davayı kendisi açabilir (TMK m. 329).
+Çocuk için nafaka yalnızca boşanmada söz konusu olmaz. Küçüğe fiilen bakan anne veya baba, diğerine karşı çocuk adına nafaka davası açabilir. Ayırt etme gücüne sahip olan küçük de bu davayı açabilir (TMK m. 329).
 
 ## Yardım nafakası nedir?
 
 Herkes, yardım etmediğinde yoksulluğa düşecek olan altsoyuna (çocuk, torun), üstsoyuna (anne, baba, büyükanne, büyükbaba) ve kardeşlerine nafaka vermekle yükümlüdür. Kardeşlerin yükümlülüğü, refah içinde bulunmalarına bağlıdır (TMK m. 364).
 
-Dava, mirasçılıktaki sıra göz önünde tutularak açılır. İstenebilecek olan, davacının geçinmesi için gerekli ve karşı tarafın malî gücüne uygun yardımdır (TMK m. 365).
+Dava, mirasçılıktaki sıra göz önünde tutularak açılır. İstenebilecek olan, davacının geçinmesi için gerekli ve karşı tarafın malî gücüne uygun yardımdır. Nafakanın yükümlülerin bir veya birkaçından istenmesi hakkaniyete aykırıysa hâkim onların yükümlülüğünü azaltabilir veya kaldırabilir (TMK m. 365).
 
 ## Nafaka nasıl ödenir ve değişir mi?
 
 Çocuk nafakası her ay peşin ödenir (TMK m. 330). Yoksulluk nafakasının toptan veya durumun gereklerine göre düzenli ödeme (irat) biçiminde verilmesine karar verilebilir (TMK m. 176).
 
+Düzenli ödenen yoksulluk nafakası, alacaklının yeniden evlenmesi veya taraflardan birinin ölümüyle kendiliğinden kalkar. Alacaklının evlenmeden fiilen evliymiş gibi yaşaması, yoksulluğunun ortadan kalkması veya haysiyetsiz hayat sürmesi hâlinde ise mahkeme kararıyla kaldırılır (TMK m. 176).
+
 Koşullar değişirse nafaka da değişebilir. Düzenli ödenen yoksulluk nafakası, tarafların malî durumunun değişmesi veya hakkaniyetin gerektirmesi hâlinde artırılabilir ya da azaltılabilir (TMK m. 176). Çocuk nafakasında durum değişirse hâkim, istem üzerine miktarı yeniden belirler veya nafakayı kaldırır (TMK m. 331).
 
 ## Hangi mahkemede istenir?
 
-Boşanma davası sürerken gerekli geçici önlemleri davaya bakan hâkim alır (TMK m. 169). Boşanmadan sonra açılacak nafaka davalarında nafaka alacaklısının yerleşim yeri mahkemesi yetkilidir (TMK m. 177). Yardım nafakasında taraflardan birinin yerleşim yeri mahkemesi yetkilidir (TMK m. 365).
+Boşanma davası sürerken gerekli geçici önlemleri davaya bakan hâkim alır (TMK m. 169). Boşanma davası olmadan, ayrı yaşama sırasında istenen katkıda eşlerden herhangi birinin yerleşim yeri mahkemesi yetkilidir. Eşlerin yerleşim yerleri farklıysa ve ikisi de istemde bulunmuşsa yetki, ilk başvuranın yerleşim yeri mahkemesinindir (TMK m. 201). Boşanmadan sonra açılacak nafaka davalarında nafaka alacaklısının yerleşim yeri mahkemesi yetkilidir (TMK m. 177). Yardım nafakasında taraflardan birinin yerleşim yeri mahkemesi yetkilidir (TMK m. 365).

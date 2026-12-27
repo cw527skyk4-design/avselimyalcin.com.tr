@@ -126,7 +126,46 @@
     "sayılı Kararı ile bu fıkrada yer alan “…süresiz olarak…” ibaresi iptal edilmiştir",
     "dokuz ay sonra (30/6/2027) yürürlüğe gireceği hüküm altına alınmıştır"
    ]
+  },
+  {
+   "iddia": "Ayrı yaşamada yetki",
+   "kanun": "TMK",
+   "madde": "201",
+   "alinti": [
+    "eşlerden herhangi birinin yerleşim yeri mahkemesidir",
+    "yetkili mahkeme ilk istemde bulunanın yerleşim yeri mahkemesidir"
+   ]
+  },
+  {
+   "iddia": "Hakkaniyete aykırılıkta azaltma",
+   "kanun": "TMK",
+   "madde": "365",
+   "alinti": [
+    "onların nafaka yükümlülüğünü azaltabilir veya kaldırabilir"
+   ]
+  },
+  {
+   "iddia": "Yoksulluk nafakasının sona ermesi",
+   "kanun": "TMK",
+   "madde": "176",
+   "alinti": [
+    "alacaklı tarafın yeniden evlenmesi ya da taraflardan birinin ölümü hâlinde kendiliğinden kalkar",
+    "sürmesi hâlinde mahkeme kararıyla kaldırılır"
+   ]
+  },
+  {
+   "iddia": "Ortak hayatın olanaksız hâle gelmesi",
+   "kanun": "TMK",
+   "madde": "197",
+   "alinti": [
+    "hayatın başka bir sebeple olanaksız hâle gelmesi üzerine de yukarıdaki istemlerde bulunabilir"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-aile-1",
+  "tarih": "2026-12-27",
+  "ozet": "8a25595c007d8c73739487833b0760fcdc818dcde941153a3c692d73f72109e8"
+ }
 }

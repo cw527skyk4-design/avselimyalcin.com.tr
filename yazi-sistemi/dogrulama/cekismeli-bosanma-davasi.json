@@ -230,7 +230,60 @@
    "alinti": [
     "İstinaf yoluna başvuru süresi iki haftadır. Bu süre, ilamın usulen taraflardan her birine tebliğiyle işlemeye başlar"
    ]
+  },
+  {
+   "iddia": "Listesiz tanık",
+   "kanun": "HMK",
+   "madde": "243",
+   "alinti": [
+    "liste verilmemiş olsa dahi taraf, o duruşmada hazır bulundurursa tanıklar dinlenir"
+   ]
+  },
+  {
+   "iddia": "Ek sürenin başlangıcı",
+   "kanun": "HMK",
+   "madde": "127",
+   "alinti": [
+    "cevap süresinin bitiminden itibaren işlemeye başlamak, bir defaya mahsus olmak ve bir ayı geçmemek üzere"
+   ]
+  },
+  {
+   "iddia": "İkinci dilekçelerde genişletme",
+   "kanun": "HMK",
+   "madde": "141",
+   "alinti": [
+    "cevap dilekçeleri ile serbestçe iddia veya savunmalarını genişletebilir yahut değiştirebilirler"
+   ]
+  },
+  {
+   "iddia": "Tek tarafın gelmesi",
+   "kanun": "HMK",
+   "madde": "150",
+   "alinti": [
+    "gelen tarafın talebi üzerine, yargılamaya gelmeyen tarafın yokluğunda devam edilir"
+   ]
+  },
+  {
+   "iddia": "Sözlü yargılamanın ertelenmesi",
+   "kanun": "HMK",
+   "madde": "186",
+   "alinti": [
+    "taraflardan birinin talebi üzerine duruşma iki haftadan az olmamak üzere ertelenir"
+   ]
+  },
+  {
+   "iddia": "Ayrılık kararı",
+   "kanun": "TMK",
+   "madde": "170",
+   "alinti": [
+    "ancak ortak hayatın yeniden kurulması olasılığı bulunduğu takdirde ayrılığa karar verilebilir"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-aile-1",
+  "tarih": "2026-12-27",
+  "ozet": "03f365cdfb1520e08eab6517793e769e30a31d06f632505de21e3d908825d71a"
+ }
 }

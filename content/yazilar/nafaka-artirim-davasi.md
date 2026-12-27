@@ -31,13 +31,13 @@ Durumun değişmesi hâlinde hâkim, istem üzerine nafaka miktarını yeniden b
 
 ## Davayı kim açar?
 
-Yoksulluk nafakasında davayı nafaka alan taraf açar. Çocuk nafakasında küçüğe fiilen bakan anne veya baba, diğerine karşı çocuk adına nafaka davası açabilir. Ayırt etme gücüne sahip olan küçük de bu davayı kendisi açabilir (TMK m. 329).
+Yoksulluk nafakasında davayı nafaka alan taraf açar. Çocuk nafakasında küçüğe fiilen bakan anne veya baba, diğerine karşı çocuk adına nafaka davası açabilir. Ayırt etme gücüne sahip olan küçük de bu davayı açabilir. Ayırt etme gücü olmayan küçük için dava, gereken hâllerde atanacak kayyım veya vasi tarafından da açılabilir (TMK m. 329).
 
 Çocuk ergin olduğunda anne ve babanın bakım borcu kural olarak biter. Eğitimi sürüyorsa, durum ve koşullara göre beklenebilecek ölçüde, eğitim sona erinceye kadar devam eder (TMK m. 328).
 
 ## Her yıl yeniden dava açmak gerekir mi?
 
-Gerekmeyebilir. Hâkim, istem hâlinde, nafakanın gelecek yıllarda ne miktarda ödeneceğini de karara bağlayabilir. Bunu yaparken tarafların sosyal ve ekonomik durumlarını esas alır. Bu imkân hem yoksulluk nafakası hem çocuk nafakası için vardır (TMK m. 176, 182, 330).
+Gerekmeyebilir. Hâkim, istem hâlinde, nafakanın gelecek yıllarda ne miktarda ödeneceğini de karara bağlayabilir. Bunu yaparken tarafların sosyal ve ekonomik durumlarını esas alır. Bu imkân yoksulluk nafakası, çocuk nafakası ve yakın akrabalar arasındaki yardım nafakası için vardır (TMK m. 176, 182, 330, 365).
 
 Burada iki nokta önemlidir. Hâkim bunu kendiliğinden yapmaz, istenmesi gerekir. Kanun belli bir artış oranı da göstermez; hâkime takdir yetkisi tanır.
 
@@ -64,4 +64,4 @@ Koşulların değiştiğini gösteren olaylar ve her birinin hangi delille ispat
 
 ## Evlilik sürerken bağlanan nafaka değişir mi?
 
-Boşanma olmadan, eşler ayrı yaşarken hâkimin belirlediği parasal katkı da değişebilir. Koşullar değiştiğinde hâkim, eşlerden birinin istemi üzerine kararında gerekli değişikliği yapar veya sebebi sona ermişse önlemi kaldırır (TMK m. 197, 200).
+Boşanma olmadan, eşler ayrı yaşarken hâkimin belirlediği parasal katkı da değişebilir. Koşullar değiştiğinde hâkim, eşlerden birinin istemi üzerine kararında gerekli değişikliği yapar veya sebebi sona ermişse önlemi kaldırır (TMK m. 197, 200). Bu istemde yetkili mahkeme, önlem kararını veren mahkemedir. İki eşin de yerleşim yeri değişmişse, herhangi birinin yeni yerleşim yeri mahkemesi yetkilidir (TMK m. 201).

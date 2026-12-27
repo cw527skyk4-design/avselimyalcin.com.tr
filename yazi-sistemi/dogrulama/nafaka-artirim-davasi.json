@@ -152,7 +152,37 @@
     "hangi delillerle ispat edileceği",
     "Açık bir şekilde talep sonucu"
    ]
+  },
+  {
+   "iddia": "Önlemin değiştirilmesinde yetki",
+   "kanun": "TMK",
+   "madde": "201",
+   "alinti": [
+    "önlem kararını veren mahkemedir",
+    "mahkeme eşlerden herhangi birinin yeni yerleşim yeri mahkemesidir"
+   ]
+  },
+  {
+   "iddia": "Kayyım veya vasi",
+   "kanun": "TMK",
+   "madde": "329",
+   "alinti": [
+    "kayyım veya vasi tarafından da açılabilir"
+   ]
+  },
+  {
+   "iddia": "Yardım nafakasında gelecek yıllar",
+   "kanun": "TMK",
+   "madde": "365",
+   "alinti": [
+    "tarafların sosyal ve ekonomik durumlarına göre ne miktarda ödeneceğini karara bağlayabilir"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-aile-1",
+  "tarih": "2026-12-27",
+  "ozet": "fbf2cd8adf5b8f0014ae014d1d89ae02812583873f1886293049433ff881392c"
+ }
 }
