@@ -42,7 +42,7 @@ Onay, yalnızca site sahibinin bu oturumda veya deponun başka bir oturumunda ya
 
 1. Yalnızca adı geçen ve durumu `hazir` olan yazılar için `node yazi-sistemi/sistem.mjs onayla <slug>…` çalıştır.
 2. `npx next build` ile yayın derlemesini al; onaylanmamış hiçbir yazının `out/yazilar/` içinde olmadığını gör.
-3. Commit'le, dala gönder, dalı `main` ile birleştir ve gönder.
-4. Yayın adreslerini bildir.
+3. Commit'le ve aynı commit'i önce `main` dalına, üretim derlemesi başladıktan sonra çalışma dalına gönder. Önce çalışma dalına giderse Vercel onu önizleme sayar ve üretim derlemesi başlatmaz.
+4. `https://avselimyalcin.com.tr/yazilar/` adresinin açıldığını gör, sonra yayın adreslerini bildir.
 
 Düzeltme isterse yazıyı düzelt, `kontrol` komutunu çalıştır, durumunu `hazir` bırak ve değişikliği göster. Onaylı bir yazı değişirse yeniden onaylanana kadar sitede görünmez.

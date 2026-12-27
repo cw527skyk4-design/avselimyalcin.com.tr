@@ -35,3 +35,4 @@ Bu dosyayı yönetici oturum günceller. Yazı ve okuma oturumlarının kendi no
 ### Yayın
 
 - 27.12.2026: Site sahibi yönetici oturumunda "yazıların hepsini yayınla, canlıya al" diyerek 100 yazıyı onayladı; `main` dalına gönderildi.
+- 27.12.2026, 09.42: `avselimyalcin.com.tr` alan adı bu deponun Vercel projesine (`avselimyalcin-com-tr-he3t`) değil, 22.12.2026 tarihli başka bir siteye bağlı görünüyor. Alan adı bu projeye taşınana kadar yazılar o adreste açılmaz.
