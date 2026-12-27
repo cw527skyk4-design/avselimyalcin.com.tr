@@ -1,0 +1,103 @@
+{
+ "yazan": "yaz-icra",
+ "iddialar": [
+  {
+   "iddia": "Haczedilemeyen malların listesi",
+   "kanun": "İİK",
+   "madde": "82",
+   "alinti": [
+    "Ekonomik faaliyeti, sermayesinden ziyade bedenî çalışmasına dayanan borçlunun mesleğini sürdürebilmesi için gerekli olan her türlü eşya",
+    "Borçlu çiftçi ise kendisinin ve ailesinin geçimi için zaruri olan arazi ve çift hayvanları ve nakil vasıtaları",
+    "sanat ve mesleki için lüzumlu olan alat ve edevat ve kitapları ve arabacı, kayıkçı, hamal gibi küçük nakliye erbabının geçimlerini temin eden nakil vasıtaları",
+    "bir süt veren mandası veya ineği veyahut üç keçi veya koyunu ve bunların üç aylık yem ve yataklıkları",
+    "Borçlunun ve ailesinin iki aylık yiyecek ve yakacakları",
+    "Vücut veya sıhhat üzerine ika edilen zararlar için tazminat olarak",
+    "Bir muavenet sandığı veya cemiyeti tarafından hastalık, zaruret ve ölüm gibi hallerde bağlanan maaşlar",
+    "ordu ve zabıta hizmetlerinde malül olanlara bağlanan emeklilik maaşları",
+    "Borçlunun haline münasip evi",
+    "Öğrenci bursları",
+    "Devlet malları ile mahsus kanunlarında haczi caiz olmadığı gösterilen mallar"
+   ]
+  },
+  {
+   "iddia": "Ev eşyası haczedilemez; para, altın ve benzeri kıymetli şeyler hariç",
+   "kanun": "İİK",
+   "madde": "82",
+   "alinti": [
+    "Para, kıymetli evrak, altın, gümüş, değerli taş, antika veya süs eşyası gibi kıymetli şeyler hariç olmak üzere, borçlu ve aynı çatı altında yaşayan aile bireylerine ait kişisel eşya ile ailenin ortak kullanımına hizmet eden tüm ev eşyası"
+   ]
+  },
+  {
+   "iddia": "İstisnalar: borcun eşya bedelinden doğması ve kıymetin fazla olması",
+   "kanun": "İİK",
+   "madde": "82",
+   "alinti": [
+    "2, 4, 5, 7 ve 12 numaralı bendlerdeki istisna, borcun bu eşya bedelinden doğmaması haline munhasırdır",
+    "(2), (4), (7) ve (12) numaralı bentlerinde sayılan malların kıymetinin fazla olması durumunda, bedelinden haline münasip bir kısmı, ihtiyacını karşılayabilmesi amacıyla borçluya bırakılmak üzere haczedilerek satılır"
+   ]
+  },
+  {
+   "iddia": "İcra memuru haczin caiz olup olmadığını değerlendirir",
+   "kanun": "İİK",
+   "madde": "82",
+   "alinti": [
+    "İcra memuru, haczi talep edilen mal veya hakların haczinin caiz olup olmadığını değerlendirir ve talebin kabulüne veya reddine karar verir"
+   ]
+  },
+  {
+   "iddia": "Maaş ve ücretler kısmen haczedilir; dörtte birden az olamaz; hacizler sıraya konur",
+   "kanun": "İİK",
+   "madde": "83",
+   "alinti": [
+    "borçlu ve ailesinin geçinmeleri için icra memurunca lüzumlu olarak takdir edilen miktar tenzil edildikten sonra haczolunabilir",
+    "haczolunacak miktar bunların dörtte birinden az olamaz",
+    "Birden fazla haciz var ise sıraya konur"
+   ]
+  },
+  {
+   "iddia": "Haczedilemezlikten önceden vazgeçme anlaşması geçersiz",
+   "kanun": "İİK",
+   "madde": "83/a",
+   "alinti": [
+    "82 ve 83 üncü maddelerde yazılı mal ve hakların haczolunabileceğine dair önceden yapılan anlaşmalar muteber değildir"
+   ]
+  },
+  {
+   "iddia": "İşçi ücretinin dörtte birinden fazlası haczedilemez; nafaka alacaklılarının hakları saklı",
+   "kanun": "İş K.",
+   "madde": "35",
+   "alinti": [
+    "İşçilerin aylık ücretlerinin dörtte birinden fazlası haczedilemez",
+    "Nafaka borcu alacaklılarının hakları saklıdır"
+   ]
+  },
+  {
+   "iddia": "Emekli aylığı Kurum alacakları ve nafaka dışında haczedilemez; rıza yoksa talep reddedilir",
+   "kanun": "5510 s. K.",
+   "madde": "93",
+   "alinti": [
+    "Gelir, aylık ve ödenekler; 88 inci maddeye göre takip ve tahsili gereken alacaklar ile nafaka borçları dışında haczedilemez",
+    "borçlunun muvafakati bulunmaması halinde, icra müdürü tarafından reddedilir"
+   ]
+  },
+  {
+   "iddia": "İcra işlemine karşı öğrenmeden itibaren yedi gün içinde icra mahkemesine şikâyet; hakkın yerine getirilmemesinde süre yok",
+   "kanun": "İİK",
+   "madde": "16",
+   "alinti": [
+    "kanuna muhalif olmasından veya hadiseye uygun bulunmamasından dolayı icra mahkemesine şikayet olunabilir. Şikayet bu muamelelerin öğrenildiği tarihten yedi gün içinde yapılır",
+    "Bir hakkın yerine getirilmemesinden veya sebepsiz sürüncemede bırakılmasından dolayı her zaman şikayet olunabilir"
+   ]
+  },
+  {
+   "iddia": "Haciz alacağa yetecek miktarla sınırlıdır; masrafını karşılamayacak şey haczedilmez",
+   "kanun": "İİK",
+   "madde": "85",
+   "alinti": [
+    "bütün alacaklarına yetecek miktarı haczolunur; ancak bu miktarı aşacak şekilde haciz yapılamaz",
+    "Hasılatı paraya çevirme masraflarını ve icabında muhafaza ve idare masraflarını tecavüz etmeyeceği muhakkak olan şeyler haczolunmaz"
+   ]
+  }
+ ],
+ "kararlar": []
+}

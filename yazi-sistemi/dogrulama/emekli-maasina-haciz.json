@@ -1,0 +1,85 @@
+{
+ "yazan": "yaz-icra",
+ "iddialar": [
+  {
+   "iddia": "Emekli aylığı Kurum alacakları ve nafaka dışında haczedilemez; rıza yoksa talep reddedilir",
+   "kanun": "5510 s. K.",
+   "madde": "93",
+   "alinti": [
+    "Gelir, aylık ve ödenekler; 88 inci maddeye göre takip ve tahsili gereken alacaklar ile nafaka borçları dışında haczedilemez",
+    "borçlunun muvafakati bulunmaması halinde, icra müdürü tarafından reddedilir"
+   ]
+  },
+  {
+   "iddia": "Kurumun prim ve diğer alacaklarında 6183 sayılı Kanun uygulanır",
+   "kanun": "5510 s. K.",
+   "madde": "88",
+   "alinti": [
+    "ödenmeyen prim ve diğer alacaklarının tahsilinde, 6183 sayılı Amme Alacaklarının Tahsil Usûlü Hakkında Kanunun 51 inci, 102 nci ve 106 ncı maddeleri hariç, diğer maddeleri uygulanır"
+   ]
+  },
+  {
+   "iddia": "Kamu alacağı takibinde emekli aylığı dörtte bir ile üçte bir arasında; asgari ücreti aşmayan gelirde en çok onda bir",
+   "kanun": "6183 s. K.",
+   "madde": "71",
+   "alinti": [
+    "emeklilik aylıkları, sigorta ve emeklilik sandıkları tarafından bağlanan gelirler kısmen haczolunabilir. Ancak haczolunacak miktar bunların üçte birinden çok dörtte birinden az olamaz",
+    "Asgari ücreti aşmayan aylık gelirlerin onda birinden fazlası haczolunamaz"
+   ]
+  },
+  {
+   "iddia": "Maaş ve ücretler kısmen haczedilir; dörtte birden az olamaz; hacizler sıraya konur",
+   "kanun": "İİK",
+   "madde": "83",
+   "alinti": [
+    "borçlu ve ailesinin geçinmeleri için icra memurunca lüzumlu olarak takdir edilen miktar tenzil edildikten sonra haczolunabilir",
+    "haczolunacak miktar bunların dörtte birinden az olamaz",
+    "Birden fazla haciz var ise sıraya konur"
+   ]
+  },
+  {
+   "iddia": "Haczedilemezlikten önceden vazgeçme anlaşması geçersiz",
+   "kanun": "İİK",
+   "madde": "83/a",
+   "alinti": [
+    "82 ve 83 üncü maddelerde yazılı mal ve hakların haczolunabileceğine dair önceden yapılan anlaşmalar muteber değildir"
+   ]
+  },
+  {
+   "iddia": "İcra işlemine karşı öğrenmeden itibaren yedi gün içinde icra mahkemesine şikâyet; hakkın yerine getirilmemesinde süre yok",
+   "kanun": "İİK",
+   "madde": "16",
+   "alinti": [
+    "kanuna muhalif olmasından veya hadiseye uygun bulunmamasından dolayı icra mahkemesine şikayet olunabilir. Şikayet bu muamelelerin öğrenildiği tarihten yedi gün içinde yapılır",
+    "Bir hakkın yerine getirilmemesinden veya sebepsiz sürüncemede bırakılmasından dolayı her zaman şikayet olunabilir"
+   ]
+  },
+  {
+   "iddia": "Eski 5434 sayılı Kanun aylıklarında eski hükümler uygulanmaya devam eder",
+   "kanun": "5510 s. K.",
+   "madde": "geçici 4",
+   "alinti": [
+    "5434 sayılı Kanunda kendileri için belirtilmiş olan şartları haiz oldukları müddetçe bunların ödenmesine devam olunur"
+   ]
+  },
+  {
+   "iddia": "Haczedilemeyen malların listesi",
+   "kanun": "İİK",
+   "madde": "82",
+   "alinti": [
+    "Ekonomik faaliyeti, sermayesinden ziyade bedenî çalışmasına dayanan borçlunun mesleğini sürdürebilmesi için gerekli olan her türlü eşya",
+    "Borçlu çiftçi ise kendisinin ve ailesinin geçimi için zaruri olan arazi ve çift hayvanları ve nakil vasıtaları",
+    "sanat ve mesleki için lüzumlu olan alat ve edevat ve kitapları ve arabacı, kayıkçı, hamal gibi küçük nakliye erbabının geçimlerini temin eden nakil vasıtaları",
+    "bir süt veren mandası veya ineği veyahut üç keçi veya koyunu ve bunların üç aylık yem ve yataklıkları",
+    "Borçlunun ve ailesinin iki aylık yiyecek ve yakacakları",
+    "Vücut veya sıhhat üzerine ika edilen zararlar için tazminat olarak",
+    "Bir muavenet sandığı veya cemiyeti tarafından hastalık, zaruret ve ölüm gibi hallerde bağlanan maaşlar",
+    "ordu ve zabıta hizmetlerinde malül olanlara bağlanan emeklilik maaşları",
+    "Borçlunun haline münasip evi",
+    "Öğrenci bursları",
+    "Devlet malları ile mahsus kanunlarında haczi caiz olmadığı gösterilen mallar"
+   ]
+  }
+ ],
+ "kararlar": []
+}

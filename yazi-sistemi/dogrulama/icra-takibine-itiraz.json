@@ -1,0 +1,138 @@
+{
+ "yazan": "yaz-icra",
+ "iddialar": [
+  {
+   "iddia": "Tebliğden itibaren yedi gün içinde icra dairesine dilekçeyle veya sözlü itiraz; kısmi itirazda miktar, imza inkârında açık beyan",
+   "kanun": "İİK",
+   "madde": "62",
+   "alinti": [
+    "ödeme emrinin tebliği tarihinden itibaren yedi gün içinde dilekçe ile veya sözlü olarak icra dairesine bildirmeye mecburdur",
+    "başka bir icra dairesine yapıldığı takdirde bu daire gereken masrafı itirazla birlikte alarak itirazı derhal yetkili icra dairesine gönderir",
+    "borçluya ait yurt içinde bir adresi itirazla birlikte bildirmek zorundadır",
+    "Borcun bir kısmına itiraz eden borçlunun o kısman cihet ve miktarını açıkca göstermesi lazımdır. Aksi takdirde itiraz edilmemiş sayılır",
+    "bunu itirazında ayrıca ve açıkça beyan etmelidir. Aksi takdirde icra takibi yönünden senetteki imzayı kabul etmiş sayılır",
+    "Borçluya, itiraz eylediğine dair bedava ve pulsuz bir belge verilir"
+   ]
+  },
+  {
+   "iddia": "Süresindeki itiraz takibi durdurur; kısmi itirazda kabul edilen kısım için devam eder",
+   "kanun": "İİK",
+   "madde": "66",
+   "alinti": [
+    "Müddeti içinde yapılan itiraz takibi durdurur",
+    "borcun yalnız bir kısmına itirazda bulunmuşsa takibe, kabul ettiği miktar için devam olunur"
+   ]
+  },
+  {
+   "iddia": "İtiraz sebepleri itirazın kaldırılması duruşmasında kural olarak değiştirilemez",
+   "kanun": "İİK",
+   "madde": "63",
+   "alinti": [
+    "senet metninden anlaşılanlar dışında, itiraz sebeplerini değiştiremez ve genişletemez"
+   ]
+  },
+  {
+   "iddia": "Yetki: HMK kuralları ve sözleşmenin yapıldığı yer; yetki itirazı esasla birlikte",
+   "kanun": "İİK",
+   "madde": "50",
+   "alinti": [
+    "takibe esas olan akdin yapıldığı icra dairesi de takibe yetkilidir",
+    "Yetki itirazı esas hakkındaki itirazla birlikte yapılır"
+   ]
+  },
+  {
+   "iddia": "Kambiyo takibinde on günde ödeme, beş günde icra mahkemesine itiraz veya şikâyet",
+   "kanun": "İİK",
+   "madde": "168",
+   "alinti": [
+    "Borcun ve takip masraflarının on gün içinde ödeme emrinde yazılı olan icra dairesine ait banka hesabına ödenmesi ihtarı",
+    "senet kambiyo senedi vasfını haiz değilse, beş gün içinde icra mahkemesine şikayet etmesi lüzumu",
+    "bunu beş gün içinde açıkça bir dilekçe ile icra mahkemesine bildirmesi",
+    "sebepleri ile birlikte beş gün içinde icra mahkemesine bir dilekçe ile bildirerek"
+   ]
+  },
+  {
+   "iddia": "Kambiyo takibinde borca itiraz satış dışındaki işlemleri durdurmaz",
+   "kanun": "İİK",
+   "madde": "169",
+   "alinti": [
+    "Bu itiraz satıştan başka icra takip muamelelerini durdurmaz"
+   ]
+  },
+  {
+   "iddia": "İmza itirazı satış dışındaki işlemleri durdurmaz; mahkeme ciddi görürse geçici durdurabilir",
+   "kanun": "İİK",
+   "madde": "170",
+   "alinti": [
+    "Bu itiraz satıştan başka icra takip muamelelerini durdurmaz",
+    "itirazı ciddi görmesi halinde alacaklıya tebliğe gerek görmeden itirazla ilgili kararına kadar icra takibinin geçici olarak durdurulmasına evrak üzerinde karar verebilir"
+   ]
+  },
+  {
+   "iddia": "İcra emrine karşı yedi gün içinde icra mahkemesine zamanaşımı, ödeme veya erteleme itirazı",
+   "kanun": "İİK",
+   "madde": "33",
+   "alinti": [
+    "borçlu yedi gün içinde dilekçe ile icra mahkemesine başvurarak borcun zamanaşımına uğradığı veya imhal veya itfa edildiği itirazında bulunabilir"
+   ]
+  },
+  {
+   "iddia": "İtirazın iptali davası: itirazın tebliğinden itibaren bir yıl, genel hükümlere göre ispat",
+   "kanun": "İİK",
+   "madde": "67",
+   "alinti": [
+    "itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağının varlığını ispat suretiyle itirazın iptalini dava edebilir"
+   ]
+  },
+  {
+   "iddia": "Bir yılı geçiren alacaklının genel hükümlere göre dava hakkı saklı",
+   "kanun": "İİK",
+   "madde": "67",
+   "alinti": [
+    "itirazın iptali süresini geçiren alacaklının umumi hükümler dairesinde alacağını dava etmek hakkı saklıdır"
+   ]
+  },
+  {
+   "iddia": "İtirazın kesin kaldırılması: belge şartı, altı ay, kaçırılırsa yeniden ilamsız takip yapılamaz, tazminat",
+   "kanun": "İİK",
+   "madde": "68",
+   "alinti": [
+    "imzası ikrar veya noterlikçe tasdik edilen borç ikrarını içeren bir senede yahut resmî dairelerin veya yetkili makamların yetkileri dahilinde ve usulüne göre verdikleri bir makbuz veya belgeye müstenitse",
+    "itirazın kendisine tebliği tarihinden itibaren altı ay içinde",
+    "yeniden ilâmsız takip yapılamaz",
+    "yüzde yirmiden aşağı olmamak üzere tazminata mahkûm edilir"
+   ]
+  },
+  {
+   "iddia": "İmzası inkâr edilen adi senette geçici kaldırma, altı ay; duruşmaya gelme zorunluluğu",
+   "kanun": "İİK",
+   "madde": "68/a",
+   "alinti": [
+    "Takibin dayandığı senet hususî olup, imza itiraz sırasında borçlu tarafından reddedilmişse, alacaklı itirazın kendisine tebliği tarihinden itibaren altı ay içinde itirazın geçici olarak kaldırılmasını isteyebilir",
+    "mazeretini daha önce bildirip tevsik etmediği takdirde, bizzat bulunmaya mecburdur",
+    "takip konusu alacağın yüzde onu oranında para cezasına mahkumiyetine karar verilir"
+   ]
+  },
+  {
+   "iddia": "Gecikmiş itiraz: kusursuz engel, engelin kalkmasından itibaren üç gün, paraya çevirme bitinceye kadar",
+   "kanun": "İİK",
+   "madde": "65",
+   "alinti": [
+    "Borçlu kusuru olmaksızın bir mani sebebiyle müddeti içinde itiraz edememiş ise paraya çevirme muamelesi bitinceye kadar itiraz edebilir",
+    "maniin kalktığı günden itibaren üç gün içinde, mazeretini gösterir delillerle birlikte itiraz ve sebeplerini",
+    "takibin tatilini tensip edebilir",
+    "Mazeretin kabulü halinde icra takibi durur"
+   ]
+  },
+  {
+   "iddia": "Menfi tespit davası takipten önce veya takip sırasında açılabilir; ödenen para için bir yıl içinde istirdat",
+   "kanun": "İİK",
+   "madde": "72",
+   "alinti": [
+    "Borçlu, icra takibinden önce veya takip sırasında borçlu bulunmadığını ispat için menfi tesbit davası açabilir",
+    "borçlu olmadığı bir parayı tamamen ödemek mecburiyetinde kalan şahıs, ödediği tarihten itibaren bir sene içinde"
+   ]
+  }
+ ],
+ "kararlar": []
+}

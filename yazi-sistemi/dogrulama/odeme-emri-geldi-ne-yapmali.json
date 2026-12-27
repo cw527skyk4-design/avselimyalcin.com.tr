@@ -1,0 +1,161 @@
+{
+ "yazan": "yaz-icra",
+ "iddialar": [
+  {
+   "iddia": "Ödeme emrinin içeriği: yedi gün içinde ödeme, itiraz veya mal beyanı",
+   "kanun": "İİK",
+   "madde": "60",
+   "alinti": [
+    "Borcun ve masrafların yedi gün içinde icra dairesine ait ödeme emrinde yazılı olan banka hesabına ödenmesi",
+    "Senet veya borca itirazını bildirmediği takdirde yukarda yazılı yedi günlük süre içinde 74 üncü maddeye göre mal beyanında bulunması",
+    "Borç ödenmez veya itiraz olunmazsa cebri icraya devam edileceği beyanını"
+   ]
+  },
+  {
+   "iddia": "Tebliğden itibaren yedi gün içinde icra dairesine dilekçeyle veya sözlü itiraz; kısmi itirazda miktar, imza inkârında açık beyan",
+   "kanun": "İİK",
+   "madde": "62",
+   "alinti": [
+    "ödeme emrinin tebliği tarihinden itibaren yedi gün içinde dilekçe ile veya sözlü olarak icra dairesine bildirmeye mecburdur",
+    "başka bir icra dairesine yapıldığı takdirde bu daire gereken masrafı itirazla birlikte alarak itirazı derhal yetkili icra dairesine gönderir",
+    "borçluya ait yurt içinde bir adresi itirazla birlikte bildirmek zorundadır",
+    "Borcun bir kısmına itiraz eden borçlunun o kısman cihet ve miktarını açıkca göstermesi lazımdır. Aksi takdirde itiraz edilmemiş sayılır",
+    "bunu itirazında ayrıca ve açıkça beyan etmelidir. Aksi takdirde icra takibi yönünden senetteki imzayı kabul etmiş sayılır",
+    "Borçluya, itiraz eylediğine dair bedava ve pulsuz bir belge verilir"
+   ]
+  },
+  {
+   "iddia": "Süresindeki itiraz takibi durdurur; kısmi itirazda kabul edilen kısım için devam eder",
+   "kanun": "İİK",
+   "madde": "66",
+   "alinti": [
+    "Müddeti içinde yapılan itiraz takibi durdurur",
+    "borcun yalnız bir kısmına itirazda bulunmuşsa takibe, kabul ettiği miktar için devam olunur"
+   ]
+  },
+  {
+   "iddia": "Kambiyo takibinde on günde ödeme, beş günde icra mahkemesine itiraz veya şikâyet",
+   "kanun": "İİK",
+   "madde": "168",
+   "alinti": [
+    "Borcun ve takip masraflarının on gün içinde ödeme emrinde yazılı olan icra dairesine ait banka hesabına ödenmesi ihtarı",
+    "senet kambiyo senedi vasfını haiz değilse, beş gün içinde icra mahkemesine şikayet etmesi lüzumu",
+    "bunu beş gün içinde açıkça bir dilekçe ile icra mahkemesine bildirmesi",
+    "sebepleri ile birlikte beş gün içinde icra mahkemesine bir dilekçe ile bildirerek"
+   ]
+  },
+  {
+   "iddia": "Kambiyo takibinde borca itiraz satış dışındaki işlemleri durdurmaz",
+   "kanun": "İİK",
+   "madde": "169",
+   "alinti": [
+    "Bu itiraz satıştan başka icra takip muamelelerini durdurmaz"
+   ]
+  },
+  {
+   "iddia": "İmza itirazı satış dışındaki işlemleri durdurmaz; mahkeme ciddi görürse geçici durdurabilir",
+   "kanun": "İİK",
+   "madde": "170",
+   "alinti": [
+    "Bu itiraz satıştan başka icra takip muamelelerini durdurmaz",
+    "itirazı ciddi görmesi halinde alacaklıya tebliğe gerek görmeden itirazla ilgili kararına kadar icra takibinin geçici olarak durdurulmasına evrak üzerinde karar verebilir"
+   ]
+  },
+  {
+   "iddia": "İcra emrinde yedi gün içinde ödeme; icranın geri bırakılması kararı getirilmedikçe cebri icra",
+   "kanun": "İİK",
+   "madde": "32",
+   "alinti": [
+    "Para borcuna veya teminat verilmesine dair olan ilam icra dairesine verilince icra memuru borçluya bir icra emri tebliğ eder",
+    "icranın geri bırakılmasına dair bir karar getirilmedikçe cebri icra yapılacağı"
+   ]
+  },
+  {
+   "iddia": "İcra emrine karşı yedi gün içinde icra mahkemesine zamanaşımı, ödeme veya erteleme itirazı",
+   "kanun": "İİK",
+   "madde": "33",
+   "alinti": [
+    "borçlu yedi gün içinde dilekçe ile icra mahkemesine başvurarak borcun zamanaşımına uğradığı veya imhal veya itfa edildiği itirazında bulunabilir"
+   ]
+  },
+  {
+   "iddia": "Kamu alacağında ödeme emri 15 gün süre verir",
+   "kanun": "6183 s. K.",
+   "madde": "55",
+   "alinti": [
+    "Amme alacağını vadesinde ödemiyenlere, 15 gün içinde borçlarını ödemeleri veya mal bildiriminde bulunmaları lüzumu bir “ödeme emri” ile tebliğ olunur"
+   ]
+  },
+  {
+   "iddia": "Taksitle ödeme taahhüdünün şartları; taksit sözleşmesi; taksit aksarsa takip devam eder",
+   "kanun": "İİK",
+   "madde": "111",
+   "alinti": [
+    "alacaklının satış talebinden evvel borcunu muntazam taksitlerle ödemeği taahüt eder ve birinci taksiti de derhal verirse icra muamelesi durur",
+    "borçlunun kafi miktar malı haczedilmiş bulunması ve her taksitin borcun dörtte biri miktarından aşağı olmaması ve nihayet aydan aya verilmesi ve müddetin üç aydan fazla olmaması şarttır",
+    "Borçlu ile alacaklının borcun taksitlendirilmesi için icra dairesinde yapacakları sözleşme",
+    "Taksitlerden biri zamanında verilmezse icra muamelesi ve süreler kaldığı yerden devam eder"
+   ]
+  },
+  {
+   "iddia": "Mal beyanının içeriği; yazılı veya sözlü",
+   "kanun": "İİK",
+   "madde": "74",
+   "alinti": [
+    "borcuna yetecek miktarın nevi ve mahiyet ve vasıflarını ve her türlü kazanç ve gelirlerini",
+    "yazı ile veya şifahen icra dairesine bildirmesidir"
+   ]
+  },
+  {
+   "iddia": "Mal beyanında bulunmayan borçlu bir defaya mahsus, en çok üç ay hapisle tazyik edilir",
+   "kanun": "İİK",
+   "madde": "76",
+   "alinti": [
+    "alacaklının talebi üzerine beyanda bulununcaya kadar icra mahkemesi hakimi tarafından bir defaya mahsus olmak üzere hapisle tazyik olunur",
+    "bu hapis üç ayı geçemez"
+   ]
+  },
+  {
+   "iddia": "Süre geçince haciz istenebilir; hak ödeme emrinin tebliğinden itibaren bir yılda düşer; UYAP üzerinden sorgu ve haciz",
+   "kanun": "İİK",
+   "madde": "78",
+   "alinti": [
+    "Ödeme emrindeki müddet geçtikten ve borçlu itiraz etmiş ise itirazı kaldırıldıktan sonra mal beyanını beklemeksizin alacaklı, haciz konmasını isteyebilir",
+    "borçlunun mal, hak veya alacağını sorgulayabilir",
+    "icra dairesi, tespit edilen mal, hak veya alacağı elektronik ortamda haczeder",
+    "Haciz istemek hakkı, ödeme emrinin tebliği tarihinden itibaren bir sene geçmekle düşer. İtiraz veya dava halinde bunların vukuundan hükmün katileşmesine kadar",
+    "dosya muameleden kaldırılır",
+    "Yeniden haciz istemek, alacaklı tarafından vukubulan yenileme talebinin borçluya tebliğine mütevakkıftır"
+   ]
+  },
+  {
+   "iddia": "Gecikmiş itiraz: kusursuz engel, engelin kalkmasından itibaren üç gün, paraya çevirme bitinceye kadar",
+   "kanun": "İİK",
+   "madde": "65",
+   "alinti": [
+    "Borçlu kusuru olmaksızın bir mani sebebiyle müddeti içinde itiraz edememiş ise paraya çevirme muamelesi bitinceye kadar itiraz edebilir",
+    "maniin kalktığı günden itibaren üç gün içinde, mazeretini gösterir delillerle birlikte itiraz ve sebeplerini",
+    "takibin tatilini tensip edebilir",
+    "Mazeretin kabulü halinde icra takibi durur"
+   ]
+  },
+  {
+   "iddia": "Menfi tespit davası takipten önce veya takip sırasında açılabilir; ödenen para için bir yıl içinde istirdat",
+   "kanun": "İİK",
+   "madde": "72",
+   "alinti": [
+    "Borçlu, icra takibinden önce veya takip sırasında borçlu bulunmadığını ispat için menfi tesbit davası açabilir",
+    "borçlu olmadığı bir parayı tamamen ödemek mecburiyetinde kalan şahıs, ödediği tarihten itibaren bir sene içinde"
+   ]
+  },
+  {
+   "iddia": "Takip masrafları borçluya aittir; alacaklı peşin öder",
+   "kanun": "İİK",
+   "madde": "59",
+   "alinti": [
+    "Takip masrafları borçluya aittir. Alacaklı, yapılmasını talep ettiği muamelenin masrafını"
+   ]
+  }
+ ],
+ "kararlar": []
+}
