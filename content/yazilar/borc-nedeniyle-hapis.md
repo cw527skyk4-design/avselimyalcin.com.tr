@@ -1,13 +1,13 @@
 ---
 baslik: "Borç Nedeniyle Hapis Cezası Olur mu?"
-ozet: "Yalnızca borcunu ödeyemediği için kimse hapsedilemez. Mal beyanı, taksit taahhüdü ve nafaka gibi yükümlülüklere uymamak ise hapse yol açabilir."
+ozet: "Yalnızca borcunu ödeyemediği için kimse hapsedilemez. Mal beyanı, taksit taahhüdü ve nafaka yükümlülüklerine uymamak ile karşılıksız çek ise hapse yol açabilir."
 kategori: İcra
 kontrol: 2026-12-27
 ---
 
 Hiç kimse, yalnızca sözleşmeden doğan bir borcunu ödeyemediği için özgürlüğünden yoksun bırakılamaz. Bu, anayasal bir kuraldır (Anayasa m. 38). Kredi, kredi kartı veya senet borcunun ödenememesi tek başına hapis sebebi değildir.
 
-Buna karşılık icra takibi sırasında kanunun yüklediği bazı görevlere uymamak veya nafaka kararını yerine getirmemek hapisle sonuçlanabilir.
+Buna karşılık icra takibi sırasında kanunun yüklediği bazı görevlere uymamak veya nafaka kararını yerine getirmemek hapisle sonuçlanabilir. Karşılıksız çekte ise ödenmeyen adli para cezası hapse çevrilir.
 
 ## Hangi davranışlar hapse yol açabilir?
 
@@ -60,6 +60,17 @@ Alacak miktarı, aylık en yüksek brüt asgari ücretin altında kalan takipler
 - **Ödeme veya vazgeçme.** Şikâyete bağlı icra suçlarında alacaklı vazgeçer veya borcun ödendiği belirlenirse dava ve ceza düşer (İİK m. 354).
 - **İki yıllık süre.** Tazyik veya disiplin hapsi kararı, kesinleştiği tarihten itibaren iki yıl geçtikten sonra uygulanmaz (İİK m. 354).
 
-## Bu yazının kapsamı
+## Karşılıksız çek
 
-Vergi gibi kamu alacaklarında ayrı bir takip kanunu uygulanır. O kanunda da mal bildiriminde bulunmayan borçlu için üç ayı geçmeyen hapisle zorlama öngörülmüştür (6183 s. K. m. 55, 60). Karşılıksız çeke ilişkin yaptırımlar ise ayrı bir kanunda düzenlenir ve burada ele alınmamıştır.
+Karşılıksız çekin cezası doğrudan hapis değil, adli para cezasıdır. Kanuni ibraz (bankaya sunma) süresi içinde sunulan çek hakkında "karşılıksızdır" işlemi yapılmasına sebep olan kişiye, çeki elinde bulunduranın şikâyeti üzerine her çek için ayrı ceza verilir. Ceza, çekin karşılıksız kalan miktarından az olamaz (Çek K. m. 5).
+
+- **Hapse çevrilme.** Bu para cezası ödenmezse doğrudan hapse çevrilir; önce kamuya yararlı bir işte çalıştırma kararı verilmez (Çek K. m. 5).
+- **Sorumlu kişi.** Çekin karşılığını bankada bulundurmakla yükümlü olan, çek hesabının sahibidir. Hesap bir şirkete veya başka bir tüzel kişiye aitse bu yükümlülük, yönetim organının mali işlerle görevlendirilen üyesindedir. Böyle bir belirleme yoksa yönetim organını oluşturan kişilerdedir (Çek K. m. 5).
+- **Şikâyet.** Dava icra mahkemesinde görülür. İcra suçlarındaki üç aylık ve bir yıllık şikâyet süreleri burada da uygulanır (Çek K. m. 5; İİK m. 347).
+- **Çek yasağı.** Mahkeme ayrıca çek düzenleme ve çek hesabı açma yasağına hükmeder. Yargılama sürerken de bu yasağı tedbir olarak kendiliğinden koyar (Çek K. m. 5).
+- **Ödeme.** Çekin karşılıksız kalan bedeli, kanuni ibraz tarihinden itibaren işleyecek ticari temerrüt (gecikme) faiziyle birlikte tamamen ödenirse dava düşer. Mahkûmiyet kesinleşmişse hüküm bütün sonuçlarıyla ortadan kaldırılır (Çek K. m. 6).
+- **Vazgeçme.** Şikâyetten vazgeçilmesi de aynı sonucu doğurur (Çek K. m. 6).
+
+## Vergi gibi kamu borçları
+
+Kamu alacaklarında ayrı bir takip kanunu uygulanır. O kanunda da mal bildiriminde bulunmayan borçlu için üç ayı geçmeyen hapisle zorlama öngörülmüştür (6183 s. K. m. 55, 60).

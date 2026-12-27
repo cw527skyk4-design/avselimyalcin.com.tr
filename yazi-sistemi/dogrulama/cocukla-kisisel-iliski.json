@@ -1,5 +1,5 @@
 {
- "yazan": "yaz-aile-2",
+ "yazan": "yaz-ek",
  "iddialar": [
   {
    "iddia": "Uygun kişisel ilişki isteme hakkı",
@@ -144,12 +144,60 @@
    "alinti": [
     "uygulayan veya uygulama tehlikesi bulunan kişileri"
    ]
+  },
+  {
+   "iddia": "Kararı yerine getiren müdürlük, yetki ve uzmanlar",
+   "kanun": "5395 s. K.",
+   "madde": "41/A",
+   "alinti": [
+    "adli destek ve mağdur hizmetleri müdürlüklerince bu Kısım hükümlerine göre yerine getirilir",
+    "Müdürlük bulunmayan yerlerde bu Kısım kapsamında yer alan görevler, Adalet Bakanlığınca belirlenen hukuk mahkemeleri yazı işleri müdürlüğü tarafından yerine getirilir",
+    "çocuğun yerleşim yeri müdürlüğü yetkilidir",
+    "uzmanın bulunmadığı yerlerde ise öğretmen marifetiyle yerine getirilir"
+   ]
+  },
+  {
+   "iddia": "Kişisel ilişki kararının yerine getirilmesi: başvuru, bildirim, teslim emri, mazeret, kırk sekiz saat",
+   "kanun": "5395 s. K.",
+   "madde": "41/C",
+   "alinti": [
+    "yükümlüsü tarafından rızasıyla yerine getirilmediği takdirde hak sahibi, ilam veya tedbir kararının yerine getirilmesi için müdürlüğe başvurabilir",
+    "ilam veya tedbir kararında belirtilen gün ve saatte hak sahibine teslim edilmek üzere çocuğun müdürlük tarafından belirlenen yere getirilmesini derhâl bildirir",
+    "Yükümlüyle irtibat kurulamaz veya yükümlü çocuğu getirmeyeceğini beyan ederse yahut belirlenen yere getirmezse müdürlük, derhâl yükümlüye, çocukla kişisel ilişki kurulmasına dair bir teslim emri gönderir",
+    "teslim gününden önce müdürlüğe bildirimde bulunarak çocuğun müdürlükçe alınmasını talep etmesi gerektiği",
+    "bunun için yeniden emir çıkarılmayacağı",
+    "teslim saatinden en az kırk sekiz saat önce çocuğu teslim almaya geleceğini müdürlüğe",
+    "haklı bir mazeret olmaksızın art arda iki kez veya bir yılda üç kez gelmezse müdürlük tarafından dosyanın işlemden kaldırılmasına ve teslim emrinin hükümsüz hâle gelmesine karar verilir",
+    "çocuğu emirde belirtilen yere getirme zorunluluğu bulunmadığı yükümlüye bildirilir"
+   ]
+  },
+  {
+   "iddia": "Müdürlük işlemlerine karşı bir hafta içinde şikâyet",
+   "kanun": "5395 s. K.",
+   "madde": "41/E",
+   "alinti": [
+    "öğrenme veya tebliğ tarihinden itibaren bir hafta içinde, işlemi yapan müdürlüğün bulunduğu yer aile mahkemesine şikâyette bulunulabilir"
+   ]
+  },
+  {
+   "iddia": "Teslim emrine aykırılık ve çocuğu geri getirmeme: disiplin hapsi",
+   "kanun": "5395 s. K.",
+   "madde": "41/F",
+   "alinti": [
+    "Çocukla kişisel ilişki kurulmasına dair ilam veya tedbir kararlarının yerine getirilmesine ilişkin teslim emrine aykırı hareket edenler ile emrin gereğinin yerine getirilmesini engelleyenler, bir ay içinde yapılacak şikâyet üzerine, üç günden on güne kadar disiplin hapsiyle cezalandırılır",
+    "sürenin bitiminde çocuğu belirlenen yere getirmezse, bir ay içinde yapılacak şikâyet üzerine, fiil suç teşkil etse dahi, üç aya kadar disiplin hapsi ile cezalandırılır",
+    "işlemi yapan müdürlüğün bulunduğu yer aile mahkemesidir"
+   ]
+  },
+  {
+   "iddia": "Harç istisnası ve masrafların karşılanması",
+   "kanun": "5395 s. K.",
+   "madde": "41/H",
+   "alinti": [
+    "alınması gereken tüm harçlardan istisnadır",
+    "yapılacak tüm masraflar, avukatlık ücreti hariç, Adalet Bakanlığı bütçesinden karşılanır"
+   ]
   }
  ],
- "kararlar": [],
- "ikinciOkuma": {
-  "okuyan": "oku-aile-2",
-  "tarih": "2026-12-27",
-  "ozet": "ddb050dc10cea538138ad12986f2f60098f42b324cb56cb76216572694195558"
- }
+ "kararlar": []
 }

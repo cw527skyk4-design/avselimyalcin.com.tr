@@ -27,6 +27,23 @@ Boşanma davası açılınca hâkim, çocukların bakım ve korunmasına ilişki
 
 Her biri, diğerinin çocukla kişisel ilişkisini zedelemekten ve çocuğun eğitilip yetiştirilmesini engellemekten kaçınmakla yükümlüdür (TMK m. 324). Bu yükümlülük iki taraflıdır: velayet sahibi için de görüşme hakkı olan taraf için de geçerlidir.
 
+## Görüşme kararı nasıl yerine getirilir?
+
+Karara kendiliğinden uyulmazsa görüşme hakkı olan taraf, çocuğun yerleşim yerindeki adli destek ve mağdur hizmetleri müdürlüğüne başvurabilir. Müdürlük bulunmayan yerlerde bu görevi, Adalet Bakanlığının belirlediği hukuk mahkemesi yazı işleri müdürlüğü yapar (5395 s. K. m. 41/A, 41/C). Bu işlemlerden harç alınmaz. Avukatlık ücreti dışındaki masrafları Adalet Bakanlığı karşılar (5395 s. K. m. 41/H).
+
+Süreç şöyle işler (5395 s. K. m. 41/C):
+
+- **Bildirim.** Müdürlük, çocuğun yanında bulunduğu tarafa ulaşır ve çocuğun kararda yazılı gün ve saatte belirlenen yere getirilmesini bildirir.
+- **Teslim emri.** O kişiye ulaşılamazsa veya kişi çocuğu getirmezse kendisine teslim emri tebliğ edilir. Emir sonraki görüşmeler için de geçerlidir, yeniden çıkarılmaz.
+- **Mazeret.** Çocuğu getirmeye engel haklı bir mazereti olan kişi, teslim gününden önce müdürlüğe haber verip çocuğun müdürlükçe alınmasını istemelidir.
+- **Geleceğini bildirme.** Teslim emri tebliğ edildikten sonra görüşme hakkı olan taraf, çocuğu almaya geleceğini teslim saatinden en az kırk sekiz saat önce müdürlüğe bildirmek zorundadır. Bildirmezse çocuğu getirme zorunluluğu o görüşme için doğmaz. Geleceğini bildirdiği hâlde haklı mazereti olmadan art arda iki kez veya bir yılda üç kez gelmezse teslim emri hükümsüz hâle gelir.
+
+Teslimde psikolog, pedagog veya sosyal çalışmacı gibi bir uzman, uzman yoksa öğretmen görev alır (5395 s. K. m. 41/A).
+
+Teslim emrine uymayan veya gereğinin yapılmasını engelleyen kişiye üç günden on güne kadar disiplin hapsi verilir. Görüşme süresi bitince çocuğu belirlenen yere getirmeyen hak sahibi için ceza üç aya kadar disiplin hapsidir. İkisi de bir ay içinde yapılacak şikâyete bağlıdır; şikâyete aile mahkemesi bakar (5395 s. K. m. 41/F).
+
+Müdürlüğün işlemlerine karşı, öğrenme veya tebliğden itibaren bir hafta içinde aile mahkemesine şikâyette bulunulabilir (5395 s. K. m. 41/E).
+
 ## Çocuk gösterilmezse ne olur?
 
 Velayet kendisine bırakılan anne veya baba, görüşme düzenlemesinin gereklerini yerine getirmezse, çocuğun menfaatine aykırı olmamak kaydıyla velayet değiştirilebilir. Bu sonuç, kişisel ilişki kurulmasına dair kararda taraflara ihtar edilir (TMK m. 182, 324).
