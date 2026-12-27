@@ -1,0 +1,181 @@
+{
+ "yazan": "yaz-diger",
+ "iddialar": [
+  {
+   "iddia": "Sicilin düzeltilmesi davası; iyiniyetli üçüncü kişi ve tazminat",
+   "kanun": "TMK",
+   "madde": "1025",
+   "alinti": [
+    "bu yüzden aynî hakkı zedelenen kimse tapu sicilinin düzeltilmesini dava edebilir",
+    "her türlü tazminat istemi saklıdır"
+   ]
+  },
+  {
+   "iddia": "Yolsuz tescil ve bilen üçüncü kişi",
+   "kanun": "TMK",
+   "madde": "1024",
+   "alinti": [
+    "Bağlayıcı olmayan bir hukukî işleme dayanan veya hukukî sebepten yoksun bulunan tescil yolsuzdur",
+    "bunu bilen veya bilmesi gereken üçüncü kişi bu tescile dayanamaz"
+   ]
+  },
+  {
+   "iddia": "Ayırt etme gücü olmayanın fiili",
+   "kanun": "TMK",
+   "madde": "15",
+   "alinti": [
+    "ayırt etme gücü bulunmayan kimsenin fiilleri hukukî sonuç doğurmaz"
+   ]
+  },
+  {
+   "iddia": "Aldatma",
+   "kanun": "TBK",
+   "madde": "36",
+   "alinti": [
+    "diğerinin aldatması sonucu bir sözleşme yapmışsa, yanılması esaslı olmasa bile, sözleşmeyle bağlı değildir"
+   ]
+  },
+  {
+   "iddia": "Korkutma",
+   "kanun": "TBK",
+   "madde": "37",
+   "alinti": [
+    "korkutması sonucu bir sözleşme yapmışsa, sözleşmeyle bağlı değildir"
+   ]
+  },
+  {
+   "iddia": "Kesin hükümsüzlük",
+   "kanun": "TBK",
+   "madde": "27",
+   "alinti": [
+    "Kanunun emredici hükümlerine, ahlaka, kamu düzenine, kişilik haklarına aykırı"
+   ]
+  },
+  {
+   "iddia": "Resmî şekil",
+   "kanun": "TMK",
+   "madde": "706",
+   "alinti": [
+    "resmî şekilde düzenlenmiş bulunmalarına bağlıdır"
+   ]
+  },
+  {
+   "iddia": "İyiniyetli üçüncü kişinin korunması",
+   "kanun": "TMK",
+   "madde": "1023",
+   "alinti": [
+    "iyiniyetle dayanarak mülkiyet veya bir başka aynî hak kazanan üçüncü kişinin bu kazanımı korunur"
+   ]
+  },
+  {
+   "iddia": "Devletin sorumluluğu",
+   "kanun": "TMK",
+   "madde": "1007",
+   "alinti": [
+    "Tapu sicilinin tutulmasından doğan bütün zararlardan Devlet sorumludur"
+   ]
+  },
+  {
+   "iddia": "Bir yıl içinde bildirim",
+   "kanun": "TBK",
+   "madde": "39",
+   "alinti": [
+    "andan başlayarak bir yıl içinde sözleşme ile bağlı olmadığını bildirmez veya verdiği şeyi geri istemezse, sözleşmeyi onamış sayılır"
+   ]
+  },
+  {
+   "iddia": "On yıllık olağan zamanaşımı",
+   "kanun": "TMK",
+   "madde": "712",
+   "alinti": [
+    "davasız ve aralıksız olarak on yıl süreyle ve iyiniyetle sürdürürse, onun bu yolla kazanmış olduğu mülkiyet hakkına itiraz edilemez"
+   ]
+  },
+  {
+   "iddia": "Malikin kaçınması ve doğrudan tescil",
+   "kanun": "TMK",
+   "madde": "716",
+   "alinti": [
+    "malikin kaçınması hâlinde hâkimden, mülkiyetin hükmen geçirilmesini isteyebilir",
+    "mahkeme kararına dayanarak kazanan kişi tescili doğrudan doğruya yaptırabilir"
+   ]
+  },
+  {
+   "iddia": "Satış vaadi resmî şekle bağlı",
+   "kanun": "TBK",
+   "madde": "237",
+   "alinti": [
+    "resmî şekilde düzenlenmedikçe geçerli olmaz"
+   ]
+  },
+  {
+   "iddia": "Satış vaadini noter yapar",
+   "kanun": "Noterlik K.",
+   "madde": "60",
+   "alinti": [
+    "Taşınmaz satış vaadi sözleşmesi yapmak"
+   ]
+  },
+  {
+   "iddia": "Düzenleme şeklinde yapılır",
+   "kanun": "Noterlik K.",
+   "madde": "89",
+   "alinti": [
+    "gayrimenkul satış va'di"
+   ]
+  },
+  {
+   "iddia": "Yirmi yıllık olağanüstü zamanaşımı",
+   "kanun": "TMK",
+   "madde": "713",
+   "alinti": [
+    "davasız ve aralıksız olarak yirmi yıl süreyle ve malik sıfatıyla zilyetliğinde bulunduran kişi",
+    "maliki tapu kütüğünden anlaşılamayan veya yirmi yıl önce",
+    "Özel kanun hükümleri saklıdır"
+   ]
+  },
+  {
+   "iddia": "Asliye hukuk mahkemesi görevli",
+   "kanun": "HMK",
+   "madde": "2",
+   "alinti": [
+    "aksine bir düzenleme bulunmadıkça asliye hukuk mahkemesidir"
+   ]
+  },
+  {
+   "iddia": "Kesin yetki",
+   "kanun": "HMK",
+   "madde": "12",
+   "alinti": [
+    "taşınmazın bulunduğu yer mahkemesi kesin yetkilidir"
+   ]
+  },
+  {
+   "iddia": "İhtiyati tedbir",
+   "kanun": "HMK",
+   "madde": "389",
+   "alinti": [
+    "hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden"
+   ]
+  },
+  {
+   "iddia": "Şerh ve etkisi",
+   "kanun": "TMK",
+   "madde": "1010",
+   "alinti": [
+    "Çekişmeli hakların korunmasına ilişkin mahkeme kararları",
+    "sonradan kazanılan hakların sahiplerine karşı ileri sürülebilir"
+   ]
+  },
+  {
+   "iddia": "Mahkeme kararıyla tescilden önce kazanma",
+   "kanun": "TMK",
+   "madde": "705",
+   "alinti": [
+    "mülkiyet tescilden önce kazanılır",
+    "mülkiyetin tapu kütüğüne tescil edilmiş olmasına bağlıdır"
+   ]
+  }
+ ],
+ "kararlar": []
+}

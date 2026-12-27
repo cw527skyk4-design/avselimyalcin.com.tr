@@ -1,0 +1,140 @@
+{
+ "yazan": "yaz-diger",
+ "iddialar": [
+  {
+   "iddia": "Belirli günde ihtarsız temerrüt",
+   "kanun": "TBK",
+   "madde": "117",
+   "alinti": [
+    "Muaccel bir borcun borçlusu, alacaklının ihtarıyla temerrüde düşer",
+    "Borcun ifa edileceği gün, birlikte belirlenmiş"
+   ]
+  },
+  {
+   "iddia": "Gecikme zararı ve kusursuzluğun ispatı",
+   "kanun": "TBK",
+   "madde": "118",
+   "alinti": [
+    "temerrüde düşmekte kusuru olmadığını ispat etmedikçe, borcun geç ifasından dolayı alacaklının uğradığı zararı gidermekle yükümlüdür"
+   ]
+  },
+  {
+   "iddia": "Uygun süre verme",
+   "kanun": "TBK",
+   "madde": "123",
+   "alinti": [
+    "borcun ifa edilmesi için uygun bir süre verebilir"
+   ]
+  },
+  {
+   "iddia": "Süre gerekmeyen hâller",
+   "kanun": "TBK",
+   "madde": "124",
+   "alinti": [
+    "süre verilmesinin etkisiz olacağı anlaşılıyorsa",
+    "borcun ifası alacaklı için yararsız kalmışsa",
+    "ifanın artık kabul edilmeyeceği sözleşmeden anlaşılıyorsa"
+   ]
+  },
+  {
+   "iddia": "Seçimlik haklar",
+   "kanun": "TBK",
+   "madde": "125",
+   "alinti": [
+    "her zaman borcun ifasını ve gecikme sebebiyle tazminat isteme hakkına sahiptir",
+    "vazgeçtiğini hemen bildirerek, borcun ifa edilmemesinden doğan zararın giderilmesini isteyebilir veya sözleşmeden dönebilir",
+    "daha önce ifa ettikleri edimleri geri isteyebilirler"
+   ]
+  },
+  {
+   "iddia": "Teslim süresi en çok kırk sekiz ay",
+   "kanun": "TKHK",
+   "madde": "44",
+   "alinti": [
+    "sözleşme tarihinden itibaren kırk sekiz ayı geçemez",
+    "zilyetliğin devri hâlinde de devir ve teslim yapılmış sayılır"
+   ]
+  },
+  {
+   "iddia": "Çekincesiz kabulde gecikme cezası istenemez",
+   "kanun": "TBK",
+   "madde": "179",
+   "alinti": [
+    "hakkından açıkça feragat etmiş veya ifayı çekincesiz olarak kabul etmiş olmadıkça, asıl borçla birlikte cezanın ifasını da isteyebilir"
+   ]
+  },
+  {
+   "iddia": "Zarar olmasa da ceza; aşan zararda kusur ispatı",
+   "kanun": "TBK",
+   "madde": "180",
+   "alinti": [
+    "Alacaklı hiçbir zarara uğramamış olsa bile, kararlaştırılan cezanın ifası gerekir",
+    "kusuru bulunduğunu ispat etmedikçe aşan miktarı isteyemez"
+   ]
+  },
+  {
+   "iddia": "Aşırı cezanın indirilmesi",
+   "kanun": "TBK",
+   "madde": "182",
+   "alinti": [
+    "Hâkim, aşırı gördüğü ceza koşulunu kendiliğinden indirir"
+   ]
+  },
+  {
+   "iddia": "Teslim gününü beklemeden dönme",
+   "kanun": "TBK",
+   "madde": "473",
+   "alinti": [
+    "teslim için belirlenen günü beklemek zorunda olmaksızın sözleşmeden dönebilir"
+   ]
+  },
+  {
+   "iddia": "Yirmi dört ay içinde gerekçesiz dönme, kesinti ve iade",
+   "kanun": "TKHK",
+   "madde": "45",
+   "alinti": [
+    "sözleşme tarihinden itibaren yirmidört aya kadar tüketicinin herhangi bir gerekçe göstermeden sözleşmeden dönme hakkı vardır",
+    "yükümlülüklerini hiç ya da gereği gibi yerine getirmezse tüketiciden herhangi bir bedel talep edemez",
+    "en geç yüzseksen gün içinde tüketiciye geri verilir"
+   ]
+  },
+  {
+   "iddia": "Müteahhit kaynaklı duruşta fesih",
+   "kanun": "6306 s. K.",
+   "madde": "6",
+   "alinti": [
+    "bir yıl içinde yeni yapının yapım işine başlanmamış",
+    "en az altı aydır projenin bitirilmesini gerektirecek seviyede ekip ve ekipmanla inşai faaliyete devam edilmiyor ise",
+    "otuz gün süre verilerek işe başlaması veya devam etmesi gerektiği"
+   ]
+  },
+  {
+   "iddia": "Tüketici ve satıcı tanımı",
+   "kanun": "TKHK",
+   "madde": "3",
+   "alinti": [
+    "Ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi"
+   ]
+  },
+  {
+   "iddia": "Tüketici mahkemesi ve yetki",
+   "kanun": "TKHK",
+   "madde": "73",
+   "alinti": [
+    "davalarda tüketici mahkemeleri görevlidir",
+    "tüketicinin yerleşim yerinin bulunduğu yerdeki tüketici mahkemesinde de açılabilir"
+   ]
+  },
+  {
+   "iddia": "Arabuluculuk ve istisnalar",
+   "kanun": "TKHK",
+   "madde": "73/A",
+   "alinti": [
+    "dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır",
+    "Tüketici işlemi mahiyetinde olan ve taşınmazın aynından doğan uyuşmazlıklar",
+    "Tüketici hakem heyetinin görevi kapsamında olan uyuşmazlıklar"
+   ]
+  }
+ ],
+ "kararlar": []
+}

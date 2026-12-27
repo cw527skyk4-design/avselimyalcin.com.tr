@@ -1,0 +1,141 @@
+{
+ "yazan": "yaz-diger",
+ "iddialar": [
+  {
+   "iddia": "Hoş görülebilecek dereceyi aşan gürültü yasak",
+   "kanun": "TMK",
+   "madde": "737",
+   "alinti": [
+    "taşınmazın durumuna, niteliğine ve yerel âdete göre komşular arasında hoş görülebilecek dereceyi aşan",
+    "gürültü veya sarsıntı yaparak rahatsızlık vermek yasaktır"
+   ]
+  },
+  {
+   "iddia": "Gürültü kabahati ve karar verecek görevliler",
+   "kanun": "Kabahatler K.",
+   "madde": "36",
+   "alinti": [
+    "Başkalarının huzur ve sükununu bozacak şekilde gürültüye neden olan kişiye",
+    "bir ticarî işletmenin faaliyeti çerçevesinde işlenmesi halinde işletme sahibi",
+    "idarî para cezasına kolluk veya belediye zabıta görevlileri karar verir"
+   ]
+  },
+  {
+   "iddia": "Tutarlar her yıl artırılır",
+   "kanun": "Kabahatler K.",
+   "madde": "17",
+   "alinti": [
+    "İdarî para cezaları her takvim yılı başından geçerli olmak üzere"
+   ]
+  },
+  {
+   "iddia": "On beş gün içinde başvuru",
+   "kanun": "Kabahatler K.",
+   "madde": "27",
+   "alinti": [
+    "kararın tebliği veya tefhimi tarihinden itibaren en geç onbeş gün içinde"
+   ]
+  },
+  {
+   "iddia": "Hem kabahat hem suç ise",
+   "kanun": "Kabahatler K.",
+   "madde": "15",
+   "alinti": [
+    "Bir fiil hem kabahat hem de suç olarak tanımlanmış ise, sadece suçtan dolayı yaptırım uygulanabilir",
+    "suçtan dolayı yaptırım uygulanamayan hallerde kabahat dolayısıyla yaptırım uygulanır"
+   ]
+  },
+  {
+   "iddia": "Huzur ve sükûnu bozma suçu şikâyete bağlı",
+   "kanun": "TCK",
+   "madde": "123",
+   "alinti": [
+    "Sırf huzur ve sükûnunu bozmak maksadıyla bir kimseye ısrarla",
+    "gürültü yapılması",
+    "mağdurun şikayeti üzerine"
+   ]
+  },
+  {
+   "iddia": "Şikâyet süresi altı ay ve başlangıcı",
+   "kanun": "TCK",
+   "madde": "73",
+   "alinti": [
+    "altı ay içinde şikayette bulunmadığı takdirde soruşturma ve kovuşturma yapılamaz",
+    "fiili ve failin kim olduğunu bildiği veya öğrendiği günden başlar"
+   ]
+  },
+  {
+   "iddia": "Gürültüye neden olma suçu",
+   "kanun": "TCK",
+   "madde": "183",
+   "alinti": [
+    "başka bir kimsenin sağlığının zarar görmesine elverişli bir şekilde gürültüye neden olan kişi"
+   ]
+  },
+  {
+   "iddia": "Rahatsız etmeme yükümlülüğü, kiracıya da uygulanır",
+   "kanun": "KMK",
+   "madde": "18",
+   "alinti": [
+    "özellikle birbirini rahatsız etmemek",
+    "bağımsız bölümlerdeki kiracılara ve oturma"
+   ]
+  },
+  {
+   "iddia": "Yönetim planı bağlayıcı sözleşmedir",
+   "kanun": "KMK",
+   "madde": "28",
+   "alinti": [
+    "bütün kat maliklerini bağlıyan bir sözleşme hükmündedir"
+   ]
+  },
+  {
+   "iddia": "Hâkimin müdahalesi ve idari para cezası",
+   "kanun": "KMK",
+   "madde": "33",
+   "alinti": [
+    "başvurarak hâkimin müdahalesini isteyebilir",
+    "tesbit edeceği kısa bir süre içinde yerine getirilmesi lüzumunu",
+    "yerine getirmeyenlere, aynı mahkemece"
+   ]
+  },
+  {
+   "iddia": "Mülkiyetin sınırlarını aşan malike karşı dava",
+   "kanun": "TMK",
+   "madde": "730",
+   "alinti": [
+    "durumun eski hâline getirilmesini, tehlikenin ve uğradığı zararın giderilmesini dava edebilir"
+   ]
+  },
+  {
+   "iddia": "Kat mülkiyeti ve komşu hakkında arabuluculuk",
+   "kanun": "HUAK",
+   "madde": "18/B",
+   "alinti": [
+    "634 sayılı Kat Mülkiyeti Kanunundan kaynaklanan uyuşmazlıklar",
+    "Komşu hakkından kaynaklanan uyuşmazlıklar"
+   ]
+  },
+  {
+   "iddia": "Kiracının komşulara saygı borcu, ihtar ve fesih",
+   "kanun": "TBK",
+   "madde": "316",
+   "alinti": [
+    "komşulara gerekli saygıyı göstermekle yükümlüdür",
+    "en az otuz gün süre vererek, aykırılığın giderilmesi, aksi takdirde sözleşmeyi feshedeceği konusunda yazılı bir ihtarda bulunur",
+    "çekilmez olması durumlarında kiraya veren, yazılı bir bildirimle sözleşmeyi hemen feshedebilir"
+   ]
+  },
+  {
+   "iddia": "Mülkiyetin devri davası",
+   "kanun": "KMK",
+   "madde": "25",
+   "alinti": [
+    "mülkiyet hakkının kendilerine devredilmesini hakimden istiyebilirler",
+    "devamlı olarak bir yıl ısrar edilmesi",
+    "diğer kat maliklerinin sayı ve arsa payı çoğunluğuyla karar vermesine bağlıdır"
+   ]
+  }
+ ],
+ "kararlar": []
+}
