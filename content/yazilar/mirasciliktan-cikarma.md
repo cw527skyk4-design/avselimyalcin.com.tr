@@ -5,7 +5,7 @@ kategori: Miras
 kontrol: 2026-12-27
 ---
 
-Mümkündür, ancak yalnızca kanunda yazan sebeplerle. Halk arasında "evlatlıktan ret" denen işlemin miras hukukundaki karşılığı mirasçılıktan çıkarmadır. Mirasbırakan bunu ölüme bağlı bir tasarrufla, yani vasiyetname veya miras sözleşmesiyle yapar (TMK m. 510, 514). Sözle ya da şekle uymayan sıradan bir yazıyla "reddettim" demek bu sonucu doğurmaz.
+Mümkündür, ancak yalnızca kanunda yazan sebeplerle. Halk arasında "evlatlıktan ret" denen işlemin miras hukukundaki karşılığı mirasçılıktan çıkarmadır. Mirasbırakan bunu ölüme bağlı bir tasarrufla, yani vasiyetname veya miras sözleşmesiyle yapar (TMK m. 510, 514). Vasiyetname veya miras sözleşmesinin şekil şartlarına uymayan bir söz ya da yazıyla "reddettim" demek bu sonucu doğurmaz.
 
 ## Hangi sebeplerle çıkarma yapılabilir?
 
@@ -24,11 +24,11 @@ Dargınlık, görüşmeme veya yaşam tarzını beğenmeme kanunda ayrı bir seb
 
 Belirtilen sebebin gerçek olduğunu, çıkarmadan yararlanan mirasçı veya vasiyet alacaklısı (kendisine vasiyetle mal veya hak bırakılan kişi) ispat eder. İspat edilemezse ya da sebep hiç yazılmamışsa tasarruf, mirasçının saklı payı dışında yerine getirilir. Başka bir deyişle çıkarılan kişi saklı payını alır, fazlasını isteyemez (TMK m. 512).
 
-Mirasbırakan çıkarma sebebi hakkında açık bir yanılmaya düşmüşse çıkarma tamamen geçersiz olur (TMK m. 512).
+Mirasbırakan bu tasarrufu, çıkarma sebebi hakkında düştüğü açık bir yanılma yüzünden yapmışsa çıkarma geçersiz olur (TMK m. 512).
 
 ## Çıkarmanın sonucu nedir?
 
-Çıkarılan kişi mirastan pay alamaz ve tenkis davası (saklı payı aşan kazandırmaların indirilmesi davası) açamaz. Payı, kendisi mirasbırakandan önce ölmüş gibi altsoyuna geçer; altsoyu yoksa mirasbırakanın yasal mirasçılarına kalır. Mirasbırakan payın kime kalacağını farklı düzenlemişse o düzenleme uygulanır. Bu durumda da çıkarılanın altsoyu kendi saklı payını isteyebilir (TMK m. 511).
+Çıkarılan kişi mirastan pay alamaz ve tenkis davası (saklı payı zedeleyen kazandırmaların indirilmesi davası) açamaz. Payı, kendisi mirasbırakandan önce ölmüş gibi altsoyuna geçer; altsoyu yoksa mirasbırakanın yasal mirasçılarına kalır. Mirasbırakan payın kime kalacağını farklı düzenlemişse o düzenleme uygulanır. Bu durumda da çıkarılanın altsoyu kendi saklı payını isteyebilir (TMK m. 511).
 
 Örneğin çocuğunu mirasçılıktan çıkaran kişinin bu çocuktan torunları varsa, başka bir düzenleme yapılmadıkça pay torunlara geçer.
 

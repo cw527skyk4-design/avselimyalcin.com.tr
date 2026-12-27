@@ -41,13 +41,15 @@ Karar, mirasçının bu davayı ölenin yerine geçen kişi olarak değil, hakk�
 
 ## Tenkis davasından farkı nedir?
 
-Tenkis davası, saklı payı aşan kazandırmaların indirilmesini sağlar. Karara göre bu dava aslında geçerli olan işlemler için tanınmıştır; muvazaa davası ise işlemin geçersizliğine dayanır.
+Tenkis davası, mirasbırakanın serbestçe tasarruf edebileceği kısmı aşan kazandırmaların indirilmesini sağlar. Karara göre bu dava aslında geçerli olan işlemler için tanınmıştır; muvazaa davası ise işlemin geçersizliğine dayanır.
 
 | | Muvazaa davası | Tenkis davası |
 |---|---|---|
-| Dayanak | Satışın görünüşte olması, gizli bağışın şekle uymaması | Saklı payın aşılması |
+| Dayanak | Satışın görünüşte olması, gizli bağışın şekle uymaması | Saklı payın zedelenmesi |
 | Kim açabilir? | Miras hakkı çiğnenen her mirasçı | Saklı payının karşılığını alamayan mirasçı |
 | İşlemin durumu | Geçersiz | Geçerli |
+
+Karar, muvazaa davası hakkının o tarihteki kanunda geçerli sözleşmeler için tanınan tenkis ve mirasta iade (denkleştirme) haklarını etkilemeyeceğini de belirtir.
 
 Tenkis davasının dayanağı ve süresi kanunda ayrıca düzenlenmiştir (TMK m. 560, 571). Saklı pay kurallarını etkisiz kılmak amacıyla yapıldığı açık olan kazandırmalar tenkise tabidir (TMK m. 565).
 

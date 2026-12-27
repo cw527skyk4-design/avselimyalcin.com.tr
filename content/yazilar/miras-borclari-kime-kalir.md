@@ -19,11 +19,11 @@ Kendiliğinden bitmez. Alacaklı, borcun mirasçılar arasında bölünmesine ve
 
 ## Borçlardan sorumlu olmamak için hangi yollar var?
 
-**Mirasın reddi.** Miras, üç ay içinde reddedilebilir. Süre yasal mirasçılar için kural olarak ölümün öğrenildiği tarihte başlar (TMK m. 606). Ret, sulh mahkemesine sözlü veya yazılı beyanla yapılır (TMK m. 609). Mirasçı süre dolmadan tereke işlemlerine karışırsa veya tereke mallarını gizler ya da kendine mal ederse reddedemez (TMK m. 610).
+**Mirasın reddi.** Miras, üç ay içinde reddedilebilir. Süre yasal mirasçılar için kural olarak ölümün öğrenildiği tarihte başlar (TMK m. 606). Ret, sulh mahkemesine sözlü veya yazılı beyanla yapılır (TMK m. 609). Mirasçı süre dolmadan tereke işlemlerine karışırsa, olağan yönetimin veya ölenin işlerini yürütmek için gerekli olanın dışında işler yaparsa ya da tereke mallarını gizler veya kendine mal ederse reddedemez (TMK m. 610).
 
 **Borca batık miras.** Ölenin ödeme güçsüzlüğü ölüm tarihinde açıkça belli veya resmen tespit edilmişse miras reddedilmiş sayılır (TMK m. 605).
 
-**Resmî defter tutulması.** Mirası reddetme hakkı olan her mirasçı, bir ay içinde sulh hâkiminden terekenin (ölenin bıraktığı mal, hak ve borçların bütününün) resmî defterinin tutulmasını isteyebilir (TMK m. 619). Defter tamamlanınca mirasçılar bir ay içinde beyanda bulunmaya çağrılır (TMK m. 626). Mirası deftere göre kabul eden mirasçıya yalnızca deftere yazılmış borçlar geçer; bunlardan kendi malvarlığıyla da sorumludur (TMK m. 628).
+**Resmî defter tutulması.** Mirası reddetme hakkı olan her mirasçı, bir ay içinde sulh hâkiminden terekenin (ölenin bıraktığı mal, hak ve borçların bütününün) resmî defterinin tutulmasını isteyebilir (TMK m. 619). Defteri inceleme süresi bitince mirasçılar bir ay içinde beyanda bulunmaya çağrılır (TMK m. 626). Bu sürede beyanda bulunmayan mirasçı, mirası deftere göre kabul etmiş sayılır (TMK m. 627). Mirası deftere göre kabul eden mirasçıya yalnızca deftere yazılmış borçlar geçer; bunlardan kendi malvarlığıyla da sorumludur (TMK m. 628).
 
 **Resmî tasfiye.** Her mirasçı, ret veya deftere göre kabul yerine resmî tasfiye isteyebilir. Bu hâlde mirasçılar tereke borçlarından sorumlu olmaz. Ancak mirasçılardan biri mirası kabul ederse bu istem dikkate alınmaz (TMK m. 632).
 
@@ -48,7 +48,7 @@ Mirasçı yoksa miras Devlete geçer (TMK m. 501). Devlet, deftere yazılan bor�
 | Mirasçının tutumu | Borçlardan sorumluluk |
 |---|---|
 | Süresinde ret | Kural olarak yok |
-| Süresi içinde hiçbir şey yapmamak | Bütün borçlardan, kendi mallarıyla da |
+| Defter istenmeden ret süresini geçirmek | Kural olarak bütün borçlardan, kendi mallarıyla da |
 | Resmî deftere göre kabul | Deftere yazılan borçlardan, kendi mallarıyla da |
 | Resmî tasfiye | Yok |
 

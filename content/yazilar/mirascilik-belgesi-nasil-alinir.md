@@ -53,7 +53,7 @@ Belgeyi noter vermişse, menfaati ihlal edilen kişi sulh hukuk mahkemesine itir
 
 Mirasçılık belgesi mirası kazandıran bir işlem değildir. Mirasçılar mirası ölümle birlikte, kanun gereğince kazanır (TMK m. 599). Belge, bu sıfatı göstermeye yarar.
 
-Mirası reddetmeyi düşünen mirasçı bakımından sınır, tereke (ölenin bıraktığı mal, hak ve borçların bütünü) üzerindeki işlemlerdir. Ret süresi dolmadan mirasçı olarak tereke işlemlerine karışan, tereke mallarını gizleyen veya kendine mal eden kişi mirası reddedemez (TMK m. 610).
+Mirası reddetmeyi düşünen mirasçı bakımından sınır, tereke (ölenin bıraktığı mal, hak ve borçların bütünü) üzerindeki işlemlerdir. Ret süresi dolmadan mirasçı olarak tereke işlemlerine karışan, olağan yönetimin veya ölenin işlerini yürütmek için gerekli olanın dışında işler yapan, tereke mallarını gizleyen veya kendine mal eden kişi mirası reddedemez (TMK m. 610).
 
 ## Belge nerede kullanılır?
 

@@ -155,7 +155,20 @@
     "sadece mirasın geçmesi anında kazandırmadan elinde kalanı geri vermekle yükümlüdür",
     "iyiniyetli olmayan zilyedin geri verme borcuna ilişkin hükümlere göre sorumlu olur"
    ]
+  },
+  {
+   "iddia": "Saklı paylı mirasçıya yapılan kazandırmada yalnız saklı payı aşan kısım tenkise tabidir",
+   "kanun": "TMK",
+   "madde": "561",
+   "alinti": [
+    "kazandırmaların onların saklı paylarını aşan kısmı orantılı olarak tenkise tâbi olur"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-miras",
+  "tarih": "2026-12-27",
+  "ozet": "0d7de4d049a51603951a7256607720ddf1fb541ee793fb1b776faa15ac69006d"
+ }
 }

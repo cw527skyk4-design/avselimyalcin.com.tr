@@ -74,11 +74,13 @@
    ]
   },
   {
-   "iddia": "Okuyamayan veya imzalayamayan için memurun okuması",
+   "iddia": "Okuyamayan veya imzalayamayan için memurun okuması; Okuma üzerine beyan ve tanıkların imzası",
    "kanun": "TMK",
    "madde": "535",
    "alinti": [
-    "bizzat okuyamaz veya imzalayamazsa, memur vasiyetnameyi iki tanığın önünde ona okur"
+    "bizzat okuyamaz veya imzalayamazsa, memur vasiyetnameyi iki tanığın önünde ona okur",
+    "mirasbırakan vasiyetnamenin son arzularını içerdiğini beyan eder",
+    "yazarak veya yazdırarak altını imzalarlar"
    ]
   },
   {
@@ -91,21 +93,23 @@
    ]
   },
   {
-   "iddia": "Sözlü vasiyetin koşulları",
+   "iddia": "Sözlü vasiyetin koşulları; Tanık yasakları sözlü vasiyette de geçerlidir",
    "kanun": "TMK",
    "madde": "539",
    "alinti": [
     "yakın ölüm tehlikesi, ulaşımın kesilmesi, hastalık, savaş gibi olağanüstü durumlar yüzünden resmî veya el yazılı vasiyetname yapamıyorsa",
-    "son arzularını iki tanığa anlatır"
+    "son arzularını iki tanığa anlatır",
+    "okur yazar olma koşulu dışında, tanıklara ilişkin yasaklar, sözlü vasiyetteki tanıklar için de geçerlidir"
    ]
   },
   {
-   "iddia": "Sözlü vasiyetin belgelenmesi",
+   "iddia": "Sözlü vasiyetin belgelenmesi; Belgenin hemen yazılıp iki tanıkça imzalanması",
    "kanun": "TMK",
    "madde": "540",
    "alinti": [
     "vakit geçirmeksizin bir sulh veya asliye mahkemesine verirler",
-    "mirasbırakanın son arzularını bir tutanağa geçirtebilirler"
+    "mirasbırakanın son arzularını bir tutanağa geçirtebilirler",
+    "yer, yıl, ay ve günü de belirterek hemen yazar, bu belgeyi imzalar ve diğer tanığa imzalatır"
    ]
   },
   {
@@ -200,5 +204,10 @@
    ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-miras",
+  "tarih": "2026-12-27",
+  "ozet": "0877be55e55f5aca36d8af64dda304d8b6be9c18f9ae2a9bed7c14abc250e98c"
+ }
 }

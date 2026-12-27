@@ -51,7 +51,7 @@ Mirasbırakan, vasiyetname veya miras sözleşmesiyle malvarlığı hakkında fa
 
 Birden çok mirasçı varsa paylaşmaya kadar aralarında bir ortaklık oluşur ve terekeye (ölenin bıraktığı mal, hak ve borçların bütününe) birlikte sahip olurlar (TMK m. 640). Aksine bir düzenleme yoksa mirasçılar paylaşmanın nasıl yapılacağını serbestçe kararlaştırır (TMK m. 646). Aralarında yapacakları paylaşma sözleşmesi yazılı olmalıdır (TMK m. 676).
 
-Anlaşma olmazsa her mirasçı, kural olarak her zaman sulh mahkemesinden paylaştırma isteyebilir. Bunun istisnası, sözleşme veya kanun gereği ortaklığı sürdürme yükümlülüğüdür (TMK m. 642).
+Anlaşma olmazsa her mirasçı, kural olarak her zaman sulh mahkemesinden paylaştırma isteyebilir. Bunun istisnası, sözleşme veya kanun gereği ortaklığı sürdürme yükümlülüğüdür (TMK m. 642). Taşınır ve taşınmazların paylaştırılmasına ilişkin uyuşmazlıkta dava açmadan önce arabulucuya başvurmak zorunludur (HUAK m. 18/B).
 
 ## Hangi tarihteki kanun uygulanır?
 

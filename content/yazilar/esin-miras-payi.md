@@ -28,7 +28,7 @@ Bu hak mal rejiminden doğan bir alacaktır, miras payı değildir. Eşin katıl
 
 Bir eşe miras kalan veya karşılıksız verilen mallar ise kişisel maldır; bu mallar artık değer hesabına girmez (TMK m. 220). Buna karşılık eş, ölenin kişisel mallarında da miras payı alır, çünkü miras ölenin malvarlığının tamamını kapsar (TMK m. 499, 599).
 
-Türk Medeni Kanunu 1 Ocak 2002'de yürürlüğe girmiştir (TMK m. 1029). Bu tarihten önce evlenen eşler arasında, o tarihe kadar tabi oldukları mal rejimi önceki dönem için geçerlidir (TMK Uygulama K. m. 10).
+Türk Medeni Kanunu 1 Ocak 2002'de yürürlüğe girmiştir (TMK m. 1029). Bu tarihten önce evlenen eşler arasında, o tarihe kadar tabi oldukları mal rejimi önceki dönem için geçerlidir. Eşler bir yıl içinde başka bir rejim seçmemişse, yürürlük tarihinden sonrası için yasal mal rejimini seçmiş sayılır (TMK Uygulama K. m. 10).
 
 ## Birlikte yaşanan ev eşe kalır mı?
 

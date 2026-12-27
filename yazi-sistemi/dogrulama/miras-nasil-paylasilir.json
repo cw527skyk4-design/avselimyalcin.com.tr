@@ -153,7 +153,21 @@
    "alinti": [
     "miras bırakanın ölümü tarihinde yürürlükte olan hükümlere göre belirlenir"
    ]
+  },
+  {
+   "iddia": "Paylaştırma davasından önce arabuluculuk dava şartıdır",
+   "kanun": "HUAK",
+   "madde": "18/B",
+   "alinti": [
+    "dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır",
+    "Taşınır ve taşınmazların paylaştırılmasına ve ortaklığın giderilmesine ilişkin uyuşmazlıklar"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-miras",
+  "tarih": "2026-12-27",
+  "ozet": "5b78faf44fa0c183f04155ff41eb16f77dc29866140e40bdcdf1ff544d13ff70"
+ }
 }

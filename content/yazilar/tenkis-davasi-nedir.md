@@ -1,6 +1,6 @@
 ---
 baslik: Tenkis Davası Nedir, Ne Zaman Açılır?
-ozet: Tenkis davası, saklı payı aşan vasiyet ve bağışların indirilmesini sağlar. Kimlerin açabileceği, süresi ve indirme sırası.
+ozet: Tenkis davası, saklı payı zedeleyen vasiyet ve bağışların indirilmesini sağlar. Kimlerin açabileceği, süresi ve indirme sırası.
 kategori: Miras
 kontrol: 2026-12-27
 ---
@@ -28,7 +28,7 @@ Vasiyetname ve miras sözleşmesi gibi ölüme bağlı tasarruflar tenkise tabid
 
 Son maddede bir yıllık sınır yoktur.
 
-## Saklı payın aşıldığı nasıl anlaşılır?
+## Saklı payın zedelendiği nasıl anlaşılır?
 
 Terekenin (ölenin bıraktığı mal, hak ve borçların bütününün) ölüm günündeki durumu esas alınır; borçlar ve kanunda sayılan giderler indirilir (TMK m. 507). Tenkise tabi sağlararası kazandırmalar hesaba eklenir (TMK m. 508).
 
@@ -38,7 +38,7 @@ Aşağıdaki sayılar yalnızca örnektir. Eşi olmayan ve iki çocuğu bulunan 
 
 Önce ölüme bağlı tasarruflardan indirilir. Bu yetmezse sağlararası kazandırmalara geçilir; en yeni tarihliden en eskiye doğru gidilir. Kamu tüzel kişileri ile kamuya yararlı dernek ve vakıflara yapılan kazandırmalar en son sıradadır (TMK m. 570).
 
-Ölüme bağlı kazandırmalar arasında indirme, mirasbırakanın başka bir arzusu tasarruftan anlaşılmadıkça orantılı yapılır (TMK m. 563).
+Ölüme bağlı kazandırmalar arasında indirme, mirasbırakanın başka bir arzusu tasarruftan anlaşılmadıkça orantılı yapılır (TMK m. 563). Kazandırma saklı paylı bir mirasçıya yapılmışsa yalnızca onun saklı payını aşan kısım indirime girer (TMK m. 561).
 
 Bölünemeyen bir malın vasiyeti tenkise tabi olursa, mal kendisine bırakılan kişinin seçim hakkı vardır. İndirilmesi gereken kısmın değerini ödeyip malı alabilir ya da tasarruf edilebilir kısmın değerini para olarak isteyebilir (TMK m. 564).
 

@@ -87,11 +87,12 @@
    ]
   },
   {
-   "iddia": "Önceki evliliklerde eski mal rejimi o döneme kadar geçerlidir",
+   "iddia": "Önceki evliliklerde eski mal rejimi o döneme kadar geçerlidir; Seçim yapılmazsa yürürlükten sonrası için yasal rejim",
    "kanun": "TMK Uygulama K.",
    "madde": "10",
    "alinti": [
-    "yürürlüğe girdiği tarihten önce evlenmiş olan eşler arasında bu tarihe kadar tâbi oldukları mal rejimi devam eder"
+    "yürürlüğe girdiği tarihten önce evlenmiş olan eşler arasında bu tarihe kadar tâbi oldukları mal rejimi devam eder",
+    "bir yıl içinde başka bir mal rejimi seçmedikleri takdirde, bu tarihten geçerli olmak üzere yasal mal rejimini seçmiş sayılırlar"
    ]
   },
   {
@@ -169,5 +170,10 @@
    ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-miras",
+  "tarih": "2026-12-27",
+  "ozet": "2a1ab63c1955a98fcba1ba563dfa921649ff6b396c5cce984457ce7749b25f2c"
+ }
 }

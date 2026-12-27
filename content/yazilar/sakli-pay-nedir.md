@@ -47,7 +47,7 @@ Terekenin (ölenin bıraktığı mal, hak ve borçların bütününün) ölüm g
 - Terekenin mühürlenmesi ve yazımı giderleri,
 - Ölenle birlikte yaşayan ve onun baktığı kişilerin üç aylık geçim giderleri.
 
-Mirasbırakanın sağken karşılıksız verdiği mallar, tenkise (saklı payı aşan kısmın indirilmesine) tabi oldukları ölçüde hesapta terekeye eklenir (TMK m. 508). Ölümden önceki bir yıl içinde yapılan bağışlamalar buna örnektir; âdet üzere verilen hediyeler bunun dışındadır (TMK m. 565).
+Mirasbırakanın sağken karşılıksız verdiği mallar, tenkise (serbest kısmı aşan kazandırmanın indirilmesine) tabi oldukları ölçüde hesapta terekeye eklenir (TMK m. 508). Ölümden önceki bir yıl içinde yapılan bağışlamalar buna örnektir; âdet üzere verilen hediyeler bunun dışındadır (TMK m. 565).
 
 ## Saklı paya aykırı vasiyetname geçersiz midir?
 

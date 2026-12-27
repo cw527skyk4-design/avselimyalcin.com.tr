@@ -27,15 +27,17 @@ Resmî vasiyetnameyi, iki tanığın katılmasıyla resmî memur düzenler. Bu m
 
 Vasiyet eden isteklerini memura bildirir. Memur metni yazar veya yazdırır, okuması için kendisine verir. Vasiyet eden okuyup imzalar; memur da tarih koyarak imzalar (TMK m. 533). Ardından vasiyet eden, metni okuduğunu ve son arzularını içerdiğini iki tanığa beyan eder. Tanıklar bu beyanı ve onu vasiyet yapmaya ehil gördüklerini yazarak veya yazdırarak imzalar. İçeriğin tanıklara bildirilmesi zorunlu değildir (TMK m. 534).
 
-Vasiyet eden okuyamıyor veya imza atamıyorsa memur metni iki tanığın önünde ona okur (TMK m. 535).
+Vasiyet eden okuyamıyor veya imza atamıyorsa memur metni iki tanığın önünde ona okur; vasiyet eden de metnin son arzularını içerdiğini beyan eder. Tanıklar bunları vasiyetnameye yazarak veya yazdırarak imzalar (TMK m. 535).
 
 ## Kimler tanık olamaz?
 
-Fiil ehliyeti bulunmayanlar, ceza mahkemesi kararıyla kamu hizmetinden yasaklı olanlar, okur yazar olmayanlar, vasiyet edenin eşi, üstsoy ve altsoy kan hısımları, kardeşleri ve bu kişilerin eşleri tanık olamaz. Vasiyetnameyle memura, tanıklara ve bunların maddede sayılan yakınlarına da kazandırma yapılamaz (TMK m. 536).
+Resmî vasiyetnamede fiil ehliyeti bulunmayanlar, ceza mahkemesi kararıyla kamu hizmetinden yasaklı olanlar, okur yazar olmayanlar, vasiyet edenin eşi, üstsoy ve altsoy kan hısımları, kardeşleri ve bu kişilerin eşleri tanık olamaz. Vasiyetnameyle memura, tanıklara ve bunların maddede sayılan yakınlarına da kazandırma yapılamaz (TMK m. 536).
 
 ## Sözlü vasiyet ne zaman mümkündür?
 
-Yakın ölüm tehlikesi, ulaşımın kesilmesi, hastalık veya savaş gibi olağanüstü bir durum yüzünden diğer iki yol kullanılamıyorsa sözlü vasiyet yapılabilir. Kişi son arzularını iki tanığa anlatır ve onlara bunu belgeleme görevi verir (TMK m. 539). Tanıklar bu beyanı yazıp vakit geçirmeden sulh veya asliye mahkemesine verir ya da mahkemede tutanağa geçirtir (TMK m. 540).
+Yakın ölüm tehlikesi, ulaşımın kesilmesi, hastalık veya savaş gibi olağanüstü bir durum yüzünden diğer iki yol kullanılamıyorsa sözlü vasiyet yapılabilir. Kişi son arzularını iki tanığa anlatır ve onlara bunu belgeleme görevi verir. Okur yazar olma koşulu dışında, tanıklara ilişkin yasaklar burada da geçerlidir (TMK m. 539).
+
+Tanıklardan biri bu beyanı yeri ve tarihiyle birlikte hemen yazar, ikisi de imzalar. Belgeyi vakit geçirmeden birlikte sulh veya asliye mahkemesine verirler. Bunun yerine vakit geçirmeden mahkemeye başvurup beyanı tutanağa da geçirtebilirler (TMK m. 540).
 
 Diğer şekillerde vasiyetname yapma olanağı doğarsa sözlü vasiyet, bu tarihten bir ay sonra hükümden düşer (TMK m. 541).
 
