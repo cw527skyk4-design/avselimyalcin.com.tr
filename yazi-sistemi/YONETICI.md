@@ -22,6 +22,7 @@ Bağlamı küçük tutmak için yazı dosyalarını açma.
    - `source_url`: `https://github.com/cw527skyk4-design/avselimyalcin.com.tr`
    - `source_revision` ve `outcome_branch`: çalışma dalı
    - `prompt`: `yazi-sistemi/KURALLAR.md dosyasını baştan sona oku ve uygula. Görev: yaz. Paket: kira. Etiket: yaz-kira. Dal: claude/festive-hamilton-f355jo. Örnek yazı: content/yazilar/kiraci-hangi-durumlarda-tahliye-edilir.md ve doğrulama dosyası. Türkçe çalış. Site sahibine soru sorma, işi yarıda bırakma; bitince "@parent" adresine tek cümle gönder.` (Görev, paket ve etiket duruma göre değişir; yarım kalan paket için etiket sonuna `-2` ekle.)
+   - `create_session` yanıtında "start was refused for a limit" yazıyorsa oturum açılmış ama başlamamıştır. Aynı paket için yenisini açma; başka bir oturum bitince o oturuma `send_message` ile tek mesaj gönder, başlasın.
 7. Bir oturum sınır yüzünden durduysa sınır yenilenince aynı paketi yeni oturumla sürdür; yazılmış dosyalar dalda durur.
 8. Devir notlarında (`yazi-sistemi/devir/`) atlanan konu varsa `konular.json` içinde o konuya `"disarida": "gerekçe"` ekle, yerine yazılan yedeğin `yedek` alanını kaldır, gönder.
 
