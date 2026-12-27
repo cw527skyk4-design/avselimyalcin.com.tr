@@ -25,6 +25,7 @@ Bu dosyayı yönetici oturum günceller. Yazı ve okuma oturumlarının kendi no
 
 ### Tarihi gelince yeniden bakılacak yazılar
 
+- 30/1/2027: `kapidan-satis-cayma` (TKHK 47/A'da kısmi iptal yürürlüğe giriyor; yazıdaki cümleler iptal edilen ibarelere dayanmıyor, yerine yeni düzenleme gelip gelmediğine bakılır).
 - 2/3/2027: `internetten-alinan-urun-iadesi`, `ayipli-mal-haklar` (TKHK 48/6-d iptali yürürlüğe giriyor).
 - 30/6/2027: `yoksulluk-nafakasi-ne-zaman-kalkar`, `nafaka-turleri-nelerdir` (TMK 175 iptali yürürlüğe giriyor).
 
@@ -37,3 +38,4 @@ Bu dosyayı yönetici oturum günceller. Yazı ve okuma oturumlarının kendi no
 - 27.12.2026: Site sahibi yönetici oturumunda "yazıların hepsini yayınla, canlıya al" diyerek 100 yazıyı onayladı; `main` dalına gönderildi.
 - 27.12.2026, 09.42: `avselimyalcin.com.tr` alan adı bu deponun Vercel projesine (`avselimyalcin-com-tr-he3t`) değil, 22.12.2026 tarihli başka bir siteye bağlı görünüyor. Alan adı bu projeye taşınana kadar yazılar o adreste açılmaz.
 - 27.12.2026: Alan adı bu projeye taşındı. Site haritasındaki 106 adresin hepsi `avselimyalcin.com.tr` üzerinde açılıyor.
+- 27.12.2026: Kurulum oturumu 100 yazının tamamını bir kez daha okudu, süre, oran ve ceza içeren şüpheli noktaları resmî metinle karşılaştırdı; düzeltme gerekmedi. Yayındaki 100 yazının metni onaylanan metinle aynı.
