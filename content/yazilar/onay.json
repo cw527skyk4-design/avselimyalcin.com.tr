@@ -1,1 +1,402 @@
-{}
+{
+  "abonelik-iptali": {
+    "tarih": "2026-12-27",
+    "ozet": "2c321992f01910978c4ba93834af62ebe51b2b2e4f8cf1ddf41d54f2867e57e8"
+  },
+  "aidat-odemeyen-komsu": {
+    "tarih": "2026-12-27",
+    "ozet": "fca54d50f9446ec7df049d4b9ae3bdadcad812e367e7c3dced75eab44777d502"
+  },
+  "aidati-kiraci-mi-oder": {
+    "tarih": "2026-12-27",
+    "ozet": "d91c8223703607e8f3dd420b256e1059f5c6d6807a723925c92f675cd595087b"
+  },
+  "aile-konutu-serhi": {
+    "tarih": "2026-12-27",
+    "ozet": "ff297cc44538b4d03f35cd1dc263ccc96c8bbff7b22678360260783c32b0099a"
+  },
+  "alt-kira-mumkun-mu": {
+    "tarih": "2026-12-27",
+    "ozet": "8943449b89764da68525452ef27a4941dd9df02a4d48b519d34b54991e71dbbe"
+  },
+  "anlasmali-bosanma-nasil-olur": {
+    "tarih": "2026-12-27",
+    "ozet": "bf2abfc04c27699392b20357e7aef8d5331804c72273818b780c4263ce6a65f3"
+  },
+  "apartmanda-evcil-hayvan": {
+    "tarih": "2026-12-27",
+    "ozet": "72630bd4a5dfa655fd33f338d18ddeaa513369ef5ceca5b4547fcf4df432f97e"
+  },
+  "arabuluculuk-nasil-isler": {
+    "tarih": "2026-12-27",
+    "ozet": "e0ccb7b3da73ccedc8bbfa24a1988d8d8b2bcf0c8bf80b19b9b772c15be98f6d"
+  },
+  "arabuluculuk-zorunlu-mu": {
+    "tarih": "2026-12-27",
+    "ozet": "a9c7c09c4efd6f361b5e4d1cdd61a016f504c9c0c73c0b2f9796c8a07c1285e1"
+  },
+  "arabuluculukta-anlasan-isci": {
+    "tarih": "2026-12-27",
+    "ozet": "4f0386158832d9abd11d77a31cfc24536ad596101d220bf2b34e34ed1726277a"
+  },
+  "arac-deger-kaybi": {
+    "tarih": "2026-12-27",
+    "ozet": "4ca637a513bf61cf5e411ab13a41dbb7ce58642d086bb83d94df212e13f9532b"
+  },
+  "ayipli-mal-haklar": {
+    "tarih": "2026-12-27",
+    "ozet": "df51782c2978963f23f17bae1459511364e18e80e65dd87e7f32bdc1b6dcc447"
+  },
+  "banka-hesabina-haciz": {
+    "tarih": "2026-12-27",
+    "ozet": "3273ff43236d0b43285cdb34670ab57f8345d6067216e1ab87741b8cb084d668"
+  },
+  "borc-kac-yilda-zamanasimina-ugrar": {
+    "tarih": "2026-12-27",
+    "ozet": "b726f3e772bd3ec8a3446d5b5956f70e6051379d8867a07967f8a18392f2b7a2"
+  },
+  "borc-nedeniyle-hapis": {
+    "tarih": "2026-12-27",
+    "ozet": "9f0aaa5def47b2d503f46eef0d5797ed3447cb6cb42d81178ee21f7a0d667c46"
+  },
+  "bosanma-davasi-nerede-acilir": {
+    "tarih": "2026-12-27",
+    "ozet": "708c7d2e00c99e27eb0fdef6578b2803fc8317a3831dc74aea947585225b9ad0"
+  },
+  "bosanma-sebepleri": {
+    "tarih": "2026-12-27",
+    "ozet": "fae11562ee4cedd69b6a317e47173c643bee6325e13e4a1a69c29fca4140b145"
+  },
+  "bosanmada-mal-paylasimi": {
+    "tarih": "2026-12-27",
+    "ozet": "0774d2db7293194d5717cae75920a02255e4adbc4338600202537200853921a2"
+  },
+  "bosanmada-tazminat": {
+    "tarih": "2026-12-27",
+    "ozet": "fae13fa0c1d9e837e54ef11bc993ec04e5f4db64e8360f9892d2cce3a57b721c"
+  },
+  "bosanmadan-sonra-soyadi": {
+    "tarih": "2026-12-27",
+    "ozet": "63eb63d4b01a1f84aaf370d7591cbfb5f19a18aa18a461e2fd46b31651f46cde"
+  },
+  "cekismeli-bosanma-davasi": {
+    "tarih": "2026-12-27",
+    "ozet": "03f365cdfb1520e08eab6517793e769e30a31d06f632505de21e3d908825d71a"
+  },
+  "cocukla-kisisel-iliski": {
+    "tarih": "2026-12-27",
+    "ozet": "8ebaec721e60a57d596ac4f060d9c33a698d1bc65e14e12b97dd237c062400d4"
+  },
+  "deneme-suresi-haklar": {
+    "tarih": "2026-12-27",
+    "ozet": "e6980991b8c66dff9328f4d2c57c2de55093ca915d28cb8d7af0219325a470b5"
+  },
+  "depozito-ne-zaman-geri-alinir": {
+    "tarih": "2026-12-27",
+    "ozet": "a225acf10156df7acfafd089552aeb7bb9048160514e658cf09a9685663dd66d"
+  },
+  "dolandiricilik-magduru": {
+    "tarih": "2026-12-27",
+    "ozet": "1f1e0c072715a3a6dfc25e0c3fd1ff8a33f339df8e0dc23f0c48ba764e9a8a93"
+  },
+  "emekli-maasina-haciz": {
+    "tarih": "2026-12-27",
+    "ozet": "a30cea46e6bb2a4fa0ffe63fec530c09a059ac3419e4bd88874bba69f4e89c2a"
+  },
+  "esin-miras-payi": {
+    "tarih": "2026-12-27",
+    "ozet": "2a1ab63c1955a98fcba1ba563dfa921649ff6b396c5cce984457ce7749b25f2c"
+  },
+  "ev-satilirsa-kiraci-cikar-mi": {
+    "tarih": "2026-12-27",
+    "ozet": "7c55370d73167ab35ee26a9bbbbf7ccca75119080a11341360936a410581d017"
+  },
+  "evdeki-esya-haczedilir-mi": {
+    "tarih": "2026-12-27",
+    "ozet": "950b41c2cdf4303feee41aa498df1275cc4ce4426af4be82e341dba9bd9c1dfd"
+  },
+  "evlat-edinmenin-sartlari": {
+    "tarih": "2026-12-27",
+    "ozet": "ab54ca00b012c674aaa594e4593b546ed07889c28561e71fc83dd44488bda28c"
+  },
+  "evlenen-kadin-kidem-tazminati": {
+    "tarih": "2026-12-27",
+    "ozet": "acb0fcdeb78b5a5120d1bd9acb39bf60e7cb07071c3f7300bcd12543d699a559"
+  },
+  "fazla-mesai-ucreti": {
+    "tarih": "2026-12-27",
+    "ozet": "ace4a8edab18b93581a7e39852192af8e3d3ab244410dcecf4fee8c36cda9fd3"
+  },
+  "garanti-suresinde-arizalanan-urun": {
+    "tarih": "2026-12-27",
+    "ozet": "56dea79a8c859b3d264bf68c812090017f40491b410c88aa5e9e0410cc9a41af"
+  },
+  "haczedilemeyen-mallar": {
+    "tarih": "2026-12-27",
+    "ozet": "7ad303a815e522aabb8226254896ea643fc2b7e3814d2be8e5fa45db78c359ed"
+  },
+  "hakaret-sucu-sikayet": {
+    "tarih": "2026-12-27",
+    "ozet": "5ae73344d5e6d5a0d424309f56a68d6c6efce81188e1e37fec09a1e77e46233e"
+  },
+  "hakli-nedenle-fesih-isci": {
+    "tarih": "2026-12-27",
+    "ozet": "2e259a93df365f6067e6a324938dd63916658606cd9c3cc8066222736ccaf170"
+  },
+  "ibraname-gecerli-mi": {
+    "tarih": "2026-12-27",
+    "ozet": "ee089d9d8b9ce66a8813f9500aabf208138a8155c6f6bd7735e1c8ecc792c012"
+  },
+  "icra-takibine-itiraz": {
+    "tarih": "2026-12-27",
+    "ozet": "3849187d02e11c1cc1794169d6afbbafa4475cb8b40e1f963d88662f9ae4216d"
+  },
+  "ihbar-suresi-ne-kadar": {
+    "tarih": "2026-12-27",
+    "ozet": "be31db390e70cf69f22bc4bafcc1bac99f0f00de09c91f8e536fbf6ab7fe76d2"
+  },
+  "ihtiyac-nedeniyle-tahliye": {
+    "tarih": "2026-12-27",
+    "ozet": "32ef301791103fc1bf5a55355330820bb035e2125869e440eaa2aa5505e8514d"
+  },
+  "ikinci-el-arac-ayipli-cikarsa": {
+    "tarih": "2026-12-27",
+    "ozet": "bfc494a47a86a8b3d68ef5c9c36605d040d180e90ee01d1a0e4b0d736de472a8"
+  },
+  "ilamsiz-icra-takibi": {
+    "tarih": "2026-12-27",
+    "ozet": "2a6b54507ab7e7f0f4e48800a616864ab883ce2b9e191857a81e8d0e6829470a"
+  },
+  "internetten-alinan-urun-iadesi": {
+    "tarih": "2026-12-27",
+    "ozet": "f8e989f4b8730b0ca640c81a00f9c5f8949f2c88b9419323c25661b7d4484be7"
+  },
+  "is-kazasi-gecirenin-haklari": {
+    "tarih": "2026-12-27",
+    "ozet": "26a5d2c22c55f778ea7288b5f47ccd40b2631dbdb8d7c62326a260055aeedc3e"
+  },
+  "ise-iade-davasi-sartlari": {
+    "tarih": "2026-12-27",
+    "ozet": "a08368e351cea14b5b8fac7a39eb4f0a70238719348cae6023940f652ea30499"
+  },
+  "istifa-eden-kidem-tazminati-alir-mi": {
+    "tarih": "2026-12-27",
+    "ozet": "b781e1c18573e90c992e9e25c2cb5e4dce023e0ffec3f904ee6ae019ec0812e4"
+  },
+  "isverenin-tazminatsiz-feshi": {
+    "tarih": "2026-12-27",
+    "ozet": "8ba2c745c3740acc107266b833d12da3377ddb9626c0ebd6454a5a738d6e257f"
+  },
+  "itirazin-iptali-davasi": {
+    "tarih": "2026-12-27",
+    "ozet": "10cf8118da1a471d3e3a30e0139c074afcc6f69e7d2d15d17cc69ed97cd83249"
+  },
+  "kapidan-satis-cayma": {
+    "tarih": "2026-12-27",
+    "ozet": "2c475f93450074fdb49d6b21fd559179708bb2ff3b7ae01a76fc6bf04f3cab4c"
+  },
+  "kentsel-donusumde-kiraci": {
+    "tarih": "2026-12-27",
+    "ozet": "023ed25103e899051af9dbe91204f39f24f1d06553c51242b7df31c96da02518"
+  },
+  "kidem-tazminati-hesaplama": {
+    "tarih": "2026-12-27",
+    "ozet": "012671e7f4cb52bf42a23f5071c8dac4d2e2203926af255690aa567056ad418b"
+  },
+  "kidem-tazminati-kimlere-odenir": {
+    "tarih": "2026-12-27",
+    "ozet": "b84939c1078b4c4eabbc6f859a150036760840dd9c3dc5e6627296658c5406ca"
+  },
+  "kira-artis-orani-nasil-hesaplanir": {
+    "tarih": "2026-12-27",
+    "ozet": "a2a0adb2a287f25d23e310a2e29705f03d2ffebb61ced61f547f34412bb8d358"
+  },
+  "kira-sozlesmesi-yazili-olmali-mi": {
+    "tarih": "2026-12-27",
+    "ozet": "d182b37e422351ebb3ee534a1e06a4fc84548b198cf988629d960903ba9ca798"
+  },
+  "kira-tespit-davasi": {
+    "tarih": "2026-12-27",
+    "ozet": "31ad0905fc6122d79df79ec4b91c745468936259b99102a2f1d91436a7fdbdac"
+  },
+  "kiraci-erken-cikarsa": {
+    "tarih": "2026-12-27",
+    "ozet": "03a315db83d175c83c689c714c4874cfc3f139fa4b6fca1eedb6040d43867527"
+  },
+  "kiraci-hangi-durumlarda-tahliye-edilir": {
+    "tarih": "2026-12-27",
+    "ozet": "9ea91350fc9ca7787deb98f3c786a83fff8fb5549b0e55f5363a5876cb95f3b5"
+  },
+  "kiralik-evde-tamirat": {
+    "tarih": "2026-12-27",
+    "ozet": "b9b47e59265b3cb9f95fdca8a7eb95662be6aa98342c1ab87c20ebf6ce3ea97d"
+  },
+  "kirasini-odemeyen-kiraci": {
+    "tarih": "2026-12-27",
+    "ozet": "d893ba73bc34ac52ab05bf97ff6e0bb973ddd05bb72081faae5b9160d14e220e"
+  },
+  "kisisel-verim-paylasildi": {
+    "tarih": "2026-12-27",
+    "ozet": "aabfe5768629ee16cfe20d758b46edb12f6437c6dddbc1b724ac507490fbef49"
+  },
+  "komsu-gurultusu": {
+    "tarih": "2026-12-27",
+    "ozet": "6353d50c2cab17265af927009592ad26805bc6f353fb10446b7a779920d99318"
+  },
+  "kredi-erken-kapatma": {
+    "tarih": "2026-12-27",
+    "ozet": "74bebfdbe9658e88231b37bf983215e2dc3fee319a2c47e8a01a6cb964dc288b"
+  },
+  "kullanilmayan-izin-ucreti": {
+    "tarih": "2026-12-27",
+    "ozet": "4b1db944c04afe776255f2c9d281ca2767290a4bceff222631a353eaa4aa2499"
+  },
+  "maas-haczi-ne-kadar-kesilir": {
+    "tarih": "2026-12-27",
+    "ozet": "8e660d01f963d3d3cee809d5e5c248c60cffd4bf58a50bfd47ac2b87d4a7b670"
+  },
+  "maasi-odenmeyen-isci": {
+    "tarih": "2026-12-27",
+    "ozet": "a97cb5982278a0995aa059843e7ed1f3e4a0b876935269bccbe73dfdefe994d6"
+  },
+  "menfi-tespit-davasi": {
+    "tarih": "2026-12-27",
+    "ozet": "3773c6b57731e1da5aece4c6ccbc4fe0c01a0020056e83c5d8546750621e44f6"
+  },
+  "miras-borclari-kime-kalir": {
+    "tarih": "2026-12-27",
+    "ozet": "e7197e2f47a1d10e3b1e31f3140631c6b05246eae1c1ce81e8a15ace5c6fe33d"
+  },
+  "miras-kalan-ev-tapu": {
+    "tarih": "2026-12-27",
+    "ozet": "7353170023800dadaa5e92969bdff3c591364e8edb9eaeb2381c0e479b47bef1"
+  },
+  "miras-nasil-paylasilir": {
+    "tarih": "2026-12-27",
+    "ozet": "4d8f1220305d699bf71292d6acf7b629808ebe25a28602de01f578ce64784ad0"
+  },
+  "mirascilik-belgesi-nasil-alinir": {
+    "tarih": "2026-12-27",
+    "ozet": "2be2eef1672305e56a85df2c21ee37be92d1e031fd068f4255dd6a6669ee7a57"
+  },
+  "mirasciliktan-cikarma": {
+    "tarih": "2026-12-27",
+    "ozet": "b2f7e25f0799f00f7b61d837a73957961a38d85d88e64a0aff314aff6e7ecc89"
+  },
+  "mirastan-mal-kacirma": {
+    "tarih": "2026-12-27",
+    "ozet": "3b2379aa59a7c7b18bc664a23885a5d8c198564eadd7e62a4d8179ceb3a8aad6"
+  },
+  "mobbing-nedir": {
+    "tarih": "2026-12-27",
+    "ozet": "a615236380b07ad540367130759d717db14e688e7da466dee39c4cb7c0e7a466"
+  },
+  "muteahhit-gec-teslim": {
+    "tarih": "2026-12-27",
+    "ozet": "c4a655afc9e8f711595577d84d1de88cec289d38e285c2120f7f71f2563e674a"
+  },
+  "nafaka-artirim-davasi": {
+    "tarih": "2026-12-27",
+    "ozet": "fbf2cd8adf5b8f0014ae014d1d89ae02812583873f1886293049433ff881392c"
+  },
+  "nafaka-odenmezse-ne-olur": {
+    "tarih": "2026-12-27",
+    "ozet": "296e984472cb20751705a19903ccc9244a863f259384898c9ccc97ba9aa6e7f2"
+  },
+  "nafaka-turleri-nelerdir": {
+    "tarih": "2026-12-27",
+    "ozet": "c56f1123ce02415f303c8831ef0f9ffa7b0f9bf71103c4b97cadd5323a4297a8"
+  },
+  "nisan-bozulursa-hediyeler": {
+    "tarih": "2026-12-27",
+    "ozet": "42082abe9817de412f57bfb17714c5244b98fce96d108b3d575f6d2925882635"
+  },
+  "odeme-emri-geldi-ne-yapmali": {
+    "tarih": "2026-12-27",
+    "ozet": "b26a1d43a1668429fae441ed92ccd68d32197ac1542021360339148498c4816c"
+  },
+  "on-yillik-kiraci-cikarilir-mi": {
+    "tarih": "2026-12-27",
+    "ozet": "23cf586c49024cbe35b288e2bfa4f872d3c380b7e0a2bd6e514cff44336a4fbe"
+  },
+  "ortakligin-giderilmesi-davasi": {
+    "tarih": "2026-12-27",
+    "ozet": "8163ac181db0cddac65e773e6bbb8a1b63d3f33fb17017411f4f8eb98f88f733"
+  },
+  "paket-tur-iptali": {
+    "tarih": "2026-12-27",
+    "ozet": "919dbc8dddeb6b80c66ff123ccb141b91ff98311963f506b6e5f97782a3657b9"
+  },
+  "reddi-miras-nasil-yapilir": {
+    "tarih": "2026-12-27",
+    "ozet": "53e55ed972992dc0f286b4aa451685d2a3c9cf2259ccf37b9a6ae6641bf6caa4"
+  },
+  "resmi-tatilde-calisma": {
+    "tarih": "2026-12-27",
+    "ozet": "5f26bdc8777adf0cc763a0c2f80749ca1ffdd4c36571580cc76eb7f0679de851"
+  },
+  "sakli-pay-nedir": {
+    "tarih": "2026-12-27",
+    "ozet": "fc341589417b9e837f235889d21e3b6b41c8228b0f44107a1f1eb532b716c9fe"
+  },
+  "sikayetten-vazgecme": {
+    "tarih": "2026-12-27",
+    "ozet": "078ab89e0c12fba8b8b9a2476d2c3b4f28bb7c8822260b6cddafa5ad7d141df5"
+  },
+  "tahliye-taahhutnamesi-gecerli-mi": {
+    "tarih": "2026-12-27",
+    "ozet": "379924b16a5e1d7d1cefb992528a1c1acfa2755e330f44edac16a69cb877de1c"
+  },
+  "tapu-iptal-tescil-davasi": {
+    "tarih": "2026-12-27",
+    "ozet": "475ab04cbfab5f660091b185cd09b418cabd0fa68bada854df90508ecf384846"
+  },
+  "tehdit-sucu-nedir": {
+    "tarih": "2026-12-27",
+    "ozet": "da390a11f2b08941132940ef305480b63358fe71d5601e91cae7f6041f354edd"
+  },
+  "tenkis-davasi-nedir": {
+    "tarih": "2026-12-27",
+    "ozet": "0d7de4d049a51603951a7256607720ddf1fb541ee793fb1b776faa15ac69006d"
+  },
+  "trafik-kazasi-tazminat": {
+    "tarih": "2026-12-27",
+    "ozet": "813697d1d726999ab818e21a1a8f061c6144d8e298caa763a86541319b710beb"
+  },
+  "tuketici-hakem-heyeti-basvuru": {
+    "tarih": "2026-12-27",
+    "ozet": "a09225934a098a18d0bf42b4b0c69c7a826b7331b1c9bf9f9b67de43505915ef"
+  },
+  "uzaklastirma-karari-nasil-alinir": {
+    "tarih": "2026-12-27",
+    "ozet": "7586486c7cc587b945a74c9e38e4034f4c22434a436f6ea45b672e7960cdf24b"
+  },
+  "uzlastirma-nedir": {
+    "tarih": "2026-12-27",
+    "ozet": "204e37a7735b8ad86e98865b943ceda43f7814e37918559e87a4f318408745fa"
+  },
+  "vasiyetname-nasil-yazilir": {
+    "tarih": "2026-12-27",
+    "ozet": "0877be55e55f5aca36d8af64dda304d8b6be9c18f9ae2a9bed7c14abc250e98c"
+  },
+  "velayet-kime-verilir": {
+    "tarih": "2026-12-27",
+    "ozet": "ef5dd0cf671c8e971d134168d83bd421677cd2fe709c778cd59184d2f4d988d5"
+  },
+  "velayet-nasil-degisir": {
+    "tarih": "2026-12-27",
+    "ozet": "ae81f9ea0b9bafa9cdbb0b84cde5210db50f24937f6c5609da976b5bc9878561"
+  },
+  "yillik-izin-kac-gun": {
+    "tarih": "2026-12-27",
+    "ozet": "e96dd132d662ab15c48b63271d2db543569daa96a2415c684fc5f30e051aae61"
+  },
+  "yoksulluk-nafakasi-ne-zaman-kalkar": {
+    "tarih": "2026-12-27",
+    "ozet": "d4f62bf2a39472fe4d734e03918da34636b8068e9e1f4cd67ce0693f1c3bb94a"
+  },
+  "zina-nedeniyle-bosanma": {
+    "tarih": "2026-12-27",
+    "ozet": "993b0bc55dda6d2b4fbcb18f88885b70d2db8783aef509bab0d23c040d2706b8"
+  }
+}

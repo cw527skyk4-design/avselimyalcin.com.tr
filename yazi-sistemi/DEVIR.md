@@ -31,3 +31,7 @@ Bu dosyayı yönetici oturum günceller. Yazı ve okuma oturumlarının kendi no
 ### Bilerek açık bırakılanlar
 
 - Mal paylaşımı alacağının süresi, şerhsiz aile konutunda iyiniyetli alıcı, sigortaya karşı davada arabuluculuk ile KTK 97 başvurusunun ilişkisi, maaşın hesaba yattıktan sonraki haczi: kanunda açık değil, yazılarda sonuç verilmedi. Ayrıntılar `devir/` notlarında.
+
+### Yayın
+
+- 27.12.2026: Site sahibi yönetici oturumunda "yazıların hepsini yayınla, canlıya al" diyerek 100 yazıyı onayladı; `main` dalına gönderildi.
