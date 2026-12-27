@@ -1,0 +1,186 @@
+{
+ "yazan": "yaz-miras",
+ "iddialar": [
+  {
+   "iddia": "Miras ölümle bütün olarak kazanılır; mirasçı borçlardan kişisel sorumludur",
+   "kanun": "TMK",
+   "madde": "599",
+   "alinti": [
+    "mirasbırakanın ölümü ile mirası bir bütün olarak, kanun gereğince kazanırlar",
+    "mirasbırakanın borçlarından kişisel olarak sorumlu olurlar"
+   ]
+  },
+  {
+   "iddia": "Mirasta mülkiyet tescilden önce geçer; tasarruf için tescil gerekir",
+   "kanun": "TMK",
+   "madde": "705",
+   "alinti": [
+    "mülkiyet tescilden önce kazanılır",
+    "tasarruf işlemleri yapabilmesi, mülkiyetin tapu kütüğüne tescil edilmiş olmasına bağlıdır"
+   ]
+  },
+  {
+   "iddia": "Mirasla kazanan tescili doğrudan yaptırabilir",
+   "kanun": "TMK",
+   "madde": "716",
+   "alinti": [
+    "miras, kamulaştırma, cebrî icra veya mahkeme kararına dayanarak kazanan kişi tescili doğrudan doğruya yaptırabilir"
+   ]
+  },
+  {
+   "iddia": "Belgelerle tescil istemi",
+   "kanun": "TMK",
+   "madde": "1013",
+   "alinti": [
+    "tescilden önce kazanan kimse, gerekli belgeleri ibraz ederek tescili isteyebilir"
+   ]
+  },
+  {
+   "iddia": "Mirasçılık belgesini sulh mahkemesi veya noter verir; atanmış mirasçıya sulh mahkemesi; geçersizlik süresiz",
+   "kanun": "TMK",
+   "madde": "598",
+   "alinti": [
+    "sulh mahkemesince veya noterlikçe mirasçılık sıfatlarını gösteren bir belge verilir",
+    "bildirilmesinden başlayarak bir ay içinde itiraz edilmedikçe",
+    "sulh mahkemesince atanmış mirasçı veya vasiyet alacaklısı olduğunu gösteren bir belge verilir",
+    "Mirasçılık belgesinin geçersizliği her zaman ileri sürülebilir"
+   ]
+  },
+  {
+   "iddia": "Miras ortaklığı, elbirliği ve temsilci",
+   "kanun": "TMK",
+   "madde": "640",
+   "alinti": [
+    "bütün hak ve borçları kapsayan bir ortaklık meydana gelir",
+    "Mirasçılar terekeye elbirliğiyle sahip olurlar",
+    "miras ortaklığına paylaşmaya kadar bir temsilci atayabilir"
+   ]
+  },
+  {
+   "iddia": "Elbirliğinde belirlenmiş pay yoktur",
+   "kanun": "TMK",
+   "madde": "701",
+   "alinti": [
+    "ortakların belirlenmiş payları olmayıp her birinin hakkı, ortaklığa giren malların tamamına yaygındır"
+   ]
+  },
+  {
+   "iddia": "Elbirliğinde oybirliği ve hakların korunması",
+   "kanun": "TMK",
+   "madde": "702",
+   "alinti": [
+    "gerek yönetim, gerek tasarruf işlemleri için ortakların oybirliğiyle karar vermeleri gerekir",
+    "topluluğa giren hakların korunmasını sağlayabilir"
+   ]
+  },
+  {
+   "iddia": "Paylı mülkiyette pay",
+   "kanun": "TMK",
+   "madde": "688",
+   "alinti": [
+    "belli paylarla maliktir",
+    "Pay devredilebilir, rehnedilebilir"
+   ]
+  },
+  {
+   "iddia": "Paylaşma sözleşmesi yazılı olur; paylı mülkiyete dönüştürme kabul edilebilir",
+   "kanun": "TMK",
+   "madde": "676",
+   "alinti": [
+    "miras payları oranında paylı mülkiyete dönüştürülmesini de kabul edebilirler",
+    "Paylaşma sözleşmesinin geçerliliği yazılı şekilde yapılmasına bağlıdır"
+   ]
+  },
+  {
+   "iddia": "Elbirliğinin paylı mülkiyete dönüştürülmesi",
+   "kanun": "TMK",
+   "madde": "644",
+   "alinti": [
+    "belirleyeceği süre içinde varsa itirazlarını bildirmeye davet eder",
+    "biri belirlenen süre içinde paylaşma davası açmadığı takdirde",
+    "paylı mülkiyete dönüştürülmesine karar verilir"
+   ]
+  },
+  {
+   "iddia": "Paylaşma serbestisi",
+   "kanun": "TMK",
+   "madde": "646",
+   "alinti": [
+    "Aksine düzenleme olmadıkça mirasçılar, paylaşmanın nasıl yapılacağını serbestçe kararlaştırırlar"
+   ]
+  },
+  {
+   "iddia": "Miras payının devri",
+   "kanun": "TMK",
+   "madde": "677",
+   "alinti": [
+    "mirasçılar arasında yapılan sözleşmelerin geçerliliği yazılı şekle bağlıdır",
+    "noterlikçe düzenlenmesine bağlıdır. Sözleşme bu kişiye paylaşmaya katılma yetkisi vermez"
+   ]
+  },
+  {
+   "iddia": "Paylaşmayı isteme hakkı ve paylaştırma",
+   "kanun": "TMK",
+   "madde": "642",
+   "alinti": [
+    "ortaklığı sürdürmekle yükümlü olmadıkça, her zaman mirasın paylaşılmasını isteyebilir",
+    "aynen, olanak yoksa satış yoluyla paylaştırılmasına karar verilmesini sulh mahkemesinden isteyebilir",
+    "taşınmazlardan her birinin tamamının bir mirasçıya verilmesi suretiyle"
+   ]
+  },
+  {
+   "iddia": "Bölünemeyen mal",
+   "kanun": "TMK",
+   "madde": "651",
+   "alinti": [
+    "Değerinde önemli azalma olmadan bölünemeyen tereke malı, bütün olarak mirasçılardan birine özgülenir",
+    "anlaşamazlarsa, o mal satılır ve bedeli bölüştürülür"
+   ]
+  },
+  {
+   "iddia": "Taşınmaz paylaştırma uyuşmazlığında arabuluculuk dava şartıdır",
+   "kanun": "HUAK",
+   "madde": "18/B",
+   "alinti": [
+    "dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır",
+    "Taşınır ve taşınmazların paylaştırılmasına ve ortaklığın giderilmesine ilişkin uyuşmazlıklar"
+   ]
+  },
+  {
+   "iddia": "Paylaştırma davaları sulh hukuk mahkemesindedir",
+   "kanun": "HMK",
+   "madde": "4",
+   "alinti": [
+    "Taşınır ve taşınmaz mal veya hakkın paylaştırılmasına ve ortaklığın giderilmesine ilişkin davaları"
+   ]
+  },
+  {
+   "iddia": "Aile konutunun eşe özgülenmesi",
+   "kanun": "TMK",
+   "madde": "652",
+   "alinti": [
+    "kendisine miras hakkına mahsuben mülkiyet hakkı tanınmasını isteyebilir",
+    "mülkiyet yerine intifa veya oturma hakkı tanınmasına da karar verilebilir",
+    "gerekli olan bölümlerde, sağ kalan eş bu hakları kullanamaz"
+   ]
+  },
+  {
+   "iddia": "Taşınmazda esas alınan değer",
+   "kanun": "TMK",
+   "madde": "657",
+   "alinti": [
+    "paylaşmanın yapıldığı zamandaki gerçek değerleri esas alınarak",
+    "Tarımsal taşınmazlar gelir değerine, diğer taşınmazlar sürüm değerine göre özgülenir"
+   ]
+  },
+  {
+   "iddia": "Değeri sulh hâkimi belirler",
+   "kanun": "TMK",
+   "madde": "658",
+   "alinti": [
+    "bu değer sulh hâkimi tarafından belirlenir"
+   ]
+  }
+ ],
+ "kararlar": []
+}

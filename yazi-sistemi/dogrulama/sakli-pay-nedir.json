@@ -1,0 +1,160 @@
+{
+ "yazan": "yaz-miras",
+ "iddialar": [
+  {
+   "iddia": "Altsoy, ana baba veya eş varsa yalnızca saklı paylar dışında tasarruf edilebilir; yoksa tamamında",
+   "kanun": "TMK",
+   "madde": "505",
+   "alinti": [
+    "Mirasçı olarak altsoyu, ana ve babası veya eşi bulunan miras bırakan, mirasının saklı paylar dışında kalan kısmında ölüme bağlı tasarrufta bulunabilir",
+    "Bu mirasçılardan hiç biri yoksa, mirasbırakan mirasının tamamında tasarruf edebilir"
+   ]
+  },
+  {
+   "iddia": "Saklı pay oranları",
+   "kanun": "TMK",
+   "madde": "506",
+   "alinti": [
+    "Altsoy için yasal miras payının yarısı",
+    "Ana ve babadan her biri için yasal miras payının dörtte biri",
+    "altsoy veya ana ve baba zümresiyle birlikte mirasçı olması hâlinde yasal miras payının tamamı, diğer hâllerde yasal miras payının dörtte üçü"
+   ]
+  },
+  {
+   "iddia": "Mirasçılık ölüm tarihindeki hükümlere göre belirlenir",
+   "kanun": "TMK Uygulama K.",
+   "madde": "17",
+   "alinti": [
+    "miras bırakanın ölümü tarihinde yürürlükte olan hükümlere göre belirlenir"
+   ]
+  },
+  {
+   "iddia": "Sağ kalan eşin birlikte mirasçı olduğu gruba göre payı",
+   "kanun": "TMK",
+   "madde": "499",
+   "alinti": [
+    "altsoyu ile birlikte mirasçı olursa, mirasın dörtte biri",
+    "ana ve baba zümresi ile birlikte mirasçı olursa, mirasın yarısı",
+    "büyük ana ve büyük babaları ve onların çocukları ile birlikte mirasçı olursa, mirasın dörtte üçü, bunlar da yoksa mirasın tamamı eşe kalır"
+   ]
+  },
+  {
+   "iddia": "Çocuklar eşit mirasçıdır; önce ölenin yerini altsoyu alır",
+   "kanun": "TMK",
+   "madde": "495",
+   "alinti": [
+    "Mirasbırakanın birinci derece mirasçıları, onun altsoyudur",
+    "Çocuklar eşit olarak mirasçıdırlar",
+    "önce ölmüş olan çocukların yerini, her derecede halefiyet yoluyla kendi altsoyları alır"
+   ]
+  },
+  {
+   "iddia": "Altsoy yoksa ana ve baba eşit mirasçıdır; önce ölenin yerini altsoyu alır",
+   "kanun": "TMK",
+   "madde": "496",
+   "alinti": [
+    "Altsoyu bulunmayan mirasbırakanın mirasçıları, ana ve babasıdır. Bunlar eşit olarak mirasçıdırlar",
+    "önce ölmüş olan ana ve babanın yerlerini, her derecede halefiyet yoluyla kendi altsoyları alır",
+    "Bir tarafta hiç mirasçı bulunmadığı takdirde, bütün miras diğer taraftaki mirasçılara kalır"
+   ]
+  },
+  {
+   "iddia": "Hesap ölüm günündeki tereke üzerinden yapılır; borç ve giderler indirilir",
+   "kanun": "TMK",
+   "madde": "507",
+   "alinti": [
+    "terekenin mirasbırakanın ölümü günündeki durumuna göre hesaplanır",
+    "mirasbırakanın borçları, cenaze giderleri, terekenin mühürlenmesi ve yazımı giderleri, mirasbırakan ile birlikte yaşayan ve onun tarafından bakılan kimselerin üç aylık geçim giderleri terekeden indirilir"
+   ]
+  },
+  {
+   "iddia": "Tenkise tabi sağlararası kazandırmalar hesaba eklenir",
+   "kanun": "TMK",
+   "madde": "508",
+   "alinti": [
+    "sağlararası karşılıksız kazandırmaları, tenkise tâbi oldukları ölçüde, tasarruf edilebilir kısmın hesabında terekeye eklenir"
+   ]
+  },
+  {
+   "iddia": "Tenkise tabi sağlararası kazandırmalar",
+   "kanun": "TMK",
+   "madde": "565",
+   "alinti": [
+    "mirasçılık sıfatını kaybeden yasal mirasçıya miras payına mahsuben yapmış olduğu sağlararası kazandırmalar",
+    "alışılmışın dışında verilen çeyiz ve kuruluş sermayesi",
+    "Miras haklarının ölümden önce tasfiyesi maksadıyla yapılan kazandırmalar",
+    "ölümünden önceki bir yıl içinde âdet üzere verilen hediyeler dışında yapmış olduğu bağışlamalar",
+    "saklı pay kurallarını etkisiz kılmak amacıyla yaptığı açık olan kazandırmalar"
+   ]
+  },
+  {
+   "iddia": "Saklı payının karşılığını alamayan mirasçı tenkis davası açabilir",
+   "kanun": "TMK",
+   "madde": "560",
+   "alinti": [
+    "Saklı paylarının karşılığını alamayan mirasçılar, mirasbırakanın tasarruf edebileceği kısmı aşan tasarruflarının tenkisini dava edebilirler"
+   ]
+  },
+  {
+   "iddia": "Tenkis davasında bir ve on yıllık süreler; def'i",
+   "kanun": "TMK",
+   "madde": "571",
+   "alinti": [
+    "saklı paylarının zedelendiğini öğrendikleri tarihten başlayarak bir yıl ve her hâlde vasiyetnamelerde açılma tarihinin, diğer tasarruflarda mirasın açılması tarihinin üzerinden on yıl geçmekle düşer",
+    "süreler iptal kararının kesinleşmesi tarihinde işlemeye başlar",
+    "def'i yoluyla her zaman ileri sürülebilir"
+   ]
+  },
+  {
+   "iddia": "Mirasçılıktan çıkarma ölüme bağlı tasarrufla ve iki sebeple yapılır",
+   "kanun": "TMK",
+   "madde": "510",
+   "alinti": [
+    "ölüme bağlı bir tasarrufla saklı paylı mirasçısını mirasçılıktan çıkarabilir",
+    "mirasbırakanın yakınlarından birine karşı ağır bir suç işlemişse",
+    "aile hukukundan doğan yükümlülüklerini önemli ölçüde yerine getirmemişse"
+   ]
+  },
+  {
+   "iddia": "Ölüme bağlı tasarruf vasiyetname veya miras sözleşmesiyle yapılır; kalan kısım yasal mirasçılara kalır",
+   "kanun": "TMK",
+   "madde": "514",
+   "alinti": [
+    "vasiyetname ya da miras sözleşmesiyle tasarrufta bulunabilir",
+    "üzerinde tasarruf etmediği kısım yasal mirasçılarına kalır"
+   ]
+  },
+  {
+   "iddia": "Çıkarılan pay alamaz ve tenkis davası açamaz; pay altsoyuna geçer",
+   "kanun": "TMK",
+   "madde": "511",
+   "alinti": [
+    "mirastan pay alamayacağı gibi; tenkis davası da açamaz",
+    "mirasçılıktan çıkarılanın varsa altsoyuna, yoksa mirasbırakanın yasal mirasçılarına kalır",
+    "çıkarılan kimsenin altsoyu, o kimse mirasbırakandan önce ölmüş gibi saklı payını isteyebilir"
+   ]
+  },
+  {
+   "iddia": "Mirastan yoksunluk sebepleri ve af",
+   "kanun": "TMK",
+   "madde": "578",
+   "alinti": [
+    "kasten ve hukuka aykırı olarak öldüren veya öldürmeye teşebbüs edenler",
+    "sürekli şekilde ölüme bağlı tasarruf yapamayacak duruma getirenler",
+    "aldatma, zorlama veya korkutma yoluyla sağlayanlar ve engelleyenler",
+    "kasten ve hukuka aykırı olarak ortadan kaldıranlar veya bozanlar",
+    "Mirastan yoksunluk, mirasbırakanın affıyla ortadan kalkar"
+   ]
+  },
+  {
+   "iddia": "Mirastan feragat sözleşmesi mirasçılık sıfatını kaldırır",
+   "kanun": "TMK",
+   "madde": "528",
+   "alinti": [
+    "karşılıksız veya bir karşılık sağlanarak mirastan feragat sözleşmesi yapabilir",
+    "Feragat eden, mirasçılık sıfatını kaybeder"
+   ]
+  }
+ ],
+ "kararlar": []
+}

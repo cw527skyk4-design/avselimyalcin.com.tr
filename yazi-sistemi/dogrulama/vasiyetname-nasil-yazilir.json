@@ -1,0 +1,204 @@
+{
+ "yazan": "yaz-miras",
+ "iddialar": [
+  {
+   "iddia": "Vasiyetin üç şekli",
+   "kanun": "TMK",
+   "madde": "531",
+   "alinti": [
+    "resmî şekilde veya mirasbırakanın el yazısı ile ya da sözlü olarak yapılabilir"
+   ]
+  },
+  {
+   "iddia": "Şekle aykırı tasarruf iptal davasına konu olur",
+   "kanun": "TMK",
+   "madde": "557",
+   "alinti": [
+    "ölüme bağlı bir tasarrufun iptali için dava açılabilir",
+    "Tasarruf kanunda öngörülen şekillere uyulmadan yapılmışsa"
+   ]
+  },
+  {
+   "iddia": "Vasiyet ehliyeti: ayırt etme gücü ve on beş yaş",
+   "kanun": "TMK",
+   "madde": "502",
+   "alinti": [
+    "ayırt etme gücüne sahip ve onbeş yaşını doldurmuş olmak gerekir"
+   ]
+  },
+  {
+   "iddia": "İrade sakatlığı ve bir yıllık dönme süresi",
+   "kanun": "TMK",
+   "madde": "504",
+   "alinti": [
+    "yanılma, aldatma, korkutma veya zorlama etkisi altında yaptığı ölüme bağlı tasarruf geçersizdir",
+    "kurtulduğu günden başlayarak bir yıl içinde tasarruftan dönmediği takdirde tasarruf geçerli sayılır"
+   ]
+  },
+  {
+   "iddia": "El yazılı vasiyetnamenin şartları ve saklanması",
+   "kanun": "TMK",
+   "madde": "538",
+   "alinti": [
+    "yapıldığı yıl, ay ve gün gösterilerek başından sonuna kadar mirasbırakanın el yazısıyla yazılmış ve imzalanmış olması zorunludur",
+    "saklanmak üzere açık veya kapalı olarak notere, sulh hâkimine veya yetkili memura bırakılabilir"
+   ]
+  },
+  {
+   "iddia": "Resmî vasiyetname iki tanıkla resmî memurca düzenlenir",
+   "kanun": "TMK",
+   "madde": "532",
+   "alinti": [
+    "iki tanığın katılmasıyla resmî memur tarafından düzenlenir",
+    "sulh hâkimi, noter veya kanunla kendisine bu yetki verilmiş diğer bir görevli olabilir"
+   ]
+  },
+  {
+   "iddia": "Memurun yazması, vasiyet edenin okuyup imzalaması",
+   "kanun": "TMK",
+   "madde": "533",
+   "alinti": [
+    "vasiyetnameyi yazar veya yazdırır ve okuması için mirasbırakana verir",
+    "mirasbırakan tarafından okunup imzalanır",
+    "Memur, vasiyetnameyi tarih koyarak imzalar"
+   ]
+  },
+  {
+   "iddia": "Tanıklara beyan; içeriğin bildirilmesi zorunlu değil",
+   "kanun": "TMK",
+   "madde": "534",
+   "alinti": [
+    "vasiyetnameyi okuduğunu, bunun son arzularını içerdiğini memurun huzurunda iki tanığa beyan eder",
+    "mirasbırakanı tasarrufa ehil gördüklerini vasiyetnameye yazarak veya yazdırarak altını imzalarlar",
+    "içeriğinin tanıklara bildirilmesi zorunlu değildir"
+   ]
+  },
+  {
+   "iddia": "Okuyamayan veya imzalayamayan için memurun okuması",
+   "kanun": "TMK",
+   "madde": "535",
+   "alinti": [
+    "bizzat okuyamaz veya imzalayamazsa, memur vasiyetnameyi iki tanığın önünde ona okur"
+   ]
+  },
+  {
+   "iddia": "Tanık olamayacaklar ve kazandırma yasağı",
+   "kanun": "TMK",
+   "madde": "536",
+   "alinti": [
+    "kamu hizmetinden yasaklılar, okur yazar olmayanlar, mirasbırakanın eşi, üstsoy ve altsoy kan hısımları, kardeşleri ve bu kişilerin eşleri",
+    "o vasiyetname ile kazandırmada bulunulamaz"
+   ]
+  },
+  {
+   "iddia": "Sözlü vasiyetin koşulları",
+   "kanun": "TMK",
+   "madde": "539",
+   "alinti": [
+    "yakın ölüm tehlikesi, ulaşımın kesilmesi, hastalık, savaş gibi olağanüstü durumlar yüzünden resmî veya el yazılı vasiyetname yapamıyorsa",
+    "son arzularını iki tanığa anlatır"
+   ]
+  },
+  {
+   "iddia": "Sözlü vasiyetin belgelenmesi",
+   "kanun": "TMK",
+   "madde": "540",
+   "alinti": [
+    "vakit geçirmeksizin bir sulh veya asliye mahkemesine verirler",
+    "mirasbırakanın son arzularını bir tutanağa geçirtebilirler"
+   ]
+  },
+  {
+   "iddia": "Sözlü vasiyetin hükümden düşmesi",
+   "kanun": "TMK",
+   "madde": "541",
+   "alinti": [
+    "bu tarihin üzerinden bir ay geçince sözlü vasiyet hükümden düşer"
+   ]
+  },
+  {
+   "iddia": "Mirasçı atama",
+   "kanun": "TMK",
+   "madde": "516",
+   "alinti": [
+    "mirasının tamamı veya belli bir oranı için bir veya birden çok kişiyi mirasçı atayabilir"
+   ]
+  },
+  {
+   "iddia": "Belirli mal bırakma",
+   "kanun": "TMK",
+   "madde": "517",
+   "alinti": [
+    "bir kimseye onu mirasçı atamaksızın belirli bir mal bırakma yoluyla kazandırmada bulunabilir"
+   ]
+  },
+  {
+   "iddia": "Altsoy, ana baba veya eş varsa yalnızca saklı paylar dışında tasarruf edilebilir; yoksa tamamında",
+   "kanun": "TMK",
+   "madde": "505",
+   "alinti": [
+    "Mirasçı olarak altsoyu, ana ve babası veya eşi bulunan miras bırakan, mirasının saklı paylar dışında kalan kısmında ölüme bağlı tasarrufta bulunabilir",
+    "Bu mirasçılardan hiç biri yoksa, mirasbırakan mirasının tamamında tasarruf edebilir"
+   ]
+  },
+  {
+   "iddia": "Saklı payının karşılığını alamayan mirasçı tenkis davası açabilir",
+   "kanun": "TMK",
+   "madde": "560",
+   "alinti": [
+    "Saklı paylarının karşılığını alamayan mirasçılar, mirasbırakanın tasarruf edebileceği kısmı aşan tasarruflarının tenkisini dava edebilirler"
+   ]
+  },
+  {
+   "iddia": "Yeni vasiyetnameyle dönme",
+   "kanun": "TMK",
+   "madde": "542",
+   "alinti": [
+    "yeni bir vasiyetname yaparak önceki vasiyetnameden her zaman dönebilir",
+    "Vasiyetnamenin tamamından veya bir kısmından dönülebilir"
+   ]
+  },
+  {
+   "iddia": "Yok ederek dönme",
+   "kanun": "TMK",
+   "madde": "543",
+   "alinti": [
+    "Mirasbırakan, yok etmek suretiyle de vasiyetnameden dönebilir"
+   ]
+  },
+  {
+   "iddia": "Sonraki vasiyetname öncekinin yerini alır",
+   "kanun": "TMK",
+   "madde": "544",
+   "alinti": [
+    "kuşkuya yer bırakmayacak surette önceki vasiyetnameyi tamamlamadıkça, sonraki vasiyetname onun yerini alır"
+   ]
+  },
+  {
+   "iddia": "Vasiyetnamenin nüfus dairesine bildirilmesi",
+   "kanun": "Noterlik K.",
+   "madde": "69",
+   "alinti": [
+    "durumu bunların kayıtlı oldukları nüfus dairelerine yazı ile bildirirler"
+   ]
+  },
+  {
+   "iddia": "Vasiyetnamenin sulh hâkimine teslimi zorunludur",
+   "kanun": "TMK",
+   "madde": "595",
+   "alinti": [
+    "geçerli olup olmadığına bakılmaksızın hemen sulh hâkimine teslim edilmesi zorunludur",
+    "ölümü öğrenir öğrenmez teslim görevini yerine getirmekle yükümlüdür"
+   ]
+  },
+  {
+   "iddia": "Vasiyetname bir ay içinde açılır",
+   "kanun": "TMK",
+   "madde": "596",
+   "alinti": [
+    "tesliminden başlayarak bir ay içinde mirasbırakanın yerleşim yeri sulh hâkimi tarafından açılır ve ilgililere okunur"
+   ]
+  }
+ ],
+ "kararlar": []
+}

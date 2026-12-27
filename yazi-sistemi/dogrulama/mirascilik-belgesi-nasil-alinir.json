@@ -1,0 +1,131 @@
+{
+ "yazan": "yaz-miras",
+ "iddialar": [
+  {
+   "iddia": "Mirasçılık belgesini sulh mahkemesi veya noter verir; atanmış mirasçıya sulh mahkemesi; geçersizlik süresiz",
+   "kanun": "TMK",
+   "madde": "598",
+   "alinti": [
+    "sulh mahkemesince veya noterlikçe mirasçılık sıfatlarını gösteren bir belge verilir",
+    "bildirilmesinden başlayarak bir ay içinde itiraz edilmedikçe",
+    "sulh mahkemesince atanmış mirasçı veya vasiyet alacaklısı olduğunu gösteren bir belge verilir",
+    "Mirasçılık belgesinin geçersizliği her zaman ileri sürülebilir"
+   ]
+  },
+  {
+   "iddia": "Noter mirasçılık belgesi verebilir",
+   "kanun": "Noterlik K.",
+   "madde": "71/A",
+   "alinti": [
+    "Aşağıda belirtilen işlemler noterler tarafından da yapılabilir",
+    "b) Mirasçılık belgesi verilmesi"
+   ]
+  },
+  {
+   "iddia": "Notere başvuru ve noterin belge veremeyeceği hâller",
+   "kanun": "Noterlik K.",
+   "madde": "71/B",
+   "alinti": [
+    "ilgilinin yazılı veya sözlü başvurusu üzerine, talep edilen işlemle ilgili bir tutanak düzenler",
+    "nüfus kayıtlarının mirasçılık belgesi verilmesi konusunda yeterli olmaması veya mirasçılık belgesinin yabancılar tarafından talep edilmesi durumunda, mirasçılık belgesi noterler tarafından verilemez"
+   ]
+  },
+  {
+   "iddia": "Ölüm ve doğum nüfus kayıtlarıyla, kayıt yoksa veya yanlışsa her türlü kanıtla ispat edilir",
+   "kanun": "TMK",
+   "madde": "30",
+   "alinti": [
+    "Doğum ve ölüm, nüfus sicilindeki kayıtlarla ispat olunur",
+    "gerçek durum her türlü kanıtla ispat edilebilir"
+   ]
+  },
+  {
+   "iddia": "Mirasçılık belgesi verilmesi çekişmesiz yargı işidir",
+   "kanun": "HMK",
+   "madde": "382",
+   "alinti": [
+    "İlgililer arasında uyuşmazlık olmayan hâller",
+    "6) Mirasçılık belgesi verilmesi"
+   ]
+  },
+  {
+   "iddia": "Çekişmesiz yargıda görevli mahkeme",
+   "kanun": "HMK",
+   "madde": "383",
+   "alinti": [
+    "aksine bir düzenleme bulunmadığı sürece sulh hukuk mahkemesidir"
+   ]
+  },
+  {
+   "iddia": "Çekişmesiz yargıda yetki",
+   "kanun": "HMK",
+   "madde": "384",
+   "alinti": [
+    "talepte bulunan kişinin veya ilgililerden birinin oturduğu yer mahkemesi yetkilidir"
+   ]
+  },
+  {
+   "iddia": "Noterin belgesine itiraz",
+   "kanun": "Noterlik K.",
+   "madde": "71/C",
+   "alinti": [
+    "menfaati ihlal edilenler tarafından sulh hukuk mahkemesine itirazda bulunulabilir"
+   ]
+  },
+  {
+   "iddia": "Mirasa ilişkin davalarda yetki",
+   "kanun": "HMK",
+   "madde": "11",
+   "alinti": [
+    "ölen kimsenin son yerleşim yeri mahkemesi kesin yetkilidir",
+    "ölüme bağlı tasarrufların iptali ve tenkisine",
+    "Mirasçılık belgesinin iptali ve yeni mirasçılık belgesi verilmesine ilişkin davalarda, mirasçıların her birinin oturduğu yer mahkemesi de yetkilidir"
+   ]
+  },
+  {
+   "iddia": "Miras ölümle bütün olarak kazanılır; mirasçı borçlardan kişisel sorumludur",
+   "kanun": "TMK",
+   "madde": "599",
+   "alinti": [
+    "mirasbırakanın ölümü ile mirası bir bütün olarak, kanun gereğince kazanırlar",
+    "mirasbırakanın borçlarından kişisel olarak sorumlu olurlar"
+   ]
+  },
+  {
+   "iddia": "Ret hakkının düşmesi",
+   "kanun": "TMK",
+   "madde": "610",
+   "alinti": [
+    "Yasal süre içinde mirası reddetmeyen mirasçı, mirası kayıtsız şartsız kazanmış olur",
+    "tereke mallarını gizleyen veya kendisine maleden mirasçı, mirası reddedemez",
+    "cebrî icra takibi yapılması, ret hakkını ortadan kaldırmaz"
+   ]
+  },
+  {
+   "iddia": "Mirasta mülkiyet tescilden önce geçer; tasarruf için tescil gerekir",
+   "kanun": "TMK",
+   "madde": "705",
+   "alinti": [
+    "mülkiyet tescilden önce kazanılır",
+    "tasarruf işlemleri yapabilmesi, mülkiyetin tapu kütüğüne tescil edilmiş olmasına bağlıdır"
+   ]
+  },
+  {
+   "iddia": "Mirasla kazanan tescili doğrudan yaptırabilir",
+   "kanun": "TMK",
+   "madde": "716",
+   "alinti": [
+    "miras, kamulaştırma, cebrî icra veya mahkeme kararına dayanarak kazanan kişi tescili doğrudan doğruya yaptırabilir"
+   ]
+  },
+  {
+   "iddia": "Belgelerle tescil istemi",
+   "kanun": "TMK",
+   "madde": "1013",
+   "alinti": [
+    "tescilden önce kazanan kimse, gerekli belgeleri ibraz ederek tescili isteyebilir"
+   ]
+  }
+ ],
+ "kararlar": []
+}

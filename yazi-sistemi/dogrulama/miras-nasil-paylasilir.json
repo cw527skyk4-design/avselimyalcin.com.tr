@@ -1,0 +1,159 @@
+{
+ "yazan": "yaz-miras",
+ "iddialar": [
+  {
+   "iddia": "Çocuklar eşit mirasçıdır; önce ölenin yerini altsoyu alır",
+   "kanun": "TMK",
+   "madde": "495",
+   "alinti": [
+    "Mirasbırakanın birinci derece mirasçıları, onun altsoyudur",
+    "Çocuklar eşit olarak mirasçıdırlar",
+    "önce ölmüş olan çocukların yerini, her derecede halefiyet yoluyla kendi altsoyları alır"
+   ]
+  },
+  {
+   "iddia": "Altsoy yoksa ana ve baba eşit mirasçıdır; önce ölenin yerini altsoyu alır",
+   "kanun": "TMK",
+   "madde": "496",
+   "alinti": [
+    "Altsoyu bulunmayan mirasbırakanın mirasçıları, ana ve babasıdır. Bunlar eşit olarak mirasçıdırlar",
+    "önce ölmüş olan ana ve babanın yerlerini, her derecede halefiyet yoluyla kendi altsoyları alır",
+    "Bir tarafta hiç mirasçı bulunmadığı takdirde, bütün miras diğer taraftaki mirasçılara kalır"
+   ]
+  },
+  {
+   "iddia": "Üçüncü grup büyük ana ve büyük babalardır",
+   "kanun": "TMK",
+   "madde": "497",
+   "alinti": [
+    "Altsoyu, ana ve babası ve onların altsoyu bulunmayan mirasbırakanın mirasçıları, büyük ana ve büyük babalarıdır",
+    "büyük ana ve büyük babaların yerlerini, her derecede halefiyet yoluyla kendi altsoyları alır"
+   ]
+  },
+  {
+   "iddia": "Sağ kalan eşin birlikte mirasçı olduğu gruba göre payı",
+   "kanun": "TMK",
+   "madde": "499",
+   "alinti": [
+    "altsoyu ile birlikte mirasçı olursa, mirasın dörtte biri",
+    "ana ve baba zümresi ile birlikte mirasçı olursa, mirasın yarısı",
+    "büyük ana ve büyük babaları ve onların çocukları ile birlikte mirasçı olursa, mirasın dörtte üçü, bunlar da yoksa mirasın tamamı eşe kalır"
+   ]
+  },
+  {
+   "iddia": "Tanıma veya hâkim hükmüyle soybağı kurulan çocuk mirasçıdır",
+   "kanun": "TMK",
+   "madde": "498",
+   "alinti": [
+    "soybağı, tanıma veya hâkim hükmüyle kurulmuş olanlar, baba yönünden evlilik içi hısımlar gibi mirasçı olurlar"
+   ]
+  },
+  {
+   "iddia": "Evlatlığın mirasçılığı; evlat edinen evlatlığa mirasçı olmaz",
+   "kanun": "TMK",
+   "madde": "500",
+   "alinti": [
+    "Evlâtlık ve altsoyu, evlât edinene kan hısımı gibi mirasçı olurlar. Evlâtlığın kendi ailesindeki mirasçılığı da devam eder",
+    "Evlât edinen ve hısımları, evlâtlığa mirasçı olmazlar"
+   ]
+  },
+  {
+   "iddia": "Cenin sağ doğmak koşuluyla mirasçıdır",
+   "kanun": "TMK",
+   "madde": "582",
+   "alinti": [
+    "Cenin, sağ doğmak koşuluyla mirasçı olur"
+   ]
+  },
+  {
+   "iddia": "Cenin varsa paylaşma ertelenir",
+   "kanun": "TMK",
+   "madde": "643",
+   "alinti": [
+    "mirasçı olabilecek bir cenin varsa paylaşma doğumuna kadar ertelenir"
+   ]
+  },
+  {
+   "iddia": "Mirasçı yoksa miras Devlete geçer",
+   "kanun": "TMK",
+   "madde": "501",
+   "alinti": [
+    "Mirasçı bırakmaksızın ölen kimsenin mirası Devlete geçer"
+   ]
+  },
+  {
+   "iddia": "Boşanan eş yasal mirasçı değildir; dava sürerken ölümde de kusur ispatlanırsa aynı sonuç",
+   "kanun": "TMK",
+   "madde": "181",
+   "alinti": [
+    "Boşanan eşler, bu sıfatla birbirlerinin yasal mirasçısı olamazlar",
+    "önce yapılmış olan ölüme bağlı tasarruflarla kendilerine sağlanan hakları, aksi tasarruftan anlaşılmadıkça, kaybederler",
+    "ölen eşin mirasçılarından birisinin davaya devam etmesi ve diğer eşin kusurunun ispatlanması hâlinde de"
+   ]
+  },
+  {
+   "iddia": "Ölüme bağlı tasarruf vasiyetname veya miras sözleşmesiyle yapılır; kalan kısım yasal mirasçılara kalır",
+   "kanun": "TMK",
+   "madde": "514",
+   "alinti": [
+    "vasiyetname ya da miras sözleşmesiyle tasarrufta bulunabilir",
+    "üzerinde tasarruf etmediği kısım yasal mirasçılarına kalır"
+   ]
+  },
+  {
+   "iddia": "Altsoy, ana baba veya eş varsa yalnızca saklı paylar dışında tasarruf edilebilir; yoksa tamamında",
+   "kanun": "TMK",
+   "madde": "505",
+   "alinti": [
+    "Mirasçı olarak altsoyu, ana ve babası veya eşi bulunan miras bırakan, mirasının saklı paylar dışında kalan kısmında ölüme bağlı tasarrufta bulunabilir",
+    "Bu mirasçılardan hiç biri yoksa, mirasbırakan mirasının tamamında tasarruf edebilir"
+   ]
+  },
+  {
+   "iddia": "Miras ortaklığı, elbirliği ve temsilci",
+   "kanun": "TMK",
+   "madde": "640",
+   "alinti": [
+    "bütün hak ve borçları kapsayan bir ortaklık meydana gelir",
+    "Mirasçılar terekeye elbirliğiyle sahip olurlar",
+    "miras ortaklığına paylaşmaya kadar bir temsilci atayabilir"
+   ]
+  },
+  {
+   "iddia": "Paylaşma serbestisi",
+   "kanun": "TMK",
+   "madde": "646",
+   "alinti": [
+    "Aksine düzenleme olmadıkça mirasçılar, paylaşmanın nasıl yapılacağını serbestçe kararlaştırırlar"
+   ]
+  },
+  {
+   "iddia": "Paylaşma sözleşmesi yazılı olur; paylı mülkiyete dönüştürme kabul edilebilir",
+   "kanun": "TMK",
+   "madde": "676",
+   "alinti": [
+    "miras payları oranında paylı mülkiyete dönüştürülmesini de kabul edebilirler",
+    "Paylaşma sözleşmesinin geçerliliği yazılı şekilde yapılmasına bağlıdır"
+   ]
+  },
+  {
+   "iddia": "Paylaşmayı isteme hakkı ve paylaştırma",
+   "kanun": "TMK",
+   "madde": "642",
+   "alinti": [
+    "ortaklığı sürdürmekle yükümlü olmadıkça, her zaman mirasın paylaşılmasını isteyebilir",
+    "aynen, olanak yoksa satış yoluyla paylaştırılmasına karar verilmesini sulh mahkemesinden isteyebilir",
+    "taşınmazlardan her birinin tamamının bir mirasçıya verilmesi suretiyle"
+   ]
+  },
+  {
+   "iddia": "Mirasçılık ölüm tarihindeki hükümlere göre belirlenir",
+   "kanun": "TMK Uygulama K.",
+   "madde": "17",
+   "alinti": [
+    "miras bırakanın ölümü tarihinde yürürlükte olan hükümlere göre belirlenir"
+   ]
+  }
+ ],
+ "kararlar": []
+}

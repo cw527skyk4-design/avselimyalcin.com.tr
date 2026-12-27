@@ -1,0 +1,173 @@
+{
+ "yazan": "yaz-miras",
+ "iddialar": [
+  {
+   "iddia": "Sağ kalan eşin birlikte mirasçı olduğu gruba göre payı",
+   "kanun": "TMK",
+   "madde": "499",
+   "alinti": [
+    "altsoyu ile birlikte mirasçı olursa, mirasın dörtte biri",
+    "ana ve baba zümresi ile birlikte mirasçı olursa, mirasın yarısı",
+    "büyük ana ve büyük babaları ve onların çocukları ile birlikte mirasçı olursa, mirasın dörtte üçü, bunlar da yoksa mirasın tamamı eşe kalır"
+   ]
+  },
+  {
+   "iddia": "Altsoy yoksa ana ve baba eşit mirasçıdır; önce ölenin yerini altsoyu alır",
+   "kanun": "TMK",
+   "madde": "496",
+   "alinti": [
+    "Altsoyu bulunmayan mirasbırakanın mirasçıları, ana ve babasıdır. Bunlar eşit olarak mirasçıdırlar",
+    "önce ölmüş olan ana ve babanın yerlerini, her derecede halefiyet yoluyla kendi altsoyları alır",
+    "Bir tarafta hiç mirasçı bulunmadığı takdirde, bütün miras diğer taraftaki mirasçılara kalır"
+   ]
+  },
+  {
+   "iddia": "Yasal mal rejimi edinilmiş mallara katılmadır",
+   "kanun": "TMK",
+   "madde": "202",
+   "alinti": [
+    "Eşler arasında edinilmiş mallara katılma rejiminin uygulanması asıldır"
+   ]
+  },
+  {
+   "iddia": "Mal rejimi ölümle sona erer",
+   "kanun": "TMK",
+   "madde": "225",
+   "alinti": [
+    "Mal rejimi, eşlerden birinin ölümü veya başka bir mal rejiminin kabulüyle sona erer"
+   ]
+  },
+  {
+   "iddia": "Artık değerin yarısı üzerinde hak ve takas",
+   "kanun": "TMK",
+   "madde": "236",
+   "alinti": [
+    "Her eş veya mirasçıları, diğer eşe ait artık değerin yarısı üzerinde hak sahibi olurlar. Alacaklar takas edilir"
+   ]
+  },
+  {
+   "iddia": "Edinilmiş mal, rejim süresince karşılığı verilerek elde edilen değerdir",
+   "kanun": "TMK",
+   "madde": "219",
+   "alinti": [
+    "her eşin bu mal rejiminin devamı süresince karşılığını vererek elde ettiği malvarlığı değerleridir"
+   ]
+  },
+  {
+   "iddia": "Artık değer tanımı",
+   "kanun": "TMK",
+   "madde": "231",
+   "alinti": [
+    "her eşin edinilmiş mallarının toplam değerinden bu mallara ilişkin borçlar çıkarıldıktan sonra kalan miktardır"
+   ]
+  },
+  {
+   "iddia": "Miras veya karşılıksız kazanma yoluyla gelen değerler kişisel maldır",
+   "kanun": "TMK",
+   "madde": "220",
+   "alinti": [
+    "bir eşin sonradan miras yoluyla ya da herhangi bir şekilde karşılıksız kazanma yoluyla elde ettiği malvarlığı değerleri"
+   ]
+  },
+  {
+   "iddia": "Miras ölümle bütün olarak kazanılır; mirasçı borçlardan kişisel sorumludur",
+   "kanun": "TMK",
+   "madde": "599",
+   "alinti": [
+    "mirasbırakanın ölümü ile mirası bir bütün olarak, kanun gereğince kazanırlar",
+    "mirasbırakanın borçlarından kişisel olarak sorumlu olurlar"
+   ]
+  },
+  {
+   "iddia": "Kanunun yürürlük tarihi",
+   "kanun": "TMK",
+   "madde": "1029",
+   "alinti": [
+    "Bu Kanun 1 Ocak 2002 tarihinde yürürlüğe girer"
+   ]
+  },
+  {
+   "iddia": "Önceki evliliklerde eski mal rejimi o döneme kadar geçerlidir",
+   "kanun": "TMK Uygulama K.",
+   "madde": "10",
+   "alinti": [
+    "yürürlüğe girdiği tarihten önce evlenmiş olan eşler arasında bu tarihe kadar tâbi oldukları mal rejimi devam eder"
+   ]
+  },
+  {
+   "iddia": "Aile konutunun eşe özgülenmesi",
+   "kanun": "TMK",
+   "madde": "652",
+   "alinti": [
+    "kendisine miras hakkına mahsuben mülkiyet hakkı tanınmasını isteyebilir",
+    "mülkiyet yerine intifa veya oturma hakkı tanınmasına da karar verilebilir",
+    "gerekli olan bölümlerde, sağ kalan eş bu hakları kullanamaz"
+   ]
+  },
+  {
+   "iddia": "Katılma alacağına mahsuben konutta intifa veya oturma, ev eşyasında mülkiyet; meslek istisnası",
+   "kanun": "TMK",
+   "madde": "240",
+   "alinti": [
+    "kendisine katılma alacağına mahsup edilmek, yetmez ise bedel eklenmek suretiyle intifa veya oturma hakkı tanınmasını isteyebilir",
+    "ev eşyası üzerinde kendisine mülkiyet hakkı tanınmasını isteyebilir",
+    "meslek veya sanatı icra etmesi için gerekli olan bölümlerde bu hakları kullanamaz"
+   ]
+  },
+  {
+   "iddia": "Saklı pay oranları",
+   "kanun": "TMK",
+   "madde": "506",
+   "alinti": [
+    "Altsoy için yasal miras payının yarısı",
+    "Ana ve babadan her biri için yasal miras payının dörtte biri",
+    "altsoy veya ana ve baba zümresiyle birlikte mirasçı olması hâlinde yasal miras payının tamamı, diğer hâllerde yasal miras payının dörtte üçü"
+   ]
+  },
+  {
+   "iddia": "Saklı payının karşılığını alamayan mirasçı tenkis davası açabilir",
+   "kanun": "TMK",
+   "madde": "560",
+   "alinti": [
+    "Saklı paylarının karşılığını alamayan mirasçılar, mirasbırakanın tasarruf edebileceği kısmı aşan tasarruflarının tenkisini dava edebilirler"
+   ]
+  },
+  {
+   "iddia": "Mirasçılıktan çıkarma ölüme bağlı tasarrufla ve iki sebeple yapılır",
+   "kanun": "TMK",
+   "madde": "510",
+   "alinti": [
+    "ölüme bağlı bir tasarrufla saklı paylı mirasçısını mirasçılıktan çıkarabilir",
+    "mirasbırakanın yakınlarından birine karşı ağır bir suç işlemişse",
+    "aile hukukundan doğan yükümlülüklerini önemli ölçüde yerine getirmemişse"
+   ]
+  },
+  {
+   "iddia": "Boşanan eş yasal mirasçı değildir; dava sürerken ölümde de kusur ispatlanırsa aynı sonuç",
+   "kanun": "TMK",
+   "madde": "181",
+   "alinti": [
+    "Boşanan eşler, bu sıfatla birbirlerinin yasal mirasçısı olamazlar",
+    "önce yapılmış olan ölüme bağlı tasarruflarla kendilerine sağlanan hakları, aksi tasarruftan anlaşılmadıkça, kaybederler",
+    "ölen eşin mirasçılarından birisinin davaya devam etmesi ve diğer eşin kusurunun ispatlanması hâlinde de"
+   ]
+  },
+  {
+   "iddia": "Altsoyun tamamı reddederse pay eşe geçer",
+   "kanun": "TMK",
+   "madde": "613",
+   "alinti": [
+    "Altsoyun tamamının mirası reddetmesi hâlinde, bunların payı sağ kalan eşe geçer"
+   ]
+  },
+  {
+   "iddia": "Bir mirasçının reddinde payın geçişi",
+   "kanun": "TMK",
+   "madde": "611",
+   "alinti": [
+    "onun payı, miras açıldığı zaman kendisi sağ değilmiş gibi, hak sahiplerine geçer"
+   ]
+  }
+ ],
+ "kararlar": []
+}

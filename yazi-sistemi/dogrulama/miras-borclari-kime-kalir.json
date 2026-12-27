@@ -1,0 +1,195 @@
+{
+ "yazan": "yaz-miras",
+ "iddialar": [
+  {
+   "iddia": "Miras ölümle bütün olarak kazanılır; mirasçı borçlardan kişisel sorumludur",
+   "kanun": "TMK",
+   "madde": "599",
+   "alinti": [
+    "mirasbırakanın ölümü ile mirası bir bütün olarak, kanun gereğince kazanırlar",
+    "mirasbırakanın borçlarından kişisel olarak sorumlu olurlar"
+   ]
+  },
+  {
+   "iddia": "Ret hakkı ve borca batık mirasın reddedilmiş sayılması",
+   "kanun": "TMK",
+   "madde": "605",
+   "alinti": [
+    "Yasal ve atanmış mirasçılar mirası reddedebilirler",
+    "ödemeden aczi açıkça belli veya resmen tespit edilmiş ise, miras reddedilmiş sayılır"
+   ]
+  },
+  {
+   "iddia": "Üç aylık ret süresi ve başlangıcı",
+   "kanun": "TMK",
+   "madde": "606",
+   "alinti": [
+    "Miras, üç ay içinde reddolunabilir",
+    "mirasçı olduklarını daha sonra öğrendikleri ispat edilmedikçe mirasbırakanın ölümünü öğrendikleri",
+    "tasarrufunun kendilerine resmen bildirildiği tarihten işlemeye başlar"
+   ]
+  },
+  {
+   "iddia": "Bir mirasçının reddinde payın geçişi",
+   "kanun": "TMK",
+   "madde": "611",
+   "alinti": [
+    "onun payı, miras açıldığı zaman kendisi sağ değilmiş gibi, hak sahiplerine geçer"
+   ]
+  },
+  {
+   "iddia": "Müteselsil sorumluluk",
+   "kanun": "TMK",
+   "madde": "641",
+   "alinti": [
+    "Mirasçılar, tereke borçlarından müteselsilen sorumludurlar"
+   ]
+  },
+  {
+   "iddia": "Müteselsil borçluluk tanımı",
+   "kanun": "TBK",
+   "madde": "162",
+   "alinti": [
+    "alacaklıya karşı borcun tamamından sorumlu olmayı kabul ettiğini bildirirse, müteselsil borçluluk doğar",
+    "müteselsil borçluluk ancak kanunda öngörülen hâllerde doğar"
+   ]
+  },
+  {
+   "iddia": "Mirasçılar arasında rücu",
+   "kanun": "TMK",
+   "madde": "682",
+   "alinti": [
+    "fazlasını ödeyen mirasçı, diğer mirasçılara rücu edebilir",
+    "terekedeki borçları miras payı oranında ödemekle yükümlüdür"
+   ]
+  },
+  {
+   "iddia": "Paylaşmadan sonra beş yıl müteselsil sorumluluk",
+   "kanun": "TMK",
+   "madde": "681",
+   "alinti": [
+    "paylaşmadan sonra da bütün malvarlıklarıyla müteselsilen sorumludurlar",
+    "muacceliyet tarihinin üzerinden beş yıl geçmekle teselsül sona erer"
+   ]
+  },
+  {
+   "iddia": "Reddin şekli",
+   "kanun": "TMK",
+   "madde": "609",
+   "alinti": [
+    "sulh mahkemesine sözlü veya yazılı beyanla yapılır",
+    "Reddin kayıtsız ve şartsız olması gerekir",
+    "reddeden mirasçı isterse kendisine reddi gösteren bir belge verilir"
+   ]
+  },
+  {
+   "iddia": "Ret hakkının düşmesi",
+   "kanun": "TMK",
+   "madde": "610",
+   "alinti": [
+    "Yasal süre içinde mirası reddetmeyen mirasçı, mirası kayıtsız şartsız kazanmış olur",
+    "tereke mallarını gizleyen veya kendisine maleden mirasçı, mirası reddedemez",
+    "cebrî icra takibi yapılması, ret hakkını ortadan kaldırmaz"
+   ]
+  },
+  {
+   "iddia": "Resmî defter tutulması istemi",
+   "kanun": "TMK",
+   "madde": "619",
+   "alinti": [
+    "terekenin resmî defterinin tutulmasını isteyebilir",
+    "bir ay içinde sulh hâkiminden istenir"
+   ]
+  },
+  {
+   "iddia": "Defterden sonra bir aylık beyan çağrısı",
+   "kanun": "TMK",
+   "madde": "626",
+   "alinti": [
+    "her mirasçı, mahkemece bir ay içinde beyanda bulunmaya çağrılır"
+   ]
+  },
+  {
+   "iddia": "Deftere göre kabulde sorumluluk",
+   "kanun": "TMK",
+   "madde": "628",
+   "alinti": [
+    "mirasçıya sadece deftere yazılmış borçlarla geçer",
+    "hem tereke malları, hem kendi malvarlığı ile sorumludur"
+   ]
+  },
+  {
+   "iddia": "Resmî tasfiye",
+   "kanun": "TMK",
+   "madde": "632",
+   "alinti": [
+    "terekenin resmî tasfiyesini isteyebilir",
+    "birinin mirası kabul etmesi hâlinde dikkate alınmaz",
+    "Resmî tasfiye hâlinde mirasçılar, terekenin borçlarından sorumlu olmazlar"
+   ]
+  },
+  {
+   "iddia": "Deftere yazılmayan alacaklar",
+   "kanun": "TMK",
+   "madde": "629",
+   "alinti": [
+    "terekeden kendisine geçen mallarla da sorumlu tutulamaz",
+    "zenginleşmesi ölçüsünde sorumlu kalır",
+    "bu haklarını güvenceden alabilirler"
+   ]
+  },
+  {
+   "iddia": "Kefalet borçlarında sınır",
+   "kanun": "TMK",
+   "madde": "630",
+   "alinti": [
+    "mirası kayıtsız ve şartsız kabul etmiş olsalar bile",
+    "kefalet sebebiyle alacaklı olanlara ne düşecek idiyse ancak o miktarla sorumlu olurlar"
+   ]
+  },
+  {
+   "iddia": "Ölüm hâlinde takibin geri bırakılması",
+   "kanun": "İİK",
+   "madde": "53",
+   "alinti": [
+    "ölüm günü ile beraber üç gün içinde takip geri bırakılır",
+    "müddetler geçinceye kadar takip geri kalır"
+   ]
+  },
+  {
+   "iddia": "Defter tutulurken takip yapılamaz",
+   "kanun": "TMK",
+   "madde": "625",
+   "alinti": [
+    "mirasbırakanın borçları için icra takibi yapılamaz"
+   ]
+  },
+  {
+   "iddia": "Mirasçı yoksa miras Devlete geçer",
+   "kanun": "TMK",
+   "madde": "501",
+   "alinti": [
+    "Mirasçı bırakmaksızın ölen kimsenin mirası Devlete geçer"
+   ]
+  },
+  {
+   "iddia": "Devletin sorumluluğu",
+   "kanun": "TMK",
+   "madde": "631",
+   "alinti": [
+    "sadece miras yoluyla edindiği değerler ölçüsünde sorumludur"
+   ]
+  },
+  {
+   "iddia": "Ödemeden âciz mirasta reddedenlerin sorumluluğu",
+   "kanun": "TMK",
+   "madde": "618",
+   "alinti": [
+    "ölümünden önceki beş yıl içinde ondan almış oldukları ve mirasın paylaşılmasında geri vermekle yükümlü olacakları değer ölçüsünde sorumlu olurlar",
+    "Olağan eğitim ve öğrenim giderleriyle âdet üzere verilen çeyiz, bu sorumluluğun dışındadır",
+    "geri verme zamanındaki zenginleşmeleri ölçüsünde sorumlu olurlar"
+   ]
+  }
+ ],
+ "kararlar": []
+}

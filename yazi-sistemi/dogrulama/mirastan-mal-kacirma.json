@@ -1,0 +1,119 @@
+{
+ "yazan": "yaz-miras",
+ "iddialar": [
+  {
+   "iddia": "Gerçek ve ortak irade esastır",
+   "kanun": "TBK",
+   "madde": "19",
+   "alinti": [
+    "gerçek amaçlarını gizlemek için kullandıkları sözcüklere bakılmaksızın, gerçek ve ortak iradeleri esas alınır"
+   ]
+  },
+  {
+   "iddia": "Taşınmaz devri sözleşmesi resmî şekle bağlıdır",
+   "kanun": "TMK",
+   "madde": "706",
+   "alinti": [
+    "Taşınmaz mülkiyetinin devrini amaçlayan sözleşmelerin geçerli olması, resmî şekilde düzenlenmiş bulunmalarına bağlıdır"
+   ]
+  },
+  {
+   "iddia": "Altsoy yoksa ana ve baba eşit mirasçıdır; önce ölenin yerini altsoyu alır",
+   "kanun": "TMK",
+   "madde": "496",
+   "alinti": [
+    "Altsoyu bulunmayan mirasbırakanın mirasçıları, ana ve babasıdır. Bunlar eşit olarak mirasçıdırlar",
+    "önce ölmüş olan ana ve babanın yerlerini, her derecede halefiyet yoluyla kendi altsoyları alır",
+    "Bir tarafta hiç mirasçı bulunmadığı takdirde, bütün miras diğer taraftaki mirasçılara kalır"
+   ]
+  },
+  {
+   "iddia": "Saklı pay oranları",
+   "kanun": "TMK",
+   "madde": "506",
+   "alinti": [
+    "Altsoy için yasal miras payının yarısı",
+    "Ana ve babadan her biri için yasal miras payının dörtte biri",
+    "altsoy veya ana ve baba zümresiyle birlikte mirasçı olması hâlinde yasal miras payının tamamı, diğer hâllerde yasal miras payının dörtte üçü"
+   ]
+  },
+  {
+   "iddia": "İspat yükü",
+   "kanun": "HMK",
+   "madde": "190",
+   "alinti": [
+    "iddia edilen vakıaya bağlanan hukuki sonuçtan kendi lehine hak çıkaran tarafa aittir"
+   ]
+  },
+  {
+   "iddia": "Saklı payının karşılığını alamayan mirasçı tenkis davası açabilir",
+   "kanun": "TMK",
+   "madde": "560",
+   "alinti": [
+    "Saklı paylarının karşılığını alamayan mirasçılar, mirasbırakanın tasarruf edebileceği kısmı aşan tasarruflarının tenkisini dava edebilirler"
+   ]
+  },
+  {
+   "iddia": "Tenkis davasında bir ve on yıllık süreler; def'i",
+   "kanun": "TMK",
+   "madde": "571",
+   "alinti": [
+    "saklı paylarının zedelendiğini öğrendikleri tarihten başlayarak bir yıl ve her hâlde vasiyetnamelerde açılma tarihinin, diğer tasarruflarda mirasın açılması tarihinin üzerinden on yıl geçmekle düşer",
+    "süreler iptal kararının kesinleşmesi tarihinde işlemeye başlar",
+    "def'i yoluyla her zaman ileri sürülebilir"
+   ]
+  },
+  {
+   "iddia": "Tenkise tabi sağlararası kazandırmalar",
+   "kanun": "TMK",
+   "madde": "565",
+   "alinti": [
+    "mirasçılık sıfatını kaybeden yasal mirasçıya miras payına mahsuben yapmış olduğu sağlararası kazandırmalar",
+    "alışılmışın dışında verilen çeyiz ve kuruluş sermayesi",
+    "Miras haklarının ölümden önce tasfiyesi maksadıyla yapılan kazandırmalar",
+    "ölümünden önceki bir yıl içinde âdet üzere verilen hediyeler dışında yapmış olduğu bağışlamalar",
+    "saklı pay kurallarını etkisiz kılmak amacıyla yaptığı açık olan kazandırmalar"
+   ]
+  },
+  {
+   "iddia": "Denkleştirme",
+   "kanun": "TMK",
+   "madde": "669",
+   "alinti": [
+    "terekeye geri vermekle birbirlerine karşı yükümlüdürler",
+    "aksi mirasbırakan tarafından açıkça belirtilmiş olmadıkça, denkleştirmeye tâbidir"
+   ]
+  },
+  {
+   "iddia": "İyiniyetli üçüncü kişinin korunması",
+   "kanun": "TMK",
+   "madde": "1023",
+   "alinti": [
+    "iyiniyetle dayanarak mülkiyet veya bir başka aynî hak kazanan üçüncü kişinin bu kazanımı korunur"
+   ]
+  },
+  {
+   "iddia": "İyiniyetli olmayan üçüncü kişi yolsuz tescile dayanamaz",
+   "kanun": "TMK",
+   "madde": "1024",
+   "alinti": [
+    "bunu bilen veya bilmesi gereken üçüncü kişi bu tescile dayanamaz"
+   ]
+  }
+ ],
+ "kararlar": [
+  {
+   "mahkeme": "Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu",
+   "esas": "1974/1",
+   "karar": "1974/2",
+   "tarih": "1974-04-01",
+   "kaynak": "Resmî Gazete, 30/5/1974, sayı 14900, s. 4-5 (https://www.resmigazete.gov.tr/arsiv/14900.pdf)",
+   "alinti": [
+    "saklı pay sahibi olsun ya da olmasın miras hakkı çiğnenen tüm mirasçılarının, görünürdeki satış sözleşmesinin Borçlar Kanununun 18. maddesine dayanarak muvazaalı olduğunu ve gizli bağış sözleşmesinin de şekil koşulundan yoksun bulunduğunu ileri sürerek dava açabileceklerine",
+    "muvazaa iddiasının isbatı ve ispat biçimi, İçtihadı Birleştirmenin kapsamı dışında kaldığı kabul edilmiştir",
+    "tasarruf işleminin Tapu Sicilinde kayıtlı olan, taşınmaz malın, görünüşte satış ve gerçekte ise hibe biçiminde oluştuğu olayıyla sınırlandırılmıştır"
+   ],
+   "okunma": "2026-12-27"
+  }
+ ]
+}

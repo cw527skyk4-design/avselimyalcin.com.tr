@@ -1,0 +1,120 @@
+{
+ "yazan": "yaz-miras",
+ "iddialar": [
+  {
+   "iddia": "Mirasçılıktan çıkarma ölüme bağlı tasarrufla ve iki sebeple yapılır",
+   "kanun": "TMK",
+   "madde": "510",
+   "alinti": [
+    "ölüme bağlı bir tasarrufla saklı paylı mirasçısını mirasçılıktan çıkarabilir",
+    "mirasbırakanın yakınlarından birine karşı ağır bir suç işlemişse",
+    "aile hukukundan doğan yükümlülüklerini önemli ölçüde yerine getirmemişse"
+   ]
+  },
+  {
+   "iddia": "Ölüme bağlı tasarruf vasiyetname veya miras sözleşmesiyle yapılır; kalan kısım yasal mirasçılara kalır",
+   "kanun": "TMK",
+   "madde": "514",
+   "alinti": [
+    "vasiyetname ya da miras sözleşmesiyle tasarrufta bulunabilir",
+    "üzerinde tasarruf etmediği kısım yasal mirasçılarına kalır"
+   ]
+  },
+  {
+   "iddia": "Sebep tasarrufta belirtilmeli; ispat yararlanana düşer; ispatlanmazsa saklı pay korunur",
+   "kanun": "TMK",
+   "madde": "512",
+   "alinti": [
+    "ancak buna ilişkin tasarrufunda çıkarma sebebini belirtmişse geçerlidir",
+    "belirtilen sebebin varlığını ispat, çıkarmadan yararlanan mirasçıya veya vasiyet alacaklısına düşer",
+    "mirasçının saklı payı dışında yerine getirilir",
+    "açık bir yanılma yüzünden yapmışsa, çıkarma geçersiz olur"
+   ]
+  },
+  {
+   "iddia": "Vasiyetin üç şekli",
+   "kanun": "TMK",
+   "madde": "531",
+   "alinti": [
+    "resmî şekilde veya mirasbırakanın el yazısı ile ya da sözlü olarak yapılabilir"
+   ]
+  },
+  {
+   "iddia": "El yazılı vasiyetnamenin şartları ve saklanması",
+   "kanun": "TMK",
+   "madde": "538",
+   "alinti": [
+    "yapıldığı yıl, ay ve gün gösterilerek başından sonuna kadar mirasbırakanın el yazısıyla yazılmış ve imzalanmış olması zorunludur",
+    "saklanmak üzere açık veya kapalı olarak notere, sulh hâkimine veya yetkili memura bırakılabilir"
+   ]
+  },
+  {
+   "iddia": "Çıkarılan pay alamaz ve tenkis davası açamaz; pay altsoyuna geçer",
+   "kanun": "TMK",
+   "madde": "511",
+   "alinti": [
+    "mirastan pay alamayacağı gibi; tenkis davası da açamaz",
+    "mirasçılıktan çıkarılanın varsa altsoyuna, yoksa mirasbırakanın yasal mirasçılarına kalır",
+    "çıkarılan kimsenin altsoyu, o kimse mirasbırakandan önce ölmüş gibi saklı payını isteyebilir"
+   ]
+  },
+  {
+   "iddia": "Aciz belgesi olan altsoyun saklı payının yarısı için çıkarılması",
+   "kanun": "TMK",
+   "madde": "513",
+   "alinti": [
+    "hakkında borç ödemeden aciz belgesi bulunan altsoyunu, saklı payının yarısı için mirasçılıktan çıkarabilir",
+    "doğmuş ve doğacak çocuklarına özgülemesi şarttır",
+    "miras payının yarısını aşmıyorsa, mirasçılıktan çıkarılanın istemi üzerine çıkarma iptal olunur"
+   ]
+  },
+  {
+   "iddia": "Mirastan yoksunluk sebepleri ve af",
+   "kanun": "TMK",
+   "madde": "578",
+   "alinti": [
+    "kasten ve hukuka aykırı olarak öldüren veya öldürmeye teşebbüs edenler",
+    "sürekli şekilde ölüme bağlı tasarruf yapamayacak duruma getirenler",
+    "aldatma, zorlama veya korkutma yoluyla sağlayanlar ve engelleyenler",
+    "kasten ve hukuka aykırı olarak ortadan kaldıranlar veya bozanlar",
+    "Mirastan yoksunluk, mirasbırakanın affıyla ortadan kalkar"
+   ]
+  },
+  {
+   "iddia": "Yoksunluk altsoyu etkilemez",
+   "kanun": "TMK",
+   "madde": "579",
+   "alinti": [
+    "Mirastan yoksunluk, yalnız yoksun olanı etkiler",
+    "mirasbırakandan önce ölen kimsenin altsoyu gibi mirasçı olur"
+   ]
+  },
+  {
+   "iddia": "Altsoy, ana baba veya eş varsa yalnızca saklı paylar dışında tasarruf edilebilir; yoksa tamamında",
+   "kanun": "TMK",
+   "madde": "505",
+   "alinti": [
+    "Mirasçı olarak altsoyu, ana ve babası veya eşi bulunan miras bırakan, mirasının saklı paylar dışında kalan kısmında ölüme bağlı tasarrufta bulunabilir",
+    "Bu mirasçılardan hiç biri yoksa, mirasbırakan mirasının tamamında tasarruf edebilir"
+   ]
+  },
+  {
+   "iddia": "Mirastan feragat sözleşmesi mirasçılık sıfatını kaldırır",
+   "kanun": "TMK",
+   "madde": "528",
+   "alinti": [
+    "karşılıksız veya bir karşılık sağlanarak mirastan feragat sözleşmesi yapabilir",
+    "Feragat eden, mirasçılık sıfatını kaybeder"
+   ]
+  },
+  {
+   "iddia": "Miras sözleşmesi resmî vasiyetname şeklinde yapılır",
+   "kanun": "TMK",
+   "madde": "545",
+   "alinti": [
+    "Miras sözleşmesinin geçerli olması için resmî vasiyetname şeklinde düzenlenmesi gerekir"
+   ]
+  }
+ ],
+ "kararlar": []
+}
