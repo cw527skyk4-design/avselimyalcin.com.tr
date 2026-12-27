@@ -1,0 +1,108 @@
+{
+ "yazan": "yaz-aile-1",
+ "iddialar": [
+  {
+   "iddia": "Anlaşmalı boşanma: bir yıl, birlikte başvuru veya kabul, bizzat dinleme, anlaşmanın uygun bulunması, değişikliklerin kabulü",
+   "kanun": "TMK",
+   "madde": "166",
+   "alinti": [
+    "Evlilik en az bir yıl sürmüş ise, eşlerin birlikte başvurması ya da bir eşin diğerinin davasını kabul etmesi hâlinde",
+    "hâkimin tarafları bizzat dinleyerek iradelerinin serbestçe açıklandığına kanaat getirmesi",
+    "boşanmanın malî sonuçları ile çocukların durumu hususunda taraflarca kabul edilecek düzenlemeyi uygun bulması şarttır",
+    "tarafların ve çocukların menfaatlerini göz önünde tutarak bu anlaşmada gerekli gördüğü değişiklikleri yapabilir",
+    "Bu değişikliklerin taraflarca da kabulü hâlinde boşanmaya hükmolunur",
+    "Bu hâlde tarafların ikrarlarının hâkimi bağlamayacağı hükmü uygulanmaz"
+   ]
+  },
+  {
+   "iddia": "Maddi ve manevi tazminatın şartları",
+   "kanun": "TMK",
+   "madde": "174",
+   "alinti": [
+    "Mevcut veya beklenen menfaatleri boşanma yüzünden zedelenen kusursuz veya daha az kusurlu taraf, kusurlu taraftan uygun bir maddî tazminat isteyebilir",
+    "Boşanmaya sebep olan olaylar yüzünden kişilik hakkı saldırıya uğrayan taraf, kusurlu olan diğer taraftan manevî tazminat olarak uygun miktarda bir para ödenmesini isteyebilir"
+   ]
+  },
+  {
+   "iddia": "Yoksulluk nafakasının şartları",
+   "kanun": "TMK",
+   "madde": "175",
+   "alinti": [
+    "Boşanma yüzünden yoksulluğa düşecek taraf, kusuru daha ağır olmamak koşuluyla geçimi için diğer taraftan malî gücü oranında süresiz olarak nafaka isteyebilir",
+    "Nafaka yükümlüsünün kusuru aranmaz"
+   ]
+  },
+  {
+   "iddia": "Toptan veya irat biçiminde ödeme; manevi tazminat irat olamaz",
+   "kanun": "TMK",
+   "madde": "176",
+   "alinti": [
+    "Maddî tazminat ve yoksulluk nafakasının toptan veya durumun gereklerine göre irat biçiminde ödenmesine karar verilebilir",
+    "Manevî tazminatın irat biçiminde ödenmesine karar verilemez"
+   ]
+  },
+  {
+   "iddia": "Kendiliğinden ve mahkeme kararıyla kalkma hâlleri",
+   "kanun": "TMK",
+   "madde": "176",
+   "alinti": [
+    "alacaklı tarafın yeniden evlenmesi ya da taraflardan birinin ölümü hâlinde kendiliğinden kalkar",
+    "alacaklı tarafın evlenme olmaksızın fiilen evliymiş gibi yaşaması, yoksulluğunun ortadan kalkması ya da haysiyetsiz hayat sürmesi hâlinde mahkeme kararıyla kaldırılır"
+   ]
+  },
+  {
+   "iddia": "Artırma ve azaltma",
+   "kanun": "TMK",
+   "madde": "176",
+   "alinti": [
+    "Tarafların malî durumlarının değişmesi veya hakkaniyetin gerektirdiği hâllerde iradın artırılması veya azaltılmasına karar verilebilir"
+   ]
+  },
+  {
+   "iddia": "Bir yıllık zamanaşımı kesinleşmeden başlar",
+   "kanun": "TMK",
+   "madde": "178",
+   "alinti": [
+    "boşanma hükmünün kesinleşmesinin üzerinden bir yıl geçmekle zamanaşımına uğrar"
+   ]
+  },
+  {
+   "iddia": "Mal rejiminin tasfiyesi",
+   "kanun": "TMK",
+   "madde": "179",
+   "alinti": [
+    "Mal rejiminin tasfiyesinde eşlerin bağlı olduğu rejime ilişkin hükümler uygulanır"
+   ]
+  },
+  {
+   "iddia": "Boşanma yargılamasına özgü kurallar",
+   "kanun": "TMK",
+   "madde": "184",
+   "alinti": [
+    "vicdanen kanaat getirmedikçe, bunları ispatlanmış sayamaz",
+    "taraflara yemin öneremez",
+    "Tarafların bu konudaki her türlü ikrarları hâkimi bağlamaz",
+    "Hâkim, kanıtları serbestçe takdir eder",
+    "Boşanma veya ayrılığın fer'î sonuçlarına ilişkin anlaşmalar, hâkim tarafından onaylanmadıkça geçerli olmaz",
+    "taraflardan birinin istemi üzerine duruşmanın gizli yapılmasına karar verebilir"
+   ]
+  },
+  {
+   "iddia": "Hâkimin takdir yetkisi",
+   "kanun": "TMK",
+   "madde": "4",
+   "alinti": [
+    "hâkim, hukuka ve hakkaniyete göre karar verir"
+   ]
+  },
+  {
+   "iddia": "Taleple bağlılık",
+   "kanun": "HMK",
+   "madde": "26",
+   "alinti": [
+    "ondan fazlasına veya başka bir şeye karar veremez. Duruma göre, talep sonucundan daha azına karar verebilir"
+   ]
+  }
+ ],
+ "kararlar": []
+}

@@ -1,0 +1,236 @@
+{
+ "yazan": "yaz-aile-1",
+ "iddialar": [
+  {
+   "iddia": "Evlilik birliğinin temelinden sarsılması; davalının itiraz hakkı",
+   "kanun": "TMK",
+   "madde": "166",
+   "alinti": [
+    "ortak hayatı sürdürmeleri kendilerinden beklenmeyecek derecede temelinden sarsılmış olursa, eşlerden her biri boşanma davası açabilir",
+    "davacının kusuru daha ağır ise, davalının açılan davaya itiraz hakkı vardır",
+    "hakkın kötüye kullanılması niteliğinde ise ve evlilik birliğinin devamında davalı ve çocuklar bakımından korunmaya değer bir yarar kalmamışsa boşanmaya karar verilebilir"
+   ]
+  },
+  {
+   "iddia": "Anlaşmalı boşanma: bir yıl, birlikte başvuru veya kabul, bizzat dinleme, anlaşmanın uygun bulunması, değişikliklerin kabulü",
+   "kanun": "TMK",
+   "madde": "166",
+   "alinti": [
+    "Evlilik en az bir yıl sürmüş ise, eşlerin birlikte başvurması ya da bir eşin diğerinin davasını kabul etmesi hâlinde",
+    "hâkimin tarafları bizzat dinleyerek iradelerinin serbestçe açıklandığına kanaat getirmesi",
+    "boşanmanın malî sonuçları ile çocukların durumu hususunda taraflarca kabul edilecek düzenlemeyi uygun bulması şarttır",
+    "tarafların ve çocukların menfaatlerini göz önünde tutarak bu anlaşmada gerekli gördüğü değişiklikleri yapabilir",
+    "Bu değişikliklerin taraflarca da kabulü hâlinde boşanmaya hükmolunur",
+    "Bu hâlde tarafların ikrarlarının hâkimi bağlamayacağı hükmü uygulanmaz"
+   ]
+  },
+  {
+   "iddia": "Reddedilen davadan sonra bir yıl",
+   "kanun": "TMK",
+   "madde": "166",
+   "alinti": [
+    "kararın kesinleştiği tarihten başlayarak bir yıl geçmesi hâlinde, her ne sebeple olursa olsun ortak hayat yeniden kurulamamışsa",
+    "eşlerden birinin istemi üzerine boşanmaya karar verilir"
+   ]
+  },
+  {
+   "iddia": "Dava süresince geçici önlemler kendiliğinden alınır",
+   "kanun": "TMK",
+   "madde": "169",
+   "alinti": [
+    "özellikle eşlerin barınmasına, geçimine, eşlerin mallarının yönetimine ve çocukların bakım ve korunmasına ilişkin geçici önlemleri re'sen alır"
+   ]
+  },
+  {
+   "iddia": "İspat hâlinde boşanma veya ayrılık; ayrılığa karar verme koşulları",
+   "kanun": "TMK",
+   "madde": "170",
+   "alinti": [
+    "Boşanma sebebi ispatlanmış olursa, hâkim boşanmaya veya ayrılığa karar verir",
+    "Dava yalnız ayrılığa ilişkinse, boşanmaya karar verilemez",
+    "ancak ortak hayatın yeniden kurulması olasılığı bulunduğu takdirde ayrılığa karar verilebilir"
+   ]
+  },
+  {
+   "iddia": "Velayet, kişisel ilişki ve giderlere katılma",
+   "kanun": "TMK",
+   "madde": "182",
+   "alinti": [
+    "ana ve babanın haklarını ve çocuk ile olan kişisel ilişkilerini düzenler",
+    "çocuğun özellikle sağlık, eğitim ve ahlâk bakımından yararları esas tutulur",
+    "Bu eş, çocuğun bakım ve eğitim giderlerine gücü oranında katılmak zorundadır"
+   ]
+  },
+  {
+   "iddia": "Boşanma yargılamasına özgü kurallar",
+   "kanun": "TMK",
+   "madde": "184",
+   "alinti": [
+    "vicdanen kanaat getirmedikçe, bunları ispatlanmış sayamaz",
+    "taraflara yemin öneremez",
+    "Tarafların bu konudaki her türlü ikrarları hâkimi bağlamaz",
+    "Hâkim, kanıtları serbestçe takdir eder",
+    "Boşanma veya ayrılığın fer'î sonuçlarına ilişkin anlaşmalar, hâkim tarafından onaylanmadıkça geçerli olmaz",
+    "taraflardan birinin istemi üzerine duruşmanın gizli yapılmasına karar verebilir"
+   ]
+  },
+  {
+   "iddia": "Sulhe teşvik ve uzman desteği",
+   "kanun": "4787 s. K.",
+   "madde": "7",
+   "alinti": [
+    "bunların sulh yoluyla çözümünü, gerektiğinde uzmanlardan da yararlanarak teşvik eder"
+   ]
+  },
+  {
+   "iddia": "Davanın açılma zamanı",
+   "kanun": "HMK",
+   "madde": "118",
+   "alinti": [
+    "dava dilekçesinin kaydedildiği tarihte açılmış sayılır"
+   ]
+  },
+  {
+   "iddia": "Dava dilekçesinin içeriği",
+   "kanun": "HMK",
+   "madde": "119",
+   "alinti": [
+    "Davacı ile davalının adı, soyadı ve adresleri",
+    "bütün vakıaların sıra numarası altında açık özetleri",
+    "hangi delillerle ispat edileceği",
+    "Açık bir şekilde talep sonucu"
+   ]
+  },
+  {
+   "iddia": "Harç ve gider avansı",
+   "kanun": "HMK",
+   "madde": "120",
+   "alinti": [
+    "her yıl Adalet Bakanlığınca çıkarılacak gider avansı tarifesinde belirlenecek olan tutarı, dava açarken mahkeme veznesine yatırmak zorundadır"
+   ]
+  },
+  {
+   "iddia": "Cevap süresi ve ek süre",
+   "kanun": "HMK",
+   "madde": "127",
+   "alinti": [
+    "dava dilekçesinin davalıya tebliğinden itibaren iki haftadır",
+    "bir defaya mahsus olmak ve bir ayı geçmemek üzere ek bir süre verilebilir"
+   ]
+  },
+  {
+   "iddia": "Cevap vermemenin sonucu",
+   "kanun": "HMK",
+   "madde": "128",
+   "alinti": [
+    "ileri sürdüğü vakıaların tamamını inkâr etmiş sayılır"
+   ]
+  },
+  {
+   "iddia": "Karşı davanın süresi",
+   "kanun": "HMK",
+   "madde": "133",
+   "alinti": [
+    "cevap dilekçesiyle veya esasa cevap süresi içinde ayrı bir dilekçe verilmek suretiyle açılır"
+   ]
+  },
+  {
+   "iddia": "Cevaba cevap ve ikinci cevap",
+   "kanun": "HMK",
+   "madde": "136",
+   "alinti": [
+    "cevap dilekçesinin kendisine tebliğinden itibaren iki hafta içinde cevaba cevap dilekçesi",
+    "iki hafta içinde ikinci cevap dilekçesi verebilir"
+   ]
+  },
+  {
+   "iddia": "Ön incelemenin kapsamı",
+   "kanun": "HMK",
+   "madde": "137",
+   "alinti": [
+    "Dilekçelerin karşılıklı verilmesinden sonra ön inceleme yapılır",
+    "dava şartlarını ve ilk itirazları inceler, uyuşmazlık konularını tam olarak belirler"
+   ]
+  },
+  {
+   "iddia": "Belgelerin sunulması için iki haftalık kesin süre",
+   "kanun": "HMK",
+   "madde": "139",
+   "alinti": [
+    "Davetiyenin tebliğinden itibaren iki haftalık kesin süre içinde",
+    "henüz sunmadıkları belgeleri mahkemeye sunmaları"
+   ]
+  },
+  {
+   "iddia": "Belge sunmamanın sonucu",
+   "kanun": "HMK",
+   "madde": "140",
+   "alinti": [
+    "gerekli açıklamayı yapmayan tarafın bu delillere dayanmaktan vazgeçmiş sayılmasına karar verilir"
+   ]
+  },
+  {
+   "iddia": "Genişletme yasağı",
+   "kanun": "HMK",
+   "madde": "141",
+   "alinti": [
+    "Dilekçelerin karşılıklı verilmesinden sonra iddia veya savunma genişletilemez yahut değiştirilemez",
+    "ıslah ve karşı tarafın açık muvafakati hükümleri saklıdır"
+   ]
+  },
+  {
+   "iddia": "Tahkikat duruşması; duruşmalar arası en çok üç ay",
+   "kanun": "HMK",
+   "madde": "147",
+   "alinti": [
+    "ön inceleme aşamasının tamamlanmasından sonra tahkikat ve sözlü yargılama için duruşmaya davet edilir",
+    "Duruşmalar arasındaki süre üç aydan daha uzun olamaz",
+    "hâkim gerekçesini belirterek daha uzun bir süre belirleyebilir"
+   ]
+  },
+  {
+   "iddia": "Takipsiz bırakılan dava",
+   "kanun": "HMK",
+   "madde": "150",
+   "alinti": [
+    "duruşmaya gelmedikleri veya gelip de davayı takip etmeyeceklerini bildirdikleri takdirde dosyanın işlemden kaldırılmasına karar verilir",
+    "İşlemden kaldırıldığı tarihten başlayarak üç ay içinde yenilenmeyen davalar, sürenin dolduğu gün itibarıyla açılmamış sayılır"
+   ]
+  },
+  {
+   "iddia": "Sözlü yargılama ve hüküm",
+   "kanun": "HMK",
+   "madde": "186",
+   "alinti": [
+    "aynı duruşmada sözlü yargılama aşamasına geçer",
+    "taraflara son sözlerini sorar ve hükmünü verir"
+   ]
+  },
+  {
+   "iddia": "Hukuka aykırı delil",
+   "kanun": "HMK",
+   "madde": "189",
+   "alinti": [
+    "Hukuka aykırı olarak elde edilmiş olan deliller, mahkeme tarafından bir vakıanın ispatında dikkate alınamaz"
+   ]
+  },
+  {
+   "iddia": "Tanık listesi",
+   "kanun": "HMK",
+   "madde": "240",
+   "alinti": [
+    "dinlenilmesi istenen tanıkların adı ve soyadı ile tebliğe elverişli adreslerini içeren listeyi",
+    "Bu listede gösterilmemiş olan kimseler tanık olarak dinlenemez ve ikinci bir liste verilemez"
+   ]
+  },
+  {
+   "iddia": "İstinaf süresi",
+   "kanun": "HMK",
+   "madde": "345",
+   "alinti": [
+    "İstinaf yoluna başvuru süresi iki haftadır. Bu süre, ilamın usulen taraflardan her birine tebliğiyle işlemeye başlar"
+   ]
+  }
+ ],
+ "kararlar": []
+}

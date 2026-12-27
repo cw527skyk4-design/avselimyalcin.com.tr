@@ -1,0 +1,133 @@
+{
+ "yazan": "yaz-aile-1",
+ "iddialar": [
+  {
+   "iddia": "Zinada dava hakkı; altı ay ve beş yıl; affeden dava açamaz",
+   "kanun": "TMK",
+   "madde": "161",
+   "alinti": [
+    "Eşlerden biri zina ederse, diğer eş boşanma davası açabilir",
+    "boşanma sebebini öğrenmesinden başlayarak altı ay ve her hâlde zina eyleminin üzerinden beş yıl geçmekle dava hakkı düşer",
+    "Affeden tarafın dava hakkı yoktur"
+   ]
+  },
+  {
+   "iddia": "Hayata kast, pek kötü veya onur kırıcı davranış; süreler ve af",
+   "kanun": "TMK",
+   "madde": "162",
+   "alinti": [
+    "hayatına kastedilmesi veya kendisine pek kötü davranılması ya da ağır derecede onur kırıcı bir davranışta bulunulması",
+    "öğrenmesinden başlayarak altı ay ve her hâlde bu sebebin doğumunun üzerinden beş yıl geçmekle dava hakkı düşer",
+    "Affeden tarafın dava hakkı yoktur"
+   ]
+  },
+  {
+   "iddia": "Suç işleme ve haysiyetsiz hayat; birlikte yaşama beklenememeli; her zaman dava",
+   "kanun": "TMK",
+   "madde": "163",
+   "alinti": [
+    "küçük düşürücü bir suç işler veya haysiyetsiz bir hayat sürer ve bu sebeplerden ötürü onunla birlikte yaşaması diğer eşten beklenemezse, bu eş her zaman boşanma davası açabilir"
+   ]
+  },
+  {
+   "iddia": "Terkin tanımı, ihtar ve bekleme süreleri",
+   "kanun": "TMK",
+   "madde": "164",
+   "alinti": [
+    "ayrılık, en az altı ay sürmüş ve bu durum devam etmekte ve istem üzerine hâkim veya noter tarafından yapılan ihtar sonuçsuz kalmış ise",
+    "Diğerini ortak konutu terk etmeye zorlayan veya haklı bir sebep olmaksızın ortak konuta dönmesini engelleyen eş de terk etmiş sayılır",
+    "iki ay içinde ortak konuta dönmesi gerektiği ve dönmemesi hâlinde doğacak sonuçlar",
+    "belirli sürenin dördüncü ayı bitmedikçe ihtar isteminde bulunulamaz ve ihtardan sonra iki ay geçmedikçe dava açılamaz"
+   ]
+  },
+  {
+   "iddia": "Akıl hastalığında çekilmezlik ve sağlık kurulu raporu",
+   "kanun": "TMK",
+   "madde": "165",
+   "alinti": [
+    "bu yüzden ortak hayat diğer eş için çekilmez hâle gelirse, hastalığın geçmesine olanak bulunmadığı resmî sağlık kurulu raporuyla tespit edilmek koşuluyla"
+   ]
+  },
+  {
+   "iddia": "Evlilik birliğinin temelinden sarsılması; davalının itiraz hakkı",
+   "kanun": "TMK",
+   "madde": "166",
+   "alinti": [
+    "ortak hayatı sürdürmeleri kendilerinden beklenmeyecek derecede temelinden sarsılmış olursa, eşlerden her biri boşanma davası açabilir",
+    "davacının kusuru daha ağır ise, davalının açılan davaya itiraz hakkı vardır",
+    "hakkın kötüye kullanılması niteliğinde ise ve evlilik birliğinin devamında davalı ve çocuklar bakımından korunmaya değer bir yarar kalmamışsa boşanmaya karar verilebilir"
+   ]
+  },
+  {
+   "iddia": "Anlaşmalı boşanma: bir yıl, birlikte başvuru veya kabul, bizzat dinleme, anlaşmanın uygun bulunması, değişikliklerin kabulü",
+   "kanun": "TMK",
+   "madde": "166",
+   "alinti": [
+    "Evlilik en az bir yıl sürmüş ise, eşlerin birlikte başvurması ya da bir eşin diğerinin davasını kabul etmesi hâlinde",
+    "hâkimin tarafları bizzat dinleyerek iradelerinin serbestçe açıklandığına kanaat getirmesi",
+    "boşanmanın malî sonuçları ile çocukların durumu hususunda taraflarca kabul edilecek düzenlemeyi uygun bulması şarttır",
+    "tarafların ve çocukların menfaatlerini göz önünde tutarak bu anlaşmada gerekli gördüğü değişiklikleri yapabilir",
+    "Bu değişikliklerin taraflarca da kabulü hâlinde boşanmaya hükmolunur",
+    "Bu hâlde tarafların ikrarlarının hâkimi bağlamayacağı hükmü uygulanmaz"
+   ]
+  },
+  {
+   "iddia": "Reddedilen davadan sonra bir yıl",
+   "kanun": "TMK",
+   "madde": "166",
+   "alinti": [
+    "kararın kesinleştiği tarihten başlayarak bir yıl geçmesi hâlinde, her ne sebeple olursa olsun ortak hayat yeniden kurulamamışsa",
+    "eşlerden birinin istemi üzerine boşanmaya karar verilir"
+   ]
+  },
+  {
+   "iddia": "Boşanma yerine ayrılık istenebilir",
+   "kanun": "TMK",
+   "madde": "167",
+   "alinti": [
+    "dilerse boşanma, dilerse ayrılık isteyebilir"
+   ]
+  },
+  {
+   "iddia": "İspat hâlinde boşanma veya ayrılık; ayrılığa karar verme koşulları",
+   "kanun": "TMK",
+   "madde": "170",
+   "alinti": [
+    "Boşanma sebebi ispatlanmış olursa, hâkim boşanmaya veya ayrılığa karar verir",
+    "Dava yalnız ayrılığa ilişkinse, boşanmaya karar verilemez",
+    "ancak ortak hayatın yeniden kurulması olasılığı bulunduğu takdirde ayrılığa karar verilebilir"
+   ]
+  },
+  {
+   "iddia": "Ayrılık süresi",
+   "kanun": "TMK",
+   "madde": "171",
+   "alinti": [
+    "Ayrılığa bir yıldan üç yıla kadar bir süre için karar verilebilir"
+   ]
+  },
+  {
+   "iddia": "Boşanma yargılamasına özgü kurallar",
+   "kanun": "TMK",
+   "madde": "184",
+   "alinti": [
+    "vicdanen kanaat getirmedikçe, bunları ispatlanmış sayamaz",
+    "taraflara yemin öneremez",
+    "Tarafların bu konudaki her türlü ikrarları hâkimi bağlamaz",
+    "Hâkim, kanıtları serbestçe takdir eder",
+    "Boşanma veya ayrılığın fer'î sonuçlarına ilişkin anlaşmalar, hâkim tarafından onaylanmadıkça geçerli olmaz",
+    "taraflardan birinin istemi üzerine duruşmanın gizli yapılmasına karar verebilir"
+   ]
+  },
+  {
+   "iddia": "Artık değerin yarısı; zina veya hayata kastta payın azaltılması",
+   "kanun": "TMK",
+   "madde": "236",
+   "alinti": [
+    "diğer eşe ait artık değerin yarısı üzerinde hak sahibi olurlar",
+    "Zina veya hayata kast nedeniyle boşanma hâlinde hâkim, kusurlu eşin artık değerdeki pay oranının hakkaniyete uygun olarak azaltılmasına veya kaldırılmasına karar verebilir"
+   ]
+  }
+ ],
+ "kararlar": []
+}

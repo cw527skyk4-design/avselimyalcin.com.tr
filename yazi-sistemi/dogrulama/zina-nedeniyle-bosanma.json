@@ -1,0 +1,109 @@
+{
+ "yazan": "yaz-aile-1",
+ "iddialar": [
+  {
+   "iddia": "Zinada dava hakkı; altı ay ve beş yıl; affeden dava açamaz",
+   "kanun": "TMK",
+   "madde": "161",
+   "alinti": [
+    "Eşlerden biri zina ederse, diğer eş boşanma davası açabilir",
+    "boşanma sebebini öğrenmesinden başlayarak altı ay ve her hâlde zina eyleminin üzerinden beş yıl geçmekle dava hakkı düşer",
+    "Affeden tarafın dava hakkı yoktur"
+   ]
+  },
+  {
+   "iddia": "Evlilik birliğinin temelinden sarsılması; davalının itiraz hakkı",
+   "kanun": "TMK",
+   "madde": "166",
+   "alinti": [
+    "ortak hayatı sürdürmeleri kendilerinden beklenmeyecek derecede temelinden sarsılmış olursa, eşlerden her biri boşanma davası açabilir",
+    "davacının kusuru daha ağır ise, davalının açılan davaya itiraz hakkı vardır",
+    "hakkın kötüye kullanılması niteliğinde ise ve evlilik birliğinin devamında davalı ve çocuklar bakımından korunmaya değer bir yarar kalmamışsa boşanmaya karar verilebilir"
+   ]
+  },
+  {
+   "iddia": "Yetkili mahkeme",
+   "kanun": "TMK",
+   "madde": "168",
+   "alinti": [
+    "eşlerden birinin yerleşim yeri veya davadan önce son defa altı aydan beri birlikte oturdukları yer mahkemesidir"
+   ]
+  },
+  {
+   "iddia": "Maddi ve manevi tazminatın şartları",
+   "kanun": "TMK",
+   "madde": "174",
+   "alinti": [
+    "Mevcut veya beklenen menfaatleri boşanma yüzünden zedelenen kusursuz veya daha az kusurlu taraf, kusurlu taraftan uygun bir maddî tazminat isteyebilir",
+    "Boşanmaya sebep olan olaylar yüzünden kişilik hakkı saldırıya uğrayan taraf, kusurlu olan diğer taraftan manevî tazminat olarak uygun miktarda bir para ödenmesini isteyebilir"
+   ]
+  },
+  {
+   "iddia": "Yoksulluk nafakasının şartları",
+   "kanun": "TMK",
+   "madde": "175",
+   "alinti": [
+    "Boşanma yüzünden yoksulluğa düşecek taraf, kusuru daha ağır olmamak koşuluyla geçimi için diğer taraftan malî gücü oranında süresiz olarak nafaka isteyebilir",
+    "Nafaka yükümlüsünün kusuru aranmaz"
+   ]
+  },
+  {
+   "iddia": "Velayet, kişisel ilişki ve giderlere katılma",
+   "kanun": "TMK",
+   "madde": "182",
+   "alinti": [
+    "ana ve babanın haklarını ve çocuk ile olan kişisel ilişkilerini düzenler",
+    "çocuğun özellikle sağlık, eğitim ve ahlâk bakımından yararları esas tutulur",
+    "Bu eş, çocuğun bakım ve eğitim giderlerine gücü oranında katılmak zorundadır"
+   ]
+  },
+  {
+   "iddia": "Boşanma yargılamasına özgü kurallar",
+   "kanun": "TMK",
+   "madde": "184",
+   "alinti": [
+    "vicdanen kanaat getirmedikçe, bunları ispatlanmış sayamaz",
+    "taraflara yemin öneremez",
+    "Tarafların bu konudaki her türlü ikrarları hâkimi bağlamaz",
+    "Hâkim, kanıtları serbestçe takdir eder",
+    "Boşanma veya ayrılığın fer'î sonuçlarına ilişkin anlaşmalar, hâkim tarafından onaylanmadıkça geçerli olmaz",
+    "taraflardan birinin istemi üzerine duruşmanın gizli yapılmasına karar verebilir"
+   ]
+  },
+  {
+   "iddia": "Sadakat yükümlülüğü",
+   "kanun": "TMK",
+   "madde": "185",
+   "alinti": [
+    "Eşler birlikte yaşamak, birbirine sadık kalmak ve yardımcı olmak zorundadırlar"
+   ]
+  },
+  {
+   "iddia": "Artık değerin yarısı; zina veya hayata kastta payın azaltılması",
+   "kanun": "TMK",
+   "madde": "236",
+   "alinti": [
+    "diğer eşe ait artık değerin yarısı üzerinde hak sahibi olurlar",
+    "Zina veya hayata kast nedeniyle boşanma hâlinde hâkim, kusurlu eşin artık değerdeki pay oranının hakkaniyete uygun olarak azaltılmasına veya kaldırılmasına karar verebilir"
+   ]
+  },
+  {
+   "iddia": "Hukuka aykırı delil",
+   "kanun": "HMK",
+   "madde": "189",
+   "alinti": [
+    "Hukuka aykırı olarak elde edilmiş olan deliller, mahkeme tarafından bir vakıanın ispatında dikkate alınamaz"
+   ]
+  },
+  {
+   "iddia": "Tanık listesi",
+   "kanun": "HMK",
+   "madde": "240",
+   "alinti": [
+    "dinlenilmesi istenen tanıkların adı ve soyadı ile tebliğe elverişli adreslerini içeren listeyi",
+    "Bu listede gösterilmemiş olan kimseler tanık olarak dinlenemez ve ikinci bir liste verilemez"
+   ]
+  }
+ ],
+ "kararlar": []
+}

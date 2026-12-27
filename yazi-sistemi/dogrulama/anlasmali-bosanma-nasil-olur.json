@@ -1,0 +1,112 @@
+{
+ "yazan": "yaz-aile-1",
+ "iddialar": [
+  {
+   "iddia": "Anlaşmalı boşanma: bir yıl, birlikte başvuru veya kabul, bizzat dinleme, anlaşmanın uygun bulunması, değişikliklerin kabulü",
+   "kanun": "TMK",
+   "madde": "166",
+   "alinti": [
+    "Evlilik en az bir yıl sürmüş ise, eşlerin birlikte başvurması ya da bir eşin diğerinin davasını kabul etmesi hâlinde",
+    "hâkimin tarafları bizzat dinleyerek iradelerinin serbestçe açıklandığına kanaat getirmesi",
+    "boşanmanın malî sonuçları ile çocukların durumu hususunda taraflarca kabul edilecek düzenlemeyi uygun bulması şarttır",
+    "tarafların ve çocukların menfaatlerini göz önünde tutarak bu anlaşmada gerekli gördüğü değişiklikleri yapabilir",
+    "Bu değişikliklerin taraflarca da kabulü hâlinde boşanmaya hükmolunur",
+    "Bu hâlde tarafların ikrarlarının hâkimi bağlamayacağı hükmü uygulanmaz"
+   ]
+  },
+  {
+   "iddia": "Yetkili mahkeme",
+   "kanun": "TMK",
+   "madde": "168",
+   "alinti": [
+    "eşlerden birinin yerleşim yeri veya davadan önce son defa altı aydan beri birlikte oturdukları yer mahkemesidir"
+   ]
+  },
+  {
+   "iddia": "Maddi ve manevi tazminatın şartları",
+   "kanun": "TMK",
+   "madde": "174",
+   "alinti": [
+    "Mevcut veya beklenen menfaatleri boşanma yüzünden zedelenen kusursuz veya daha az kusurlu taraf, kusurlu taraftan uygun bir maddî tazminat isteyebilir",
+    "Boşanmaya sebep olan olaylar yüzünden kişilik hakkı saldırıya uğrayan taraf, kusurlu olan diğer taraftan manevî tazminat olarak uygun miktarda bir para ödenmesini isteyebilir"
+   ]
+  },
+  {
+   "iddia": "Yoksulluk nafakasının şartları",
+   "kanun": "TMK",
+   "madde": "175",
+   "alinti": [
+    "Boşanma yüzünden yoksulluğa düşecek taraf, kusuru daha ağır olmamak koşuluyla geçimi için diğer taraftan malî gücü oranında süresiz olarak nafaka isteyebilir",
+    "Nafaka yükümlüsünün kusuru aranmaz"
+   ]
+  },
+  {
+   "iddia": "Toptan veya irat biçiminde ödeme; manevi tazminat irat olamaz",
+   "kanun": "TMK",
+   "madde": "176",
+   "alinti": [
+    "Maddî tazminat ve yoksulluk nafakasının toptan veya durumun gereklerine göre irat biçiminde ödenmesine karar verilebilir",
+    "Manevî tazminatın irat biçiminde ödenmesine karar verilemez"
+   ]
+  },
+  {
+   "iddia": "Mal rejiminin tasfiyesi",
+   "kanun": "TMK",
+   "madde": "179",
+   "alinti": [
+    "Mal rejiminin tasfiyesinde eşlerin bağlı olduğu rejime ilişkin hükümler uygulanır"
+   ]
+  },
+  {
+   "iddia": "Velayet, kişisel ilişki ve giderlere katılma",
+   "kanun": "TMK",
+   "madde": "182",
+   "alinti": [
+    "ana ve babanın haklarını ve çocuk ile olan kişisel ilişkilerini düzenler",
+    "çocuğun özellikle sağlık, eğitim ve ahlâk bakımından yararları esas tutulur",
+    "Bu eş, çocuğun bakım ve eğitim giderlerine gücü oranında katılmak zorundadır"
+   ]
+  },
+  {
+   "iddia": "Boşanma yargılamasına özgü kurallar",
+   "kanun": "TMK",
+   "madde": "184",
+   "alinti": [
+    "vicdanen kanaat getirmedikçe, bunları ispatlanmış sayamaz",
+    "taraflara yemin öneremez",
+    "Tarafların bu konudaki her türlü ikrarları hâkimi bağlamaz",
+    "Hâkim, kanıtları serbestçe takdir eder",
+    "Boşanma veya ayrılığın fer'î sonuçlarına ilişkin anlaşmalar, hâkim tarafından onaylanmadıkça geçerli olmaz",
+    "taraflardan birinin istemi üzerine duruşmanın gizli yapılmasına karar verebilir"
+   ]
+  },
+  {
+   "iddia": "Aile mahkemesinin görevi (TMK İkinci Kitap)",
+   "kanun": "4787 s. K.",
+   "madde": "4",
+   "alinti": [
+    "Türk Medenî Kanununun Üçüncü Kısım hariç olmak üzere İkinci Kitabı",
+    "aile hukukundan doğan dava ve işler"
+   ]
+  },
+  {
+   "iddia": "İstinaf süresi",
+   "kanun": "HMK",
+   "madde": "345",
+   "alinti": [
+    "İstinaf yoluna başvuru süresi iki haftadır. Bu süre, ilamın usulen taraflardan her birine tebliğiyle işlemeye başlar"
+   ]
+  },
+  {
+   "iddia": "İstinafın icraya etkisi; aile hukuku kararları",
+   "kanun": "HMK",
+   "madde": "350",
+   "alinti": [
+    "İstinaf yoluna başvurma, kararın icrasını durdurmaz",
+    "Nafaka kararlarında icranın geri bırakılmasına karar verilemez",
+    "aile hukuku ve taşınmaz mal ile ilgili ayni haklara ilişkin kararlar kesinleşmedikçe yerine getirilemez"
+   ]
+  }
+ ],
+ "kararlar": []
+}

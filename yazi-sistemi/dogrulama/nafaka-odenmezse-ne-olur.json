@@ -1,0 +1,194 @@
+{
+ "yazan": "yaz-aile-1",
+ "iddialar": [
+  {
+   "iddia": "Artırma ve azaltma",
+   "kanun": "TMK",
+   "madde": "176",
+   "alinti": [
+    "Tarafların malî durumlarının değişmesi veya hakkaniyetin gerektirdiği hâllerde iradın artırılması veya azaltılmasına karar verilebilir"
+   ]
+  },
+  {
+   "iddia": "Durum değişince çocuk nafakası",
+   "kanun": "TMK",
+   "madde": "331",
+   "alinti": [
+    "hâkim, istem üzerine nafaka miktarını yeniden belirler veya nafakayı kaldırır"
+   ]
+  },
+  {
+   "iddia": "Çocuk nafakası için güvence",
+   "kanun": "TMK",
+   "madde": "334",
+   "alinti": [
+    "nafaka yükümlülüklerini sürekli olarak ve ısrarla yerine getirmezlerse",
+    "gelecekteki nafaka yükümlülüklerine ilişkin olarak uygun bir güvencenin sağlanmasına veya gerektiğinde diğer önlemlerin alınmasına karar verebilir"
+   ]
+  },
+  {
+   "iddia": "İstinafın icraya etkisi; aile hukuku kararları",
+   "kanun": "HMK",
+   "madde": "350",
+   "alinti": [
+    "İstinaf yoluna başvurma, kararın icrasını durdurmaz",
+    "Nafaka kararlarında icranın geri bırakılmasına karar verilemez",
+    "aile hukuku ve taşınmaz mal ile ilgili ayni haklara ilişkin kararlar kesinleşmedikçe yerine getirilemez"
+   ]
+  },
+  {
+   "iddia": "Temyizin icraya etkisi",
+   "kanun": "HMK",
+   "madde": "367",
+   "alinti": [
+    "Temyiz, kararın icrasını durdurmaz",
+    "Nafaka kararlarında icranın geri bırakılmasına karar verilemez"
+   ]
+  },
+  {
+   "iddia": "İcra emri ve yedi günlük süre",
+   "kanun": "İİK",
+   "madde": "32",
+   "alinti": [
+    "icra memuru borçluya bir icra emri tebliğ eder",
+    "nihayet yedi gün içinde ödenmesi",
+    "icranın geri bırakılmasına dair bir karar getirilmedikçe cebri icra yapılacağı"
+   ]
+  },
+  {
+   "iddia": "Her icra dairesine başvurulabilir",
+   "kanun": "İİK",
+   "madde": "34",
+   "alinti": [
+    "İlamların icrası her icra dairesinden talep olunabilir"
+   ]
+  },
+  {
+   "iddia": "İlama dayanan takipte zamanaşımı",
+   "kanun": "İİK",
+   "madde": "39",
+   "alinti": [
+    "İlama müstenit takip, son muamele üzerinden on sene geçmekle zamanaşımına uğrar"
+   ]
+  },
+  {
+   "iddia": "Nafaka alacaklısının hacze takipsiz katılması",
+   "kanun": "İİK",
+   "madde": "101",
+   "alinti": [
+    "Nafaka ilamına istinat eden alacaklı önce takip merasiminin icrasına lüzum olmaksızın her zaman aynı derecede hacze iştirak edebilir. Suiniyet hali müstesnadır"
+   ]
+  },
+  {
+   "iddia": "İflasta son bir yılın nafakası birinci sırada",
+   "kanun": "İİK",
+   "madde": "206",
+   "alinti": [
+    "İflâsın açılmasından önceki son bir yıl içinde tahakkuk etmiş olan ve nakden ifası gereken aile hukukundan doğan her türlü nafaka alacakları"
+   ]
+  },
+  {
+   "iddia": "Üç aya kadar tazyik hapsi, şikâyet, tahliye ve dava sonuna bırakma",
+   "kanun": "İİK",
+   "madde": "344",
+   "alinti": [
+    "Nafakaya ilişkin kararların gereğini yerine getirmeyen borçlunun, alacaklının şikâyeti üzerine, üç aya kadar tazyik hapsine karar verilir",
+    "kararın gereği yerine getirilirse, borçlu tahliye edilir",
+    "nafakanın kaldırılması veya azaltılması talebiyle dava açmış olması halinde",
+    "tazyik hapsinin uygulanması bu davanın sonuna bırakılabilir"
+   ]
+  },
+  {
+   "iddia": "Tazyik hapsine icra mahkemesi karar verir",
+   "kanun": "İİK",
+   "madde": "346",
+   "alinti": [
+    "disiplin veya tazyik hapsine icra mahkemesi karar verir"
+   ]
+  },
+  {
+   "iddia": "Şikâyet süresi",
+   "kanun": "İİK",
+   "madde": "347",
+   "alinti": [
+    "fiilin öğrenildiği tarihten itibaren üç ay ve her halde fiilin işlendiği tarihten itibaren bir yıl geçmekle düşer"
+   ]
+  },
+  {
+   "iddia": "Yetkili icra mahkemesi",
+   "kanun": "İİK",
+   "madde": "348",
+   "alinti": [
+    "yetkili icra mahkemesi, icra takibinin yapıldığı yerdeki mahkemedir"
+   ]
+  },
+  {
+   "iddia": "Şikâyetçinin duruşmaya gelmemesi",
+   "kanun": "İİK",
+   "madde": "349",
+   "alinti": [
+    "Şikayetçi muayyen zamanda gelmez ve vekil de göndermezse şikayet hakkı düşer"
+   ]
+  },
+  {
+   "iddia": "İki haftalık itiraz",
+   "kanun": "İİK",
+   "madde": "353",
+   "alinti": [
+    "tebliğ tarihinden itibaren iki hafta içinde itiraz edilebilir"
+   ]
+  },
+  {
+   "iddia": "Feragat veya ödeme; iki yıl sonra yerine getirilmez",
+   "kanun": "İİK",
+   "madde": "354",
+   "alinti": [
+    "müştekisi feragat eder veya borcun itfa edildiği sabit olursa dava ve bütün neticeleriyle beraber ceza düşer",
+    "kesinleştiği tarihten itibaren iki yıl geçtikten sonra yerine getirilmez"
+   ]
+  },
+  {
+   "iddia": "İşverenin kesip gönderme yükümlülüğü",
+   "kanun": "İİK",
+   "madde": "355",
+   "alinti": [
+    "haczolunan miktarı tevkif edip hemen daireye göndermeğe mecburdurlar"
+   ]
+  },
+  {
+   "iddia": "Kesmeyen işverenin sorumluluğu",
+   "kanun": "İİK",
+   "madde": "356",
+   "alinti": [
+    "ayrıca mahkemeden hüküm alınmasına hacet kalmaksızın icra dairesince maaşlarından veya sair mallarından alınır"
+   ]
+  },
+  {
+   "iddia": "Dörtte bir sınırı ve nafaka istisnası",
+   "kanun": "İş K.",
+   "madde": "35",
+   "alinti": [
+    "dörtte birinden fazlası haczedilemez",
+    "Nafaka borcu alacaklılarının hakları saklıdır"
+   ]
+  },
+  {
+   "iddia": "Emekli aylığında nafaka istisnası",
+   "kanun": "5510 s. K.",
+   "madde": "93",
+   "alinti": [
+    "nafaka borçları dışında haczedilemez"
+   ]
+  },
+  {
+   "iddia": "Nafaka alacağının takası rızaya bağlı",
+   "kanun": "TBK",
+   "madde": "144",
+   "alinti": [
+    "ancak alacaklıların rızasıyla takas edilebilir",
+    "Nafaka ve işçi ücreti gibi, borçlunun ve ailesinin bakımı için zorunlu olup, özel niteliği gereği, doğrudan alacaklıya verilmesi gereken alacaklar"
+   ]
+  }
+ ],
+ "kararlar": []
+}

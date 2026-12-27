@@ -1,0 +1,134 @@
+{
+ "yazan": "yaz-aile-1",
+ "iddialar": [
+  {
+   "iddia": "Anlaşmalı boşanma: bir yıl, birlikte başvuru veya kabul, bizzat dinleme, anlaşmanın uygun bulunması, değişikliklerin kabulü",
+   "kanun": "TMK",
+   "madde": "166",
+   "alinti": [
+    "Evlilik en az bir yıl sürmüş ise, eşlerin birlikte başvurması ya da bir eşin diğerinin davasını kabul etmesi hâlinde",
+    "hâkimin tarafları bizzat dinleyerek iradelerinin serbestçe açıklandığına kanaat getirmesi",
+    "boşanmanın malî sonuçları ile çocukların durumu hususunda taraflarca kabul edilecek düzenlemeyi uygun bulması şarttır",
+    "tarafların ve çocukların menfaatlerini göz önünde tutarak bu anlaşmada gerekli gördüğü değişiklikleri yapabilir",
+    "Bu değişikliklerin taraflarca da kabulü hâlinde boşanmaya hükmolunur",
+    "Bu hâlde tarafların ikrarlarının hâkimi bağlamayacağı hükmü uygulanmaz"
+   ]
+  },
+  {
+   "iddia": "Yetkili mahkeme",
+   "kanun": "TMK",
+   "madde": "168",
+   "alinti": [
+    "eşlerden birinin yerleşim yeri veya davadan önce son defa altı aydan beri birlikte oturdukları yer mahkemesidir"
+   ]
+  },
+  {
+   "iddia": "Boşanmadan sonraki nafaka davalarında yetki",
+   "kanun": "TMK",
+   "madde": "177",
+   "alinti": [
+    "Boşanmadan sonra açılacak nafaka davalarında, nafaka alacaklısının yerleşim yeri mahkemesi yetkilidir"
+   ]
+  },
+  {
+   "iddia": "Birliğin korunması önlemlerinde yetki",
+   "kanun": "TMK",
+   "madde": "201",
+   "alinti": [
+    "eşlerden herhangi birinin yerleşim yeri mahkemesidir",
+    "yetkili mahkeme ilk istemde bulunanın yerleşim yeri mahkemesidir"
+   ]
+  },
+  {
+   "iddia": "Yerleşim yerinin tanımı ve tekliği",
+   "kanun": "TMK",
+   "madde": "19",
+   "alinti": [
+    "sürekli kalma niyetiyle oturduğu yerdir",
+    "aynı zamanda birden çok yerleşim yeri olamaz"
+   ]
+  },
+  {
+   "iddia": "Yerleşim yerinin değişmesi",
+   "kanun": "TMK",
+   "madde": "20",
+   "alinti": [
+    "Bir yerleşim yerinin değiştirilmesi yenisinin edinilmesine bağlıdır"
+   ]
+  },
+  {
+   "iddia": "Aile mahkemelerinin kuruluşu; yoksa asliye hukuk",
+   "kanun": "4787 s. K.",
+   "madde": "2",
+   "alinti": [
+    "her ilde ve merkez nüfusu yüzbinin üzerindeki her ilçede",
+    "Aile mahkemesi kurulamayan yerlerde bu Kanun kapsamına giren dava ve işlere",
+    "belirlenen Asliye Hukuk Mahkemesince bakılır"
+   ]
+  },
+  {
+   "iddia": "Aile mahkemesinin görevi (TMK İkinci Kitap)",
+   "kanun": "4787 s. K.",
+   "madde": "4",
+   "alinti": [
+    "Türk Medenî Kanununun Üçüncü Kısım hariç olmak üzere İkinci Kitabı",
+    "aile hukukundan doğan dava ve işler"
+   ]
+  },
+  {
+   "iddia": "Kesin olmayan yetkide itiraz",
+   "kanun": "HMK",
+   "madde": "19",
+   "alinti": [
+    "yetki itirazının, cevap dilekçesinde ileri sürülmesi gerekir",
+    "birden fazla yetkili mahkeme varsa seçtiği mahkemeyi bildirir",
+    "yetki itirazında bulunmazsa, davanın açıldığı mahkeme yetkili hâle gelir"
+   ]
+  },
+  {
+   "iddia": "İlk itirazların zamanı",
+   "kanun": "HMK",
+   "madde": "117",
+   "alinti": [
+    "İlk itirazların hepsi cevap dilekçesinde ileri sürülmek zorundadır; aksi hâlde dinlenemez"
+   ]
+  },
+  {
+   "iddia": "Davanın açılma zamanı",
+   "kanun": "HMK",
+   "madde": "118",
+   "alinti": [
+    "dava dilekçesinin kaydedildiği tarihte açılmış sayılır"
+   ]
+  },
+  {
+   "iddia": "Dava dilekçesinin içeriği",
+   "kanun": "HMK",
+   "madde": "119",
+   "alinti": [
+    "Davacı ile davalının adı, soyadı ve adresleri",
+    "bütün vakıaların sıra numarası altında açık özetleri",
+    "hangi delillerle ispat edileceği",
+    "Açık bir şekilde talep sonucu"
+   ]
+  },
+  {
+   "iddia": "Harç ve gider avansı",
+   "kanun": "HMK",
+   "madde": "120",
+   "alinti": [
+    "her yıl Adalet Bakanlığınca çıkarılacak gider avansı tarifesinde belirlenecek olan tutarı, dava açarken mahkeme veznesine yatırmak zorundadır"
+   ]
+  },
+  {
+   "iddia": "Cevap süresi ve ek süre",
+   "kanun": "HMK",
+   "madde": "127",
+   "alinti": [
+    "dava dilekçesinin davalıya tebliğinden itibaren iki haftadır",
+    "bir defaya mahsus olmak ve bir ayı geçmemek üzere ek bir süre verilebilir"
+   ]
+  }
+ ],
+ "kararlar": []
+}

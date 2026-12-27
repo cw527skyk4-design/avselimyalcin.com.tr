@@ -1,0 +1,158 @@
+{
+ "yazan": "yaz-aile-1",
+ "iddialar": [
+  {
+   "iddia": "Artırma ve azaltma",
+   "kanun": "TMK",
+   "madde": "176",
+   "alinti": [
+    "Tarafların malî durumlarının değişmesi veya hakkaniyetin gerektirdiği hâllerde iradın artırılması veya azaltılmasına karar verilebilir"
+   ]
+  },
+  {
+   "iddia": "Gelecek yıllardaki miktar istem hâlinde belirlenebilir",
+   "kanun": "TMK",
+   "madde": "176",
+   "alinti": [
+    "Hâkim, istem hâlinde, irat biçiminde ödenmesine karar verilen maddî tazminat veya nafakanın gelecek yıllarda tarafların sosyal ve ekonomik durumlarına göre ne miktarda ödeneceğini karara bağlayabilir"
+   ]
+  },
+  {
+   "iddia": "Boşanmadan sonraki nafaka davalarında yetki",
+   "kanun": "TMK",
+   "madde": "177",
+   "alinti": [
+    "Boşanmadan sonra açılacak nafaka davalarında, nafaka alacaklısının yerleşim yeri mahkemesi yetkilidir"
+   ]
+  },
+  {
+   "iddia": "Velayet, kişisel ilişki ve giderlere katılma",
+   "kanun": "TMK",
+   "madde": "182",
+   "alinti": [
+    "ana ve babanın haklarını ve çocuk ile olan kişisel ilişkilerini düzenler",
+    "çocuğun özellikle sağlık, eğitim ve ahlâk bakımından yararları esas tutulur",
+    "Bu eş, çocuğun bakım ve eğitim giderlerine gücü oranında katılmak zorundadır"
+   ]
+  },
+  {
+   "iddia": "Çocuk giderlerinin gelecek yıllardaki miktarı",
+   "kanun": "TMK",
+   "madde": "182",
+   "alinti": [
+    "Hâkim, istem hâlinde irat biçiminde ödenmesine karar verilen bu giderlerin gelecek yıllarda"
+   ]
+  },
+  {
+   "iddia": "Ayrı yaşamada parasal katkı",
+   "kanun": "TMK",
+   "madde": "197",
+   "alinti": [
+    "Birlikte yaşamaya ara verilmesi haklı bir sebebe dayanıyorsa hâkim, eşlerden birinin istemi üzerine birinin diğerine yapacağı parasal katkıya",
+    "haklı bir sebep olmaksızın diğerinin birlikte yaşamaktan kaçınması"
+   ]
+  },
+  {
+   "iddia": "Koşullar değişince önlem değişir",
+   "kanun": "TMK",
+   "madde": "200",
+   "alinti": [
+    "Koşullar değiştiğinde hâkim, eşlerden birinin istemi üzerine kararında gerekli değişikliği yapar veya sebebi sona ermişse alınan önlemi kaldırır"
+   ]
+  },
+  {
+   "iddia": "Bakım borcunun süresi",
+   "kanun": "TMK",
+   "madde": "328",
+   "alinti": [
+    "çocuğun ergin olmasına kadar devam eder",
+    "kendilerinden beklenebilecek ölçüde olmak üzere, eğitimi sona erinceye kadar çocuğa bakmakla yükümlüdürler"
+   ]
+  },
+  {
+   "iddia": "Çocuk adına nafaka davası",
+   "kanun": "TMK",
+   "madde": "329",
+   "alinti": [
+    "Küçüğe fiilen bakan ana veya baba, diğerine karşı çocuk adına nafaka davası açabilir",
+    "Ayırt etme gücüne sahip olan küçük de nafaka davası açabilir"
+   ]
+  },
+  {
+   "iddia": "Çocuk nafakasında miktar, peşin ödeme, gelecek yıllar",
+   "kanun": "TMK",
+   "madde": "330",
+   "alinti": [
+    "çocuğun ihtiyaçları ile ana ve babanın hayat koşulları ve ödeme güçleri dikkate alınarak belirlenir",
+    "çocuğun gelirleri de göz önünde bulundurulur",
+    "Nafaka her ay peşin olarak ödenir",
+    "nafakanın gelecek yıllarda tarafların sosyal ve ekonomik durumlarına göre ne miktarda ödeneceğini karara bağlayabilir"
+   ]
+  },
+  {
+   "iddia": "Durum değişince çocuk nafakası",
+   "kanun": "TMK",
+   "madde": "331",
+   "alinti": [
+    "hâkim, istem üzerine nafaka miktarını yeniden belirler veya nafakayı kaldırır"
+   ]
+  },
+  {
+   "iddia": "Nafaka davasında geçici önlem",
+   "kanun": "TMK",
+   "madde": "332",
+   "alinti": [
+    "Nafaka davası açılınca hâkim, davacının istemi üzerine dava süresince gerekli olan önlemleri alır"
+   ]
+  },
+  {
+   "iddia": "Yardım nafakasında sıra, miktar ve yetki",
+   "kanun": "TMK",
+   "madde": "365",
+   "alinti": [
+    "mirasçılıktaki sıra göz önünde tutularak açılır",
+    "davacının geçinmesi için gerekli ve karşı tarafın malî gücüne uygun bir yardım",
+    "taraflardan birinin yerleşim yeri mahkemesidir"
+   ]
+  },
+  {
+   "iddia": "Aile mahkemelerinin kuruluşu; yoksa asliye hukuk",
+   "kanun": "4787 s. K.",
+   "madde": "2",
+   "alinti": [
+    "her ilde ve merkez nüfusu yüzbinin üzerindeki her ilçede",
+    "Aile mahkemesi kurulamayan yerlerde bu Kanun kapsamına giren dava ve işlere",
+    "belirlenen Asliye Hukuk Mahkemesince bakılır"
+   ]
+  },
+  {
+   "iddia": "Aile mahkemesinin görevi (TMK İkinci Kitap)",
+   "kanun": "4787 s. K.",
+   "madde": "4",
+   "alinti": [
+    "Türk Medenî Kanununun Üçüncü Kısım hariç olmak üzere İkinci Kitabı",
+    "aile hukukundan doğan dava ve işler"
+   ]
+  },
+  {
+   "iddia": "Taleple bağlılık",
+   "kanun": "HMK",
+   "madde": "26",
+   "alinti": [
+    "ondan fazlasına veya başka bir şeye karar veremez. Duruma göre, talep sonucundan daha azına karar verebilir"
+   ]
+  },
+  {
+   "iddia": "Dava dilekçesinin içeriği",
+   "kanun": "HMK",
+   "madde": "119",
+   "alinti": [
+    "Davacı ile davalının adı, soyadı ve adresleri",
+    "bütün vakıaların sıra numarası altında açık özetleri",
+    "hangi delillerle ispat edileceği",
+    "Açık bir şekilde talep sonucu"
+   ]
+  }
+ ],
+ "kararlar": []
+}
