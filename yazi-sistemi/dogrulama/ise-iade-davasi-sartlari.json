@@ -1,0 +1,115 @@
+{
+ "yazan": "yaz-is-1",
+ "iddialar": [
+  {
+   "iddia": "İş güvencesinin kapsamı",
+   "kanun": "İş K.",
+   "madde": "18",
+   "alinti": [
+    "Otuz veya daha fazla işçi çalıştıran işyerlerinde en az altı aylık kıdemi olan işçinin belirsiz süreli iş sözleşmesini fesheden işveren",
+    "geçerli bir sebebe dayanmak zorundadır"
+   ]
+  },
+  {
+   "iddia": "Yer altı işleri, birleştirme, aynı işkolu, işveren vekilleri, geçersiz sebepler",
+   "kanun": "İş K.",
+   "madde": "18",
+   "alinti": [
+    "Yer altı işlerinde çalışan işçilerde kıdem şartı aranmaz",
+    "aynı işverenin bir veya değişik işyerlerinde geçen süreler birleştirilerek hesap edilir",
+    "bu işyerlerinde çalışan toplam işçi sayısına göre belirlenir",
+    "İşletmenin bütününü sevk ve idare eden işveren vekili ve yardımcıları",
+    "Sendika üyeliği veya çalışma saatleri dışında"
+   ]
+  },
+  {
+   "iddia": "Medeni hâl geçerli sebep değildir",
+   "kanun": "İş K.",
+   "madde": "18",
+   "alinti": [
+    "Irk, renk, cinsiyet, medeni hal, aile yükümlülükleri, hamilelik, doğum, din, siyasi görüş ve benzeri nedenler"
+   ]
+  },
+  {
+   "iddia": "Zincirleme belirli süreli sözleşme",
+   "kanun": "İş K.",
+   "madde": "11",
+   "alinti": [
+    "esaslı bir neden olmadıkça, birden fazla üst üste (zincirleme) yapılamaz. Aksi halde iş sözleşmesi başlangıçtan itibaren belirsiz süreli kabul edilir"
+   ]
+  },
+  {
+   "iddia": "Yazılı ve sebepli fesih, savunma",
+   "kanun": "İş K.",
+   "madde": "19",
+   "alinti": [
+    "fesih bildirimini yazılı olarak yapmak ve fesih sebebini açık ve kesin bir şekilde belirtmek zorundadır",
+    "Hakkındaki iddialara karşı savunmasını almadan",
+    "25 inci maddenin (II) numaralı bendi şartlarına uygun fesih hakkı saklıdır"
+   ]
+  },
+  {
+   "iddia": "Bir ay içinde arabulucu",
+   "kanun": "İş K.",
+   "madde": "20",
+   "alinti": [
+    "fesih bildiriminin tebliği tarihinden itibaren bir ay içinde işe iade talebiyle"
+   ]
+  },
+  {
+   "iddia": "Dava süresi, usulden ret, ispat, istinaf",
+   "kanun": "İş K.",
+   "madde": "20",
+   "alinti": [
+    "son tutanağın düzenlendiği tarihten itibaren, iki hafta içinde iş mahkemesinde dava açılabilir",
+    "Kesinleşen ret kararının da resen tebliğinden itibaren iki hafta içinde arabulucuya başvurulabilir",
+    "Feshin geçerli bir sebebe dayandığını ispat yükümlülüğü işverene aittir",
+    "bölge adliye mahkemesi ivedilikle ve kesin olarak karar verir"
+   ]
+  },
+  {
+   "iddia": "İşe iadenin sonuçları",
+   "kanun": "İş K.",
+   "madde": "21",
+   "alinti": [
+    "işçiyi bir ay içinde işe başlatmak zorundadır",
+    "en az dört aylık ve en çok sekiz aylık ücreti tutarında tazminat",
+    "en çok dört aya kadar doğmuş bulunan ücret ve diğer hakları ödenir",
+    "dava tarihindeki ücreti esas alarak parasal olarak belirler",
+    "tebliğinden itibaren on işgünü içinde işe başlamak için işverene başvuruda bulunmak zorundadır",
+    "yukarıdaki fıkra hükümlerine göre yapılacak ödemeden mahsup edilir"
+   ]
+  },
+  {
+   "iddia": "Haklı feshe karşı yargı yolu",
+   "kanun": "İş K.",
+   "madde": "25",
+   "alinti": [
+    "18, 20 ve 21 inci madde hükümleri çerçevesinde yargı yoluna başvurabilir"
+   ]
+  },
+  {
+   "iddia": "Kötüye kullanmada üç kat tazminat",
+   "kanun": "İş K.",
+   "madde": "17",
+   "alinti": [
+    "hakkının kötüye kullanılarak sona erdirildiği durumlarda işçiye bildirim süresinin üç katı tutarında tazminat ödenir"
+   ]
+  },
+  {
+   "iddia": "Kıdem tazminatının koşulları, sona erme nedenleri, 30 günlük ücret ve artan süre",
+   "kanun": "1475 s. K.",
+   "madde": "14",
+   "alinti": [
+    "İşveren tarafından bu Kanunun 17 nci maddesinin II numaralı bendinde gösterilen sebepler dışında",
+    "İşçi tarafından bu Kanunun 16 ncı maddesi uyarınca",
+    "Muvazzaf askerlik hizmeti dolayısıyle",
+    "yaşlılık, emeklilik veya malullük aylığı yahut toptan ödeme almak amacıyla",
+    "sigortalılık süresini ve prim ödeme gün sayısını tamamlayarak kendi istekleri ile işten ayrılmaları nedeniyle",
+    "kadının evlendiği tarihten itibaren bir yıl içerisinde kendi arzusu ile sona erdirmesi veya işçinin ölümü sebebiyle son bulması hallerinde",
+    "her geçen tam yıl için işverence işçiye 30 günlük ücreti tutarında kıdem tazminatı ödenir. Bir yıldan artan süreler için de aynı oran üzerinden ödeme yapılır"
+   ]
+  }
+ ],
+ "kararlar": []
+}

@@ -1,0 +1,161 @@
+{
+ "yazan": "yaz-is-1",
+ "iddialar": [
+  {
+   "iddia": "İşverenin derhal fesih hakkı",
+   "kanun": "İş K.",
+   "madde": "25",
+   "alinti": [
+    "bildirim süresini beklemeksizin feshedebilir",
+    "Ahlak ve iyi niyet kurallarına uymayan haller ve benzerleri",
+    "Zorlayıcı sebepler",
+    "İşçinin gözaltına alınması veya tutuklanması halinde devamsızlığın 17 nci maddedeki bildirim süresini aşması"
+   ]
+  },
+  {
+   "iddia": "Ahlak ve iyi niyet kurallarına uymayan hâllerin listesi",
+   "kanun": "İş K.",
+   "madde": "25",
+   "alinti": [
+    "işverenin güvenini kötüye kullanmak, hırsızlık yapmak, işverenin meslek sırlarını ortaya atmak",
+    "yedi günden fazla hapisle cezalandırılan ve cezası ertelenmeyen bir suç işlemesi",
+    "ardı ardına iki işgünü veya bir ay içinde iki defa herhangi bir tatil gününden sonraki iş günü, yahut bir ayda üç işgünü işine devam etmemesi",
+    "kendisine hatırlatıldığı halde yapmamakta ısrar etmesi",
+    "otuz günlük ücretinin tutarıyla ödeyemeyecek derecede hasara ve kayba uğratması",
+    "işyerine sarhoş yahut uyuşturucu madde almış olarak gelmesi"
+   ]
+  },
+  {
+   "iddia": "Sağlık ve zorlayıcı sebeplerde süreler",
+   "kanun": "İş K.",
+   "madde": "25",
+   "alinti": [
+    "ardı ardına üç iş günü veya bir ayda beş iş gününden fazla sürmesi",
+    "çalışmasında sakınca bulunduğunun Sağlık Kurulunca saptanması",
+    "17 nci maddedeki bildirim sürelerini altı hafta aşmasından sonra doğar. Doğum ve gebelik hallerinde bu süre 74 üncü maddedeki sürenin bitiminde başlar",
+    "bir haftadan fazla süre ile çalışmaktan alıkoyan zorlayıcı bir sebebin"
+   ]
+  },
+  {
+   "iddia": "Haklı feshe karşı yargı yolu",
+   "kanun": "İş K.",
+   "madde": "25",
+   "alinti": [
+    "18, 20 ve 21 inci madde hükümleri çerçevesinde yargı yoluna başvurabilir"
+   ]
+  },
+  {
+   "iddia": "Altı iş günü ve bir yıl; tazminat hakkı",
+   "kanun": "İş K.",
+   "madde": "26",
+   "alinti": [
+    "öğrendiği günden başlayarak altı iş günü geçtikten ve her halde fiilin gerçekleşmesinden itibaren bir yıl sonra kullanılamaz",
+    "Ancak işçinin olayda maddi çıkar sağlaması halinde bir yıllık süre uygulanmaz",
+    "diğer taraftan tazminat hakları saklıdır"
+   ]
+  },
+  {
+   "iddia": "Deneme süresi ve tazminatsız fesih",
+   "kanun": "İş K.",
+   "madde": "15",
+   "alinti": [
+    "bunun süresi en çok iki ay olabilir. Ancak deneme süresi toplu iş sözleşmeleriyle dört aya kadar uzatılabilir",
+    "bildirim süresine gerek olmaksızın ve tazminatsız feshedebilir"
+   ]
+  },
+  {
+   "iddia": "İş güvencesinin kapsamı",
+   "kanun": "İş K.",
+   "madde": "18",
+   "alinti": [
+    "Otuz veya daha fazla işçi çalıştıran işyerlerinde en az altı aylık kıdemi olan işçinin belirsiz süreli iş sözleşmesini fesheden işveren",
+    "geçerli bir sebebe dayanmak zorundadır"
+   ]
+  },
+  {
+   "iddia": "Yazılı ve sebepli fesih, savunma",
+   "kanun": "İş K.",
+   "madde": "19",
+   "alinti": [
+    "fesih bildirimini yazılı olarak yapmak ve fesih sebebini açık ve kesin bir şekilde belirtmek zorundadır",
+    "Hakkındaki iddialara karşı savunmasını almadan",
+    "25 inci maddenin (II) numaralı bendi şartlarına uygun fesih hakkı saklıdır"
+   ]
+  },
+  {
+   "iddia": "Bir ay içinde arabulucu",
+   "kanun": "İş K.",
+   "madde": "20",
+   "alinti": [
+    "fesih bildiriminin tebliği tarihinden itibaren bir ay içinde işe iade talebiyle"
+   ]
+  },
+  {
+   "iddia": "Sona ermede tam ödeme; ücrette beş yıl",
+   "kanun": "İş K.",
+   "madde": "32",
+   "alinti": [
+    "işçinin ücreti ile sözleşme ve Kanundan doğan para ile ölçülmesi mümkün menfaatlerinin tam olarak ödenmesi zorunludur",
+    "Ücret alacaklarında zamanaşımı süresi beş yıldır"
+   ]
+  },
+  {
+   "iddia": "Kullanılmayan izin ücreti",
+   "kanun": "İş K.",
+   "madde": "59",
+   "alinti": [
+    "herhangi bir nedenle sona ermesi halinde işçinin hak kazanıp da kullanmadığı yıllık izin sürelerine ait ücreti, sözleşmenin sona erdiği tarihteki ücreti üzerinden"
+   ]
+  },
+  {
+   "iddia": "Fesih bildirimi yazılı",
+   "kanun": "İş K.",
+   "madde": "109",
+   "alinti": [
+    "İş sözleşmesinin feshi sonucunu doğuracak bildirimler her hâlde yazılı yapılır",
+    "Yazılı bildirim yapılan kişi bunu imzalamazsa, durum o yerde tutanakla tespit edilir"
+   ]
+  },
+  {
+   "iddia": "Kıdem tazminatının koşulları, sona erme nedenleri, 30 günlük ücret ve artan süre",
+   "kanun": "1475 s. K.",
+   "madde": "14",
+   "alinti": [
+    "İşveren tarafından bu Kanunun 17 nci maddesinin II numaralı bendinde gösterilen sebepler dışında",
+    "İşçi tarafından bu Kanunun 16 ncı maddesi uyarınca",
+    "Muvazzaf askerlik hizmeti dolayısıyle",
+    "yaşlılık, emeklilik veya malullük aylığı yahut toptan ödeme almak amacıyla",
+    "sigortalılık süresini ve prim ödeme gün sayısını tamamlayarak kendi istekleri ile işten ayrılmaları nedeniyle",
+    "kadının evlendiği tarihten itibaren bir yıl içerisinde kendi arzusu ile sona erdirmesi veya işçinin ölümü sebebiyle son bulması hallerinde",
+    "her geçen tam yıl için işverence işçiye 30 günlük ücreti tutarında kıdem tazminatı ödenir. Bir yıldan artan süreler için de aynı oran üzerinden ödeme yapılır"
+   ]
+  },
+  {
+   "iddia": "1475 m. 14'teki 16, 17 ve 26. madde atıfları 4857 m. 24, 25 ve 32'ye yapılmış sayılır",
+   "kanun": "İş K.",
+   "madde": "geçici 1",
+   "alinti": [
+    "anılan Kanunun 16, 17 ve 26 ncı maddelerine yapılan atıflar, bu Kanunun 24, 25 ve 32 nci maddelerine yapılmış sayılır"
+   ]
+  },
+  {
+   "iddia": "Arabuluculuk dava şartı; zamanaşımı durur",
+   "kanun": "7036 s. K.",
+   "madde": "3",
+   "alinti": [
+    "işçi veya işveren alacağı ve tazminatı ile işe iade talebiyle açılan davalarda, arabulucuya başvurulmuş olması dava şartıdır",
+    "son tutanağın düzenlendiği tarihe kadar geçen sürede zamanaşımı durur"
+   ]
+  },
+  {
+   "iddia": "Beş yıllık zamanaşımı",
+   "kanun": "İş K.",
+   "madde": "ek 3",
+   "alinti": [
+    "yıllık izin ücreti ve aşağıda belirtilen tazminatların zamanaşımı süresi beş yıldır",
+    "bildirim şartına uyulmaksızın feshinden kaynaklanan tazminat"
+   ]
+  }
+ ],
+ "kararlar": []
+}

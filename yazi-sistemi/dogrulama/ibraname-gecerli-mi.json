@@ -1,0 +1,60 @@
+{
+ "yazan": "yaz-is-1",
+ "iddialar": [
+  {
+   "iddia": "İbranamenin şartları, hükümsüzlük, makbuz, kapsam",
+   "kanun": "TBK",
+   "madde": "420",
+   "alinti": [
+    "ibra sözleşmesinin yazılı olması, ibra tarihi itibarıyla sözleşmenin sona ermesinden başlayarak en az bir aylık sürenin geçmiş bulunması, ibra konusu alacağın türünün ve miktarının açıkça belirtilmesi, ödemenin hak tutarına nazaran noksansız ve banka aracılığıyla yapılması şarttır",
+    "ibraname kesin olarak hükümsüzdür",
+    "içerdikleri miktarla sınırlı olarak makbuz hükmündedir. Bu hâlde dahi, ödemelerin banka aracılığıyla yapılmış olması zorunludur",
+    "hizmet sözleşmesinden doğan bütün tazminat alacaklarına da uygulanır"
+   ]
+  },
+  {
+   "iddia": "Genel ibra kuralı",
+   "kanun": "TBK",
+   "madde": "132",
+   "alinti": [
+    "tarafların şekle bağlı olmaksızın yapacakları ibra sözleşmesiyle tamamen veya kısmen ortadan kaldırılabilir"
+   ]
+  },
+  {
+   "iddia": "Arabuluculukta anlaşılan hususta dava açılamaz",
+   "kanun": "HUAK",
+   "madde": "18",
+   "alinti": [
+    "üzerinde anlaşılan hususlar hakkında taraflarca dava açılamaz"
+   ]
+  },
+  {
+   "iddia": "Sona ermede tam ödeme; ücrette beş yıl",
+   "kanun": "İş K.",
+   "madde": "32",
+   "alinti": [
+    "işçinin ücreti ile sözleşme ve Kanundan doğan para ile ölçülmesi mümkün menfaatlerinin tam olarak ödenmesi zorunludur",
+    "Ücret alacaklarında zamanaşımı süresi beş yıldır"
+   ]
+  },
+  {
+   "iddia": "Arabuluculuk dava şartı; zamanaşımı durur",
+   "kanun": "7036 s. K.",
+   "madde": "3",
+   "alinti": [
+    "işçi veya işveren alacağı ve tazminatı ile işe iade talebiyle açılan davalarda, arabulucuya başvurulmuş olması dava şartıdır",
+    "son tutanağın düzenlendiği tarihe kadar geçen sürede zamanaşımı durur"
+   ]
+  },
+  {
+   "iddia": "Beş yıllık zamanaşımı",
+   "kanun": "İş K.",
+   "madde": "ek 3",
+   "alinti": [
+    "yıllık izin ücreti ve aşağıda belirtilen tazminatların zamanaşımı süresi beş yıldır",
+    "bildirim şartına uyulmaksızın feshinden kaynaklanan tazminat"
+   ]
+  }
+ ],
+ "kararlar": []
+}

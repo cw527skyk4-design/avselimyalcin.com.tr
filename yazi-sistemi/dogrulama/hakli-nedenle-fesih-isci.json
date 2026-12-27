@@ -1,0 +1,127 @@
+{
+ "yazan": "yaz-is-1",
+ "iddialar": [
+  {
+   "iddia": "İşçinin derhal fesih hakkı",
+   "kanun": "İş K.",
+   "madde": "24",
+   "alinti": [
+    "Süresi belirli olsun veya olmasın işçi",
+    "işçinin sağlığı veya yaşayışı için tehlikeli olursa",
+    "işçinin ücreti kanun hükümleri veya sözleşme şartlarına uygun olarak hesap edilmez veya ödenmezse",
+    "işçiye cinsel tacizde bulunursa",
+    "çalışma şartları uygulanmazsa",
+    "bir haftadan fazla süre ile işin durmasını gerektirecek zorlayıcı sebepler"
+   ]
+  },
+  {
+   "iddia": "Diğer haklı neden hâlleri",
+   "kanun": "İş K.",
+   "madde": "24",
+   "alinti": [
+    "bulaşıcı veya işçinin işi ile bağdaşmayan bir hastalığa tutulursa",
+    "gerçeğe uygun olmayan bilgiler vermek veya sözler söylemek suretiyle işçiyi yanıltırsa",
+    "sataşmada bulunur veya gözdağı verirse",
+    "şeref ve haysiyet kırıcı asılsız ağır isnad veya ithamlarda bulunursa",
+    "bu durumu işverene bildirmesine rağmen gerekli önlemler alınmazsa",
+    "işçinin eksik aldığı ücret karşılanmazsa"
+   ]
+  },
+  {
+   "iddia": "Altı iş günü ve bir yıl; tazminat hakkı",
+   "kanun": "İş K.",
+   "madde": "26",
+   "alinti": [
+    "öğrendiği günden başlayarak altı iş günü geçtikten ve her halde fiilin gerçekleşmesinden itibaren bir yıl sonra kullanılamaz",
+    "Ancak işçinin olayda maddi çıkar sağlaması halinde bir yıllık süre uygulanmaz",
+    "diğer taraftan tazminat hakları saklıdır"
+   ]
+  },
+  {
+   "iddia": "Çalışmaktan kaçınma hakkı",
+   "kanun": "İş K.",
+   "madde": "34",
+   "alinti": [
+    "yirmi gün içinde mücbir bir neden dışında ödenmeyen işçi, iş görme borcunu yerine getirmekten kaçınabilir",
+    "çalışmadıkları için feshedilemez ve yerine yeni işçi alınamaz"
+   ]
+  },
+  {
+   "iddia": "Zorlayıcı sebepte yarım ücret",
+   "kanun": "İş K.",
+   "madde": "40",
+   "alinti": [
+    "bir haftaya kadar her gün için yarım ücret ödenir"
+   ]
+  },
+  {
+   "iddia": "İş güvenliği önlemi alınmazsa fesih",
+   "kanun": "6331 s. K.",
+   "madde": "13",
+   "alinti": [
+    "talep etmelerine rağmen gerekli tedbirlerin alınmadığı durumlarda, tabi oldukları kanun hükümlerine göre iş sözleşmelerini feshedebilir",
+    "Ciddi ve yakın tehlike ile karşı karşıya kalan çalışanlar kurula"
+   ]
+  },
+  {
+   "iddia": "Fesih bildirimi yazılı",
+   "kanun": "İş K.",
+   "madde": "109",
+   "alinti": [
+    "İş sözleşmesinin feshi sonucunu doğuracak bildirimler her hâlde yazılı yapılır",
+    "Yazılı bildirim yapılan kişi bunu imzalamazsa, durum o yerde tutanakla tespit edilir"
+   ]
+  },
+  {
+   "iddia": "Bildirim süreleri ve uymayan tarafın tazminatı",
+   "kanun": "İş K.",
+   "madde": "17",
+   "alinti": [
+    "Belirsiz süreli iş sözleşmelerinin feshinden önce durumun diğer tarafa bildirilmesi gerekir",
+    "başlayarak iki hafta sonra",
+    "başlayarak sekiz hafta sonra",
+    "Bildirim şartına uymayan taraf, bildirim süresine ilişkin ücret tutarında tazminat ödemek zorundadır"
+   ]
+  },
+  {
+   "iddia": "Sona ermede tam ödeme; ücrette beş yıl",
+   "kanun": "İş K.",
+   "madde": "32",
+   "alinti": [
+    "işçinin ücreti ile sözleşme ve Kanundan doğan para ile ölçülmesi mümkün menfaatlerinin tam olarak ödenmesi zorunludur",
+    "Ücret alacaklarında zamanaşımı süresi beş yıldır"
+   ]
+  },
+  {
+   "iddia": "Kullanılmayan izin ücreti",
+   "kanun": "İş K.",
+   "madde": "59",
+   "alinti": [
+    "herhangi bir nedenle sona ermesi halinde işçinin hak kazanıp da kullanmadığı yıllık izin sürelerine ait ücreti, sözleşmenin sona erdiği tarihteki ücreti üzerinden"
+   ]
+  },
+  {
+   "iddia": "Kıdem tazminatının koşulları, sona erme nedenleri, 30 günlük ücret ve artan süre",
+   "kanun": "1475 s. K.",
+   "madde": "14",
+   "alinti": [
+    "İşveren tarafından bu Kanunun 17 nci maddesinin II numaralı bendinde gösterilen sebepler dışında",
+    "İşçi tarafından bu Kanunun 16 ncı maddesi uyarınca",
+    "Muvazzaf askerlik hizmeti dolayısıyle",
+    "yaşlılık, emeklilik veya malullük aylığı yahut toptan ödeme almak amacıyla",
+    "sigortalılık süresini ve prim ödeme gün sayısını tamamlayarak kendi istekleri ile işten ayrılmaları nedeniyle",
+    "kadının evlendiği tarihten itibaren bir yıl içerisinde kendi arzusu ile sona erdirmesi veya işçinin ölümü sebebiyle son bulması hallerinde",
+    "her geçen tam yıl için işverence işçiye 30 günlük ücreti tutarında kıdem tazminatı ödenir. Bir yıldan artan süreler için de aynı oran üzerinden ödeme yapılır"
+   ]
+  },
+  {
+   "iddia": "1475 m. 14'teki 16, 17 ve 26. madde atıfları 4857 m. 24, 25 ve 32'ye yapılmış sayılır",
+   "kanun": "İş K.",
+   "madde": "geçici 1",
+   "alinti": [
+    "anılan Kanunun 16, 17 ve 26 ncı maddelerine yapılan atıflar, bu Kanunun 24, 25 ve 32 nci maddelerine yapılmış sayılır"
+   ]
+  }
+ ],
+ "kararlar": []
+}
