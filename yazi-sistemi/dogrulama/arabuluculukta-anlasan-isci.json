@@ -39,7 +39,7 @@
    ]
   },
   {
-   "iddia": "Dava şartı, son tutanak, katılmama, zamanaşımı",
+   "iddia": "Dava şartı, son tutanak, katılmama, zamanaşımı; iş kazası istisnası; iki tarafın da katılmaması",
    "kanun": "7036 s. K.",
    "madde": "3",
    "alinti": [
@@ -47,7 +47,9 @@
     "Arabuluculuk bürosuna başvurulmasından son tutanağın düzenlendiği tarihe kadar geçen sürede zamanaşımı durur ve hak düşürücü süre işlemez",
     "anlaşmaya varılamadığına ilişkin son tutanağın aslını",
     "karşı tarafın ödemekle yükümlü olduğu yargılama giderlerinin yarısından sorumlu tutulur",
-    "belirlenen vekâlet ücretinin yarısına hükmedilir"
+    "belirlenen vekâlet ücretinin yarısına hükmedilir",
+    "İş kazası veya meslek hastalığından kaynaklanan maddi ve manevi tazminat",
+    "yargılama giderleri kendi üzerlerinde bırakılır"
    ]
   },
   {
@@ -72,11 +74,12 @@
    ]
   },
   {
-   "iddia": "Aldatma",
+   "iddia": "Aldatma; üçüncü kişinin aldatması",
    "kanun": "TBK",
    "madde": "36",
    "alinti": [
-    "diğerinin aldatması sonucu bir sözleşme yapmışsa, yanılması esaslı olmasa bile, sözleşmeyle bağlı değildir"
+    "diğerinin aldatması sonucu bir sözleşme yapmışsa, yanılması esaslı olmasa bile, sözleşmeyle bağlı değildir",
+    "karşı tarafın aldatmayı bilmesi veya bilecek durumda olması hâlinde"
    ]
   },
   {
@@ -96,5 +99,10 @@
    ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-is-2",
+  "tarih": "2026-12-27",
+  "ozet": "4f0386158832d9abd11d77a31cfc24536ad596101d220bf2b34e34ed1726277a"
+ }
 }

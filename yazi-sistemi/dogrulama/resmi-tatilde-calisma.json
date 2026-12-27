@@ -72,14 +72,15 @@
    ]
   },
   {
-   "iddia": "Telafi çalışması fazla çalışma sayılmaz; dört ay; günde üç saat; tatilde yasak",
+   "iddia": "Telafi çalışması fazla çalışma sayılmaz; dört ay; günde üç saat; tatilde yasak; günlük en çok çalışma süresi aşılamaz",
    "kanun": "İş K.",
    "madde": "64",
    "alinti": [
     "işveren dört ay içinde çalışılmayan süreler için telafi çalışması yaptırabilir",
     "Cumhurbaşkanı bu süreyi iki katına kadar artırmaya yetkilidir",
     "fazla çalışma veya fazla sürelerle çalışma sayılmaz",
-    "aşmamak koşulu ile günde üç saatten fazla olamaz. Tatil günlerinde telafi çalışması yaptırılamaz"
+    "aşmamak koşulu ile günde üç saatten fazla olamaz. Tatil günlerinde telafi çalışması yaptırılamaz",
+    "günlük en çok çalışma süresini aşmamak koşulu ile günde üç"
    ]
   },
   {
@@ -132,5 +133,10 @@
    ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-is-2",
+  "tarih": "2026-12-27",
+  "ozet": "5f26bdc8777adf0cc763a0c2f80749ca1ffdd4c36571580cc76eb7f0679de851"
+ }
 }

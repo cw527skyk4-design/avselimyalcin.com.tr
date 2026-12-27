@@ -50,7 +50,7 @@ Hayır. Hafta tatili, yedi günlük bir zaman dilimi içinde kesintisiz en az yi
 
 ## Bayramdan önce veya sonra tatil edilen günler
 
-İşveren, ulusal bayram ve genel tatillerden önceki veya sonraki günlerde işyerini tatil etmişse çalışılmayan süre için telafi çalışması yaptırabilir. Kanundaki süre dört aydır; Cumhurbaşkanı bunu iki katına kadar artırabilir. Telafi çalışması fazla mesai sayılmaz. Günde üç saati geçemez ve tatil günlerinde yaptırılamaz (İş K. m. 64).
+İşveren, ulusal bayram ve genel tatillerden önceki veya sonraki günlerde işyerini tatil etmişse çalışılmayan süre için telafi çalışması yaptırabilir. Kanundaki süre dört aydır; Cumhurbaşkanı bunu iki katına kadar artırabilir. Telafi çalışması fazla mesai sayılmaz. Günde üç saati ve günlük en çok çalışma süresini geçemez, tatil günlerinde yaptırılamaz (İş K. m. 64).
 
 ## İzin veya rapor tatile denk gelirse
 

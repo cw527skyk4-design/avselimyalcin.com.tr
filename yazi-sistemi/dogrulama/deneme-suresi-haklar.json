@@ -141,7 +141,21 @@
    "alinti": [
     "bildirim süresini beklemeksizin feshedebilir"
    ]
+  },
+  {
+   "iddia": "Süreksiz işte uygulanmayan hükümler",
+   "kanun": "İş K.",
+   "madde": "10",
+   "alinti": [
+    "Nitelikleri bakımından en çok otuz iş günü süren işlere süreksiz iş",
+    "Süreksiz işlerde, bu maddelerde düzenlenen konularda Borçlar Kanunu hükümleri"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-is-2",
+  "tarih": "2026-12-27",
+  "ozet": "e6980991b8c66dff9328f4d2c57c2de55093ca915d28cb8d7af0219325a470b5"
+ }
 }

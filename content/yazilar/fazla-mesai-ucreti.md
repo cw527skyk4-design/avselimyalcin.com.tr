@@ -5,11 +5,11 @@ kategori: İş
 kontrol: 2026-12-27
 ---
 
-Fazla mesainin her saati için, normal saat ücretinin yüzde elli fazlası ödenir. Fazla mesai (kanundaki adıyla fazla çalışma), haftalık kırk beş saati aşan çalışmadır (İş K. m. 41). Bu yazı, İş Kanunu kapsamındaki işçileri anlatır. Ev hizmetleri ile deniz ve hava taşıma işleri gibi bazı işler bu kanunun dışındadır (İş K. m. 4). Türk Borçlar Kanunu da hizmet sözleşmelerinde fazla çalışmanın en az yüzde elli fazlasıyla ödenmesini öngörür (TBK m. 402).
+Fazla mesainin her saati için, normal saat ücreti yüzde elli artırılarak ödenir. Fazla mesai (kanundaki adıyla fazla çalışma), haftalık kırk beş saati aşan çalışmadır (İş K. m. 41). Bu yazı, İş Kanunu kapsamındaki işçileri anlatır. Ev hizmetleri ile deniz ve hava taşıma işleri gibi bazı işler bu kanunun dışındadır (İş K. m. 4). Türk Borçlar Kanunu da hizmet sözleşmelerinde fazla çalışmanın en az yüzde elli fazlasıyla ödenmesini öngörür (TBK m. 402).
 
 ## Hangi çalışma fazla mesai sayılır?
 
-Çalışma süresi haftada en çok kırk beş saattir (İş K. m. 63). Bu sınırın üzerindeki saatler fazla çalışmadır (İş K. m. 41).
+Çalışma süresi haftada en çok kırk beş saattir; yer altı maden işlerinde sınır otuz yedi buçuk saattir (İş K. m. 63). Kırk beş saatin üzerindeki çalışma fazla çalışmadır (İş K. m. 41).
 
 Ara dinlenmeleri çalışma süresinden sayılmaz (İş K. m. 68). Buna karşılık işçinin iş görmeye hazır hâlde iş bekleyerek geçirdiği süre ile çalıştırılmak üzere başka bir yere gönderildiğinde yolda geçen süre, çalışma süresine dâhildir (İş K. m. 66).
 
@@ -37,11 +37,15 @@ Evet. Taraflar anlaşırsa haftalık süre, günde on bir saati aşmamak koşulu
 
 Denkleştirme denen bu usulde ortalama aşılmadıkça, bazı haftalarda kırk beş saatin üzerine çıkılması fazla çalışma sayılmaz (İş K. m. 41).
 
-İşin durması veya tatil edilmesi gibi nedenlerle çalışılmayan sürelerin sonradan tamamlanması olan telafi çalışması da fazla çalışma değildir. Telafi çalışması günde üç saati geçemez ve tatil günlerinde yaptırılamaz (İş K. m. 64).
+İşin durması veya tatil edilmesi gibi nedenlerle çalışılmayan sürelerin sonradan tamamlanması olan telafi çalışması da fazla çalışma değildir. Telafi çalışması günde üç saati ve günlük en çok çalışma süresini geçemez, tatil günlerinde yaptırılamaz (İş K. m. 64).
+
+Turizm işletmesi belgeli konaklama tesislerinde hafta tatili, işçinin yazılı talebi veya onayıyla izleyen dört gün içinde kullandırılabilir. Bu durumda hafta tatili günü yapılan çalışmanın günlük normal süre kadarlık kısmı fazla çalışma hesabına katılmaz (İş K. m. 46).
 
 ## İşçi fazla mesaiye kalmak zorunda mı?
 
 Fazla saatlerle çalışma için işçinin onayı gerekir. Fazla çalışma süresinin toplamı da bir yılda iki yüz yetmiş saati geçemez. Gece çalışmasında fazla çalışma yapılamaz; yer altı maden işlerinde ise yalnızca zorunlu ve olağanüstü hâllerde yaptırılabilir (İş K. m. 41).
+
+Gece çalışması kural olarak yedi buçuk saati geçemez. Turizm, özel güvenlik ve sağlık hizmeti ile petrol arama ve sondaj işlerinde, işçinin yazılı onayıyla bu süre aşılabilir (İş K. m. 69).
 
 Arıza, makineler için yapılması gereken acele işler ve zorlayıcı sebepler ayrıca düzenlenmiştir. Bu hâllerde işyerinin normal çalışmasını sağlayacak ölçüyü aşmamak koşuluyla fazla çalışma yaptırılabilir; zamlı ücret yine ödenir ve işçiye uygun bir dinlenme süresi verilir (İş K. m. 42).
 

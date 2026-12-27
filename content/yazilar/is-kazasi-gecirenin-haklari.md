@@ -1,6 +1,6 @@
 ---
 baslik: İş Kazası Geçiren İşçinin Hakları
-ozet: İş kazası geçiren işçiye SGK ödenek ve gelir bağlar; işveren kusurluysa tazminat da istenebilir. Bildirim süresi, ödenekler ve dava yolu.
+ozet: İş kazası geçiren işçiye SGK ödenek ve gelir bağlar; işveren yükümlülüğüne aykırı davranmışsa tazminat da istenebilir. Bildirim süresi, ödenekler ve dava yolu.
 kategori: İş
 kontrol: 2026-12-27
 ---
@@ -50,12 +50,12 @@ Zararın doğmasında veya artmasında işçinin de etkisi varsa hâkim tazminat
 
 ## Raporluyken işten çıkarılma
 
-İşverenin, kaza nedeniyle işe gelemeyen işçinin sözleşmesini bu devamsızlığa dayanarak bildirimsiz feshetme hakkı, devamsızlık bildirim (ihbar) süresini altı hafta aşınca doğar (İş K. m. 25). Bildirim süresi kıdeme göre iki ile sekiz hafta arasındadır; sözleşmeyle artırılabilir (İş K. m. 17).
+İşverenin, kaza nedeniyle işe gelemeyen işçinin sözleşmesini bu devamsızlığa dayanarak bildirimsiz feshetme hakkı, devamsızlık bildirim (ihbar) süresini altı hafta aşınca doğar (İş K. m. 25). Bildirim süresi kıdeme göre iki ile sekiz hafta arasındadır; sözleşmeyle artırılabilir (İş K. m. 17). İşçinin kendi kastından doğan engellilikte ise daha kısa süreler geçerlidir: art arda üç iş gününden veya bir ayda beş iş gününden fazla devamsızlık yeterlidir (İş K. m. 25).
 
 ## Dava yolu ve süreler
 
 İş kazasından doğan maddi ve manevi tazminat davalarında önce arabulucuya başvurma zorunluluğu yoktur (7036 s. K. m. 3). Dava iş mahkemesinde görülür (7036 s. K. m. 5). Davalının yerleşim yeri, işin yapıldığı yer, kazanın veya zararın meydana geldiği yer ve zarar gören işçinin yerleşim yeri mahkemeleri yetkilidir (7036 s. K. m. 6).
 
-SGK'nın işlemine karşı dava açmadan önce ise Kuruma başvurmak gerekir. Kurum altmış gün içinde cevap vermezse istek reddedilmiş sayılır (7036 s. K. m. 4).
+SGK'nın ödenek ve gelir işlemlerine karşı dava açmadan önce ise Kuruma başvurmak gerekir. Kurum altmış gün içinde cevap vermezse istek reddedilmiş sayılır (7036 s. K. m. 4).
 
 İşverenin sorumluluğu sözleşmeye aykırılık hükümlerine bağlıdır (TBK m. 417). Kanunda başka bir süre öngörülmeyen alacaklarda zamanaşımı on yıldır (TBK m. 146).

@@ -13,7 +13,7 @@ Hayır. Deneme süresi, taraflar iş sözleşmesine deneme kaydı koymuşsa vard
 
 Yazılı sözleşme yapılmamışsa işveren en geç iki ay içinde işçiye çalışma koşullarını, çalışma süresini ve ücreti gösteren yazılı bir belge verir. Süresi bir ayı geçmeyen belirli süreli sözleşmeler bunun dışındadır. Sözleşme iki ay dolmadan biterse belge en geç sona erme tarihinde verilir (İş K. m. 8).
 
-İş Kanunu kapsamı dışındaki hizmet sözleşmelerinde de deneme süresi iki ayı aşamaz (TBK m. 433).
+Türk Borçlar Kanunu'na tabi hizmet sözleşmelerinde de deneme süresi iki ayı aşamaz (TBK m. 433). Niteliği gereği en çok otuz iş günü süren işlerde, deneme ve bildirim süresi konularında İş Kanunu yerine Borçlar Kanunu uygulanır (İş K. m. 10).
 
 ## Deneme süresinde sigorta yapılır mı?
 

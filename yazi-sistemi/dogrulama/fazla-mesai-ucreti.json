@@ -36,7 +36,7 @@
    ]
   },
   {
-   "iddia": "Haftalık süre ve denkleştirme",
+   "iddia": "Haftalık süre ve denkleştirme; yer altı maden işlerinde otuz yedi buçuk saat",
    "kanun": "İş K.",
    "madde": "63",
    "alinti": [
@@ -44,7 +44,8 @@
     "günde onbir saati aşmamak koşulu ile farklı şekilde dağıtılabilir",
     "iki aylık süre içinde işçinin haftalık ortalama çalışma süresi, normal haftalık çalışma süresini aşamaz",
     "Denkleştirme süresi toplu iş sözleşmeleri ile dört aya kadar artırılabilir",
-    "denkleştirme süresi toplu iş sözleşmeleri ile altı aya kadar artırılabilir"
+    "denkleştirme süresi toplu iş sözleşmeleri ile altı aya kadar artırılabilir",
+    "otuz yedi buçuk saattir"
    ]
   },
   {
@@ -65,14 +66,15 @@
    ]
   },
   {
-   "iddia": "Telafi çalışması fazla çalışma sayılmaz; dört ay; günde üç saat; tatilde yasak",
+   "iddia": "Telafi çalışması fazla çalışma sayılmaz; dört ay; günde üç saat; tatilde yasak; günlük en çok çalışma süresi aşılamaz",
    "kanun": "İş K.",
    "madde": "64",
    "alinti": [
     "işveren dört ay içinde çalışılmayan süreler için telafi çalışması yaptırabilir",
     "Cumhurbaşkanı bu süreyi iki katına kadar artırmaya yetkilidir",
     "fazla çalışma veya fazla sürelerle çalışma sayılmaz",
-    "aşmamak koşulu ile günde üç saatten fazla olamaz. Tatil günlerinde telafi çalışması yaptırılamaz"
+    "aşmamak koşulu ile günde üç saatten fazla olamaz. Tatil günlerinde telafi çalışması yaptırılamaz",
+    "günlük en çok çalışma süresini aşmamak koşulu ile günde üç"
    ]
   },
   {
@@ -109,7 +111,29 @@
     "işçi veya işveren alacağı ve tazminatı ile işe iade talebiyle açılan davalarda, arabulucuya başvurulmuş olması dava şartıdır",
     "Arabuluculuk bürosuna başvurulmasından son tutanağın düzenlendiği tarihe kadar geçen sürede zamanaşımı durur ve hak düşürücü süre işlemez"
    ]
+  },
+  {
+   "iddia": "Turizm tesislerinde hafta tatili çalışmasının fazla çalışma hesabına etkisi",
+   "kanun": "İş K.",
+   "madde": "46",
+   "alinti": [
+    "günlük normal çalışma süresi kadarlık kısmı fazla çalışmanın hesabında dikkate alınmaz"
+   ]
+  },
+  {
+   "iddia": "Gece çalışmasında yedi buçuk saat sınırı ve istisnası",
+   "kanun": "İş K.",
+   "madde": "69",
+   "alinti": [
+    "İşçilerin gece çalışmaları yedibuçuk saati geçemez",
+    "işçinin yazılı onayının alınması şartıyla yedi buçuk saatin üzerinde gece çalışması"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-is-2",
+  "tarih": "2026-12-27",
+  "ozet": "ace4a8edab18b93581a7e39852192af8e3d3ab244410dcecf4fee8c36cda9fd3"
+ }
 }

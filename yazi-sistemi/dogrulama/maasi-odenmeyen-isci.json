@@ -96,7 +96,21 @@
     "Arabuluculuk bürosuna başvurulmasından son tutanağın düzenlendiği tarihe kadar geçen sürede zamanaşımı durur ve hak düşürücü süre işlemez",
     "itirazın iptali, menfi tespit ve istirdat davaları hakkında birinci cümle hükmü uygulanır"
    ]
+  },
+  {
+   "iddia": "Süreksiz işte uygulanmayan hükümler",
+   "kanun": "İş K.",
+   "madde": "10",
+   "alinti": [
+    "Nitelikleri bakımından en çok otuz iş günü süren işlere süreksiz iş",
+    "Süreksiz işlerde, bu maddelerde düzenlenen konularda Borçlar Kanunu hükümleri"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-is-2",
+  "tarih": "2026-12-27",
+  "ozet": "a97cb5982278a0995aa059843e7ed1f3e4a0b876935269bccbe73dfdefe994d6"
+ }
 }

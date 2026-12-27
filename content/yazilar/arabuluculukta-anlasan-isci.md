@@ -17,9 +17,9 @@ Arabulucu, faaliyetin başında tarafları sürecin esasları ve sonuçları hak
 
 ## İşçi anlaşmak zorunda mı?
 
-Hayır. İşçi alacağı, tazminat ve işe iade davalarından önce arabulucuya başvurmak zorunludur (7036 s. K. m. 3). Zorunlu olan başvurudur, anlaşmak değildir. Taraflar süreci sonuçlandırmak veya süreçten vazgeçmek konusunda serbesttir (HUAK m. 3).
+Hayır. İşçi alacağı, tazminat ve işe iade davalarından önce arabulucuya başvurmak zorunludur (7036 s. K. m. 3). İş kazası ve meslek hastalığından doğan maddi ve manevi tazminat davalarında bu zorunluluk yoktur (7036 s. K. m. 3). Zorunlu olan başvurudur, anlaşmak değildir. Taraflar süreci sonuçlandırmak veya süreçten vazgeçmek konusunda serbesttir (HUAK m. 3).
 
-İlk toplantıya geçerli bir mazeret göstermeden katılmamanın ise sonucu vardır. Faaliyet bu yüzden sona ererse katılmayan taraf, davada haklı çıksa bile karşı tarafın ödemekle yükümlü olduğu yargılama giderlerinin yarısından sorumlu tutulur. Lehine hükmedilecek vekâlet ücreti de yarıya iner (7036 s. K. m. 3).
+İlk toplantıya geçerli bir mazeret göstermeden katılmamanın ise sonucu vardır. Faaliyet bu yüzden sona ererse katılmayan taraf, davada haklı çıksa bile karşı tarafın ödemekle yükümlü olduğu yargılama giderlerinin yarısından sorumlu tutulur. Lehine hükmedilecek vekâlet ücreti de yarıya iner. İki taraf da katılmamışsa sonraki davada herkes kendi yargılama giderini üstlenir (7036 s. K. m. 3).
 
 ## Anlaşma olmazsa ne olur?
 
@@ -55,6 +55,6 @@ Mahkeme şerh verirken anlaşmanın içeriğinin arabuluculuğa ve cebri icraya 
 
 ## Baskı veya aldatma ile imzalanmışsa ne olur?
 
-Türk Borçlar Kanunu'na göre aldatma veya korkutma sonucu sözleşme yapan taraf o sözleşmeyle bağlı değildir (TBK m. 36, 37). Bu kişi, aldatmayı öğrendiği veya korkutmanın etkisinin kalktığı andan başlayarak bir yıl içinde sözleşmeyle bağlı olmadığını bildirmez ya da verdiğini geri istemezse sözleşmeyi onamış sayılır (TBK m. 39).
+Türk Borçlar Kanunu'na göre karşı tarafın aldatması veya bir korkutma sonucu sözleşme yapan taraf o sözleşmeyle bağlı değildir. Aldatan üçüncü bir kişiyse karşı tarafın bunu bilmesi veya bilecek durumda olması aranır (TBK m. 36, 37). Bu kişi, aldatmayı öğrendiği veya korkutmanın etkisinin kalktığı andan başlayarak bir yıl içinde sözleşmeyle bağlı olmadığını bildirmez ya da verdiğini geri istemezse sözleşmeyi onamış sayılır (TBK m. 39).
 
 Arabuluculuk Kanunu, dava yasağının bu hâllerde nasıl uygulanacağını ayrıca düzenlemez. Sonuç, olayın özelliklerine ve iddianın ispatına bağlıdır. Yalnızca anlaşılan tutarın sonradan az bulunması, kanunda dava yasağının istisnası olarak yer almaz (HUAK m. 18).

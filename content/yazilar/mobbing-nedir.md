@@ -24,7 +24,7 @@ Hüküm, tacizi yapanın kim olduğuna göre ayrım yapmaz. İşveren yalnızca 
 Kanun, işçiye bildirim süresini beklemeden fesih hakkı veren sebepleri sayar. Mobbing olaylarıyla ilgili olabilecek başlıca sebepler şunlardır (İş K. m. 24):
 
 - İşverenin, işçinin veya ailesinden birinin şeref ve namusuna dokunacak sözler söylemesi veya davranışlarda bulunması
-- İşverenin işçiye sataşması veya gözdağı vermesi
+- İşverenin işçiye veya ailesinden birine sataşması, gözdağı vermesi ya da onlara karşı hapsi gerektiren bir suç işlemesi
 - İşverenin işçi hakkında şeref ve haysiyet kırıcı asılsız ağır suçlamalarda bulunması
 - İşverenin işçiye cinsel tacizde bulunması
 - İşçinin başka bir işçi veya üçüncü kişilerce iş yerinde cinsel tacize uğraması ve işverene bildirmesine rağmen gerekli önlemlerin alınmaması

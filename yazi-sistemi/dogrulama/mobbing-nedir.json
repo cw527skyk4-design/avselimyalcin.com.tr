@@ -12,7 +12,7 @@
    ]
   },
   {
-   "iddia": "Haklı fesih sebepleri",
+   "iddia": "Haklı fesih sebepleri; hapsi gerektiren suç",
    "kanun": "İş K.",
    "madde": "24",
    "alinti": [
@@ -20,7 +20,8 @@
     "sataşmada bulunur veya gözdağı verirse",
     "şeref ve haysiyet kırıcı asılsız ağır isnad veya ithamlarda bulunursa",
     "işyerinde cinsel tacize uğraması ve bu durumu işverene bildirmesine rağmen gerekli önlemler alınmazsa",
-    "yahut çalışma şartları uygulanmazsa"
+    "yahut çalışma şartları uygulanmazsa",
+    "karşı hapsi gerektiren bir suç işlerse"
    ]
   },
   {
@@ -159,5 +160,10 @@
    ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-is-2",
+  "tarih": "2026-12-27",
+  "ozet": "a615236380b07ad540367130759d717db14e688e7da466dee39c4cb7c0e7a466"
+ }
 }

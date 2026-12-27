@@ -39,7 +39,7 @@ Bir örnekle: on dört gün izin hakkı olan ve hafta tatili pazar olan bir iş�
 
 İşveren izni tek başına bölemez; kural, iznin aralıksız verilmesidir. Taraflar anlaşırsa izin bölümler hâlinde kullanılabilir. Bu durumda bölümlerden biri on günden az olamaz (İş K. m. 56).
 
-İşverenin yıl içinde verdiği diğer ücretli ve ücretsiz izinler ile hastalık izinleri yıllık izinden düşülemez (İş K. m. 56). Örneğin işçinin evlenmesi veya bir yakınının ölümü nedeniyle verilen üç günlük ücretli izin, yıllık izinden ayrıdır (İş K. ek m. 2).
+İşverenin yıl içinde verdiği diğer ücretli ve ücretsiz izinler ile hastalık izinleri yıllık izinden düşülemez (İş K. m. 56). Örneğin işçinin evlenmesi ya da ana, baba, eş, kardeş veya çocuğunun ölümü nedeniyle verilen üç günlük ücretli izin, yıllık izinden ayrıdır (İş K. ek m. 2).
 
 İznini işyerinin bulunduğu yerden başka bir yerde geçirecek işçi, bunu isteyip belgelerse yolda geçecek süre için ayrıca toplam dört güne kadar ücretsiz izin alır (İş K. m. 56).
 

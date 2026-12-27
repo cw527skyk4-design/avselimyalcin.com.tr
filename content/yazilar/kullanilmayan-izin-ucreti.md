@@ -41,12 +41,12 @@ Sözleşmeyi işveren feshediyorsa bildirim (ihbar) süresi ile yeni iş arama i
 
 ## İznin kullanıldığı nasıl gösterilir?
 
-İşveren, yıllık izinleri gösteren bir izin kayıt belgesi tutmakla yükümlüdür (İş K. m. 56). Kural olarak taraflardan her biri, hakkını dayandırdığı olguyu ispat eder (TMK m. 6). İzin kayıt belgesi, hangi günlerin kullanıldığı konusunda başvurulacak belgelerin başında gelir.
+İşveren, yıllık izinleri gösteren bir izin kayıt belgesi tutmakla yükümlüdür (İş K. m. 56). Kural olarak taraflardan her biri, hakkını dayandırdığı olguyu ispat eder (TMK m. 6). İşçinin hangi izinleri kullandığı bu kayıttan izlenir.
 
 ## Ne zamana kadar istenebilir?
 
 İzin ücretinde zamanaşımı beş yıldır (İş K. ek m. 3). Süre, iznin hak edildiği tarihten değil, iş sözleşmesinin sona erdiği tarihten başlar (İş K. m. 59). Çalışma devam ettiği sürece izin ücreti için zamanaşımı işlemez.
 
-Ek düzenlemenin yürürlüğe girmesinden önce işlemeye başlamış zamanaşımı süreleri için ayrı bir geçiş kuralı vardır (İş K. geçici m. 8).
+Beş yıllık süre 2017'de yapılan değişiklikle getirilmiştir. Değişikliğin yürürlüğe girmesinden önce işlemeye başlamış süreler için ayrı bir geçiş kuralı vardır (İş K. geçici m. 8).
 
 Ödeme yapılmazsa dava açmadan önce arabulucuya başvurmak zorunludur. Arabuluculuk bürosuna başvurudan son tutanağa kadar zamanaşımı durur (7036 s. K. m. 3).

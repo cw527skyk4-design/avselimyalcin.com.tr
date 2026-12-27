@@ -1,11 +1,11 @@
 ---
 baslik: Maaşı Ödenmeyen İşçi Ne Yapabilir?
-ozet: Ücreti yirmi gün geciken işçi çalışmaktan kaçınabilir, sözleşmeyi haklı nedenle feshedebilir, alacağını faiziyle isteyebilir. Koşullar ve süreler.
+ozet: Ücreti ödenmeyen işçi alacağını faiziyle isteyebilir, sözleşmeyi haklı nedenle feshedebilir, yirmi gün geçince çalışmaktan kaçınabilir.
 kategori: İş
 kontrol: 2026-12-27
 ---
 
-Maaşı ödenmeyen işçi alacağını faiziyle isteyebilir, ödeme gününden itibaren yirmi gün geçtiğinde çalışmaktan kaçınabilir (İş K. m. 34) ve sözleşmeyi haklı nedenle hemen sona erdirebilir (İş K. m. 24). Bu yollar birbirinden ayrıdır ve sonuçları farklıdır. Anlatılanlar İş Kanunu kapsamındaki işçiler içindir.
+Maaşı ödenmeyen işçi alacağını faiziyle isteyebilir ve sözleşmeyi haklı nedenle sona erdirebilir (İş K. m. 24, 34). Ödeme gününden itibaren yirmi gün geçmişse, sözleşmeyi sona erdirmeden çalışmaktan da kaçınabilir (İş K. m. 34). Bu yollar birbirinden ayrıdır ve sonuçları farklıdır. Anlatılanlar İş Kanunu kapsamındaki işçiler içindir. Niteliği gereği en çok otuz iş günü süren işlerde çalışmaktan kaçınma ve haklı fesih konularında Borçlar Kanunu uygulanır (İş K. m. 10).
 
 ## Maaş ne zaman ödenmelidir?
 
@@ -25,7 +25,7 @@ Bu durumda sözleşme sona ermez. İşveren, çalışmadığı gerekçesiyle iş
 
 Yirmi günlük süre, çalışmaktan kaçınma hakkı için yazılmıştır. Haklı feshi düzenleyen hükümde böyle bir bekleme süresi yer almaz (İş K. m. 24, 34).
 
-Kanunun ahlak ve iyi niyet kurallarına uymayan hâller arasında saydığı sebeplere dayanan fesih yetkisi, davranışın öğrenilmesinden başlayarak altı iş günü geçtikten sonra kullanılamaz (İş K. m. 26). Ücretin ödenmemesi de bu başlık altında sayılmıştır (İş K. m. 24).
+Kanunun ahlak ve iyi niyet kurallarına uymayan hâller arasında saydığı sebeplere dayanan fesih yetkisi, davranışın öğrenilmesinden başlayarak altı iş günü ve her durumda olaydan itibaren bir yıl geçtikten sonra kullanılamaz (İş K. m. 26). Ücretin ödenmemesi de bu başlık altında sayılmıştır (İş K. m. 24).
 
 Haklı nedenle fesheden işçi, hizmeti en az bir yılı bulmuşsa kıdem tazminatına hak kazanır. Tazminat, her tam yıl için otuz günlük ücret tutarındadır; artan süreler de aynı oranla hesaba katılır (1475 s. K. m. 14; İş K. geçici m. 1).
 
@@ -45,7 +45,7 @@ Alt işverene (taşerona) iş veren işveren, onun işçilerinin ücretlerinin �
 
 ## İşveren iflas ederse ne olur?
 
-İşveren iflas etmiş, konkordato ilan etmiş veya hakkında aciz vesikası alınmışsa ödenmeyen ücretin üç aylık kısmı için Ücret Garanti Fonu vardır. Fondan yararlanmak için işçinin, işverenin ödeme güçlüğüne düşmesinden önceki son bir yıl içinde aynı işyerinde çalışmış olması aranır. Ödeme temel ücret üzerinden ve kanundaki üst sınıra kadar yapılır (4447 s. K. ek m. 1).
+İşveren iflas, konkordato ilanı veya hakkında aciz vesikası (alacağın karşılanamadığını gösteren belge) alınması gibi kanunda sayılan bir nedenle ödeme güçlüğüne düşmüşse, ödenmeyen ücretin üç aylık kısmı için Ücret Garanti Fonu vardır. Fondan yararlanmak için işçinin, işverenin ödeme güçlüğüne düşmesinden önceki son bir yıl içinde aynı işyerinde çalışmış olması aranır. Ödeme temel ücret üzerinden ve kanundaki üst sınıra kadar yapılır (4447 s. K. ek m. 1).
 
 ## Dava yolu ve süre
 
