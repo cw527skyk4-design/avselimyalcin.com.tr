@@ -160,12 +160,20 @@
    "alinti": [
     "hayatın başka bir sebeple olanaksız hâle gelmesi üzerine de yukarıdaki istemlerde bulunabilir"
    ]
+  },
+  {
+   "iddia": "Boşanmadan doğan dava haklarında bir yıllık zamanaşımı",
+   "kanun": "TMK",
+   "madde": "178",
+   "alinti": [
+    "Evliliğin boşanma sebebiyle sona ermesinden doğan dava hakları, boşanma hükmünün kesinleşmesinin üzerinden bir yıl geçmekle zamanaşımına uğrar"
+   ]
   }
  ],
  "kararlar": [],
  "ikinciOkuma": {
-  "okuyan": "oku-aile-1",
+  "okuyan": "oku-capraz",
   "tarih": "2026-12-27",
-  "ozet": "8a25595c007d8c73739487833b0760fcdc818dcde941153a3c692d73f72109e8"
+  "ozet": "c56f1123ce02415f303c8831ef0f9ffa7b0f9bf71103c4b97cadd5323a4297a8"
  }
 }

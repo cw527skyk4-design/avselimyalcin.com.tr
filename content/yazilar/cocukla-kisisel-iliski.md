@@ -29,14 +29,14 @@ Her biri, diğerinin çocukla kişisel ilişkisini zedelemekten ve çocuğun eğ
 
 ## Görüşme kararı nasıl yerine getirilir?
 
-Karara kendiliğinden uyulmazsa görüşme hakkı olan taraf, çocuğun yerleşim yerindeki adli destek ve mağdur hizmetleri müdürlüğüne başvurabilir. Müdürlük bulunmayan yerlerde bu görevi, Adalet Bakanlığının belirlediği hukuk mahkemesi yazı işleri müdürlüğü yapar (5395 s. K. m. 41/A, 41/C). Bu işlemlerden harç alınmaz. Avukatlık ücreti dışındaki masrafları Adalet Bakanlığı karşılar (5395 s. K. m. 41/H).
+Mahkeme kararına veya tedbir kararına kendiliğinden uyulmazsa görüşme hakkı olan taraf, çocuğun yerleşim yerindeki adli destek ve mağdur hizmetleri müdürlüğüne başvurabilir. Müdürlük bulunmayan yerlerde bu görevi, Adalet Bakanlığının belirlediği hukuk mahkemesi yazı işleri müdürlüğü yapar (5395 s. K. m. 41/A, 41/C). Bu işlemlerden harç alınmaz. Avukatlık ücreti dışındaki masrafları Adalet Bakanlığı karşılar (5395 s. K. m. 41/H).
 
 Süreç şöyle işler (5395 s. K. m. 41/C):
 
 - **Bildirim.** Müdürlük, çocuğun yanında bulunduğu tarafa ulaşır ve çocuğun kararda yazılı gün ve saatte belirlenen yere getirilmesini bildirir.
-- **Teslim emri.** O kişiye ulaşılamazsa veya kişi çocuğu getirmezse kendisine teslim emri tebliğ edilir. Emir sonraki görüşmeler için de geçerlidir, yeniden çıkarılmaz.
+- **Teslim emri.** O kişiye ulaşılamazsa, kişi çocuğu getirmeyeceğini söylerse veya getirmezse kendisine teslim emri tebliğ edilir. Emir sonraki görüşmeler için de geçerlidir, yeniden çıkarılmaz.
 - **Mazeret.** Çocuğu getirmeye engel haklı bir mazereti olan kişi, teslim gününden önce müdürlüğe haber verip çocuğun müdürlükçe alınmasını istemelidir.
-- **Geleceğini bildirme.** Teslim emri tebliğ edildikten sonra görüşme hakkı olan taraf, çocuğu almaya geleceğini teslim saatinden en az kırk sekiz saat önce müdürlüğe bildirmek zorundadır. Bildirmezse çocuğu getirme zorunluluğu o görüşme için doğmaz. Geleceğini bildirdiği hâlde haklı mazereti olmadan art arda iki kez veya bir yılda üç kez gelmezse teslim emri hükümsüz hâle gelir.
+- **Geleceğini bildirme.** Teslim emri tebliğ edildikten sonra görüşme hakkı olan taraf, çocuğu almaya geleceğini teslim saatinden en az kırk sekiz saat önce müdürlüğe bildirmek zorundadır. Bildirmezse çocuğu getirme zorunluluğu o görüşme için doğmaz. Geleceğini bildirdiği hâlde haklı mazereti olmadan art arda iki kez veya bir yılda üç kez gelmezse müdürlük teslim emrinin hükümsüz hâle gelmesine karar verir.
 
 Teslimde psikolog, pedagog veya sosyal çalışmacı gibi bir uzman, uzman yoksa öğretmen görev alır (5395 s. K. m. 41/A).
 

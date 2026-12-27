@@ -226,12 +226,29 @@
    "alinti": [
     "kişisel mallara ilişkin borçları edinilmiş mallardan veya edinilmiş mallara ilişkin borçları kişisel mallarından ödenmiş ise, tasfiye sırasında denkleştirme istenebilir"
    ]
+  },
+  {
+   "iddia": "Boşanmadan doğan dava hakları için genel ifadeli bir yıllık zamanaşımı",
+   "kanun": "TMK",
+   "madde": "178",
+   "alinti": [
+    "Evliliğin boşanma sebebiyle sona ermesinden doğan dava hakları, boşanma hükmünün kesinleşmesinin üzerinden bir yıl geçmekle zamanaşımına uğrar"
+   ]
+  },
+  {
+   "iddia": "Eksik kalan katılma alacağının üçüncü kişilerden istenmesi ve süresi",
+   "kanun": "TMK",
+   "madde": "241",
+   "alinti": [
+    "bunlardan yararlanan üçüncü kişilerden eksik kalan miktarla sınırlı olarak isteyebilir",
+    "haklarının zedelendiğini öğrendikleri tarihten başlayarak bir yıl ve her hâlde mal rejiminin sona ermesinin üzerinden beş yıl geçmekle düşer"
+   ]
   }
  ],
  "kararlar": [],
  "ikinciOkuma": {
-  "okuyan": "oku-aile-2",
+  "okuyan": "oku-capraz",
   "tarih": "2026-12-27",
-  "ozet": "8723a4b52bb75dacd31bde806496796ec175893089cb4ffae27af64bc72ae73f"
+  "ozet": "0774d2db7293194d5717cae75920a02255e4adbc4338600202537200853921a2"
  }
 }

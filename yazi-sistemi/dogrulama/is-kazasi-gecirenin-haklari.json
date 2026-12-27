@@ -195,12 +195,29 @@
    "alinti": [
     "Kanunda aksine bir hüküm bulunmadıkça, her alacak on yıllık zamanaşımına tabidir"
    ]
+  },
+  {
+   "iddia": "Kazancın bilindiği ve bilinemediği dönem için faiz başlangıcı",
+   "kanun": "TBK",
+   "madde": "55",
+   "alinti": [
+    "olayın meydana geldiği tarihten; zarar görenin veya destekte bulunan kişinin kazancının bilinemediği döneme ilişkin hesaplanan tazminat miktarının toplamına ise karar tarihinden itibaren kanuni faiz işletilir",
+    "(Ek fıkra:16/7/2026-7589/18 md.)"
+   ]
+  },
+  {
+   "iddia": "İfa amacıyla yapılan ödemenin oransal mahsubu",
+   "kanun": "TBK",
+   "madde": "55",
+   "alinti": [
+    "ifa amacıyla tahkikat başlayıncaya kadar ödenen bedel, ödeme tarihine göre belirlenecek tazminat miktarından oransal olarak mahsup edilir"
+   ]
   }
  ],
  "kararlar": [],
  "ikinciOkuma": {
-  "okuyan": "oku-is-2",
+  "okuyan": "oku-capraz",
   "tarih": "2026-12-27",
-  "ozet": "1417a1d87be5e5d170505615a3b2138ca7e8193e0319ed7872fb10a848b5123f"
+  "ozet": "26a5d2c22c55f778ea7288b5f47ccd40b2631dbdb8d7c62326a260055aeedc3e"
  }
 }

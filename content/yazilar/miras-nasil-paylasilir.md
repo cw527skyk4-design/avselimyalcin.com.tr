@@ -49,7 +49,7 @@ Mirasbırakan, vasiyetname veya miras sözleşmesiyle malvarlığı hakkında fa
 
 ## Mallar mirasçılar arasında nasıl bölünür?
 
-Birden çok mirasçı varsa paylaşmaya kadar aralarında bir ortaklık oluşur ve terekeye (ölenin bıraktığı mal, hak ve borçların bütününe) birlikte sahip olurlar (TMK m. 640). Aksine bir düzenleme yoksa mirasçılar paylaşmanın nasıl yapılacağını serbestçe kararlaştırır (TMK m. 646). Aralarında yapacakları paylaşma sözleşmesi yazılı olmalıdır (TMK m. 676).
+Birden çok mirasçı varsa paylaşmaya kadar aralarında bir ortaklık oluşur ve terekeye (ölenin bıraktığı mal, hak ve borçların bütününe) birlikte sahip olurlar (TMK m. 640). Aksine bir düzenleme yoksa mirasçılar paylaşmanın nasıl yapılacağını serbestçe kararlaştırır (TMK m. 646). Aralarında yapacakları paylaşma sözleşmesi yazılı olmalıdır (TMK m. 676). Miras kalan tarım arazilerinin devri ve bölünmesinde Toprak Koruma ve Arazi Kullanımı Kanunu'nun ayrı kuralları vardır; bunlar yazının kapsamı dışındadır.
 
 Anlaşma olmazsa her mirasçı, kural olarak her zaman sulh mahkemesinden paylaştırma isteyebilir. Bunun istisnası, sözleşme veya kanun gereği ortaklığı sürdürme yükümlülüğüdür (TMK m. 642). Taşınır ve taşınmazların paylaştırılmasına ilişkin uyuşmazlıkta dava açmadan önce arabulucuya başvurmak zorunludur (HUAK m. 18/B).
 

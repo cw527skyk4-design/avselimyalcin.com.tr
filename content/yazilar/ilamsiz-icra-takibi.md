@@ -31,7 +31,7 @@ Yetkiye itiraz eden borçlu, bunu borca ilişkin itirazıyla birlikte yapar (İ�
 1. **Takip talebi.** Yazılı, sözlü veya elektronik ortamda yapılır (İİK m. 58). Masrafları alacaklı peşin öder; bu masraflar sonuçta borçluya aittir (İİK m. 59).
 2. **Ödeme emri.** Takip talebinden itibaren en geç üç gün içinde tebliğe gönderilir (İİK m. 61). Emirde borcun yedi gün içinde ödenmesi veya itirazların aynı sürede bildirilmesi istenir (İİK m. 60).
 3. **Ödeme, itiraz veya sessizlik.** Borçlu, tebliğden itibaren yedi gün içinde icra dairesine itiraz edebilir (İİK m. 62). İtiraz edilmez ve borç ödenmezse takip devam eder (İİK m. 60).
-4. **Haciz.** Süre geçtikten, itiraz edilmişse itiraz kaldırıldıktan sonra alacaklı haciz isteyebilir (İİK m. 78). İcra dairesi, talepten itibaren en geç üç gün içinde haczi yapar (İİK m. 79). Haciz, alacağı karşılayacak miktarı aşamaz (İİK m. 85).
+4. **Haciz.** Süre geçtikten, itiraz edilmişse itiraz kaldırıldıktan sonra alacaklı haciz isteyebilir (İİK m. 78). İcra dairesi, talepten itibaren en geç üç gün içinde haczi yapar (İİK m. 79). Haciz istenen yer konutsa, haciz ancak icra mahkemesinin onayından sonra yapılır (İİK m. 79/a). Haciz, alacağı karşılayacak miktarı aşamaz (İİK m. 85).
 5. **Satış.** Hacizden itibaren bir yıl içinde haczedilen malın satışı istenebilir. Değer belirleme ve satış giderleri taleple birlikte peşin yatırılmazsa satış istenmemiş sayılır (İİK m. 106).
 
 ## Borçlu itiraz ederse

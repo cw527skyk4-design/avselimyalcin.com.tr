@@ -26,6 +26,8 @@ Boşanma davası olmadan da parasal katkı istenebilir. Birlikte yaşamaya ara v
 
 Boşanma yüzünden yoksulluğa düşecek eş, kusuru daha ağır olmamak şartıyla diğer eşten geçimi için nafaka isteyebilir. Miktarda, ödeyecek eşin malî gücü gözetilir. Ödeyecek eşin kusurlu olması aranmaz (TMK m. 175). Kanun kadın veya erkek ayrımı yapmaz; şartları taşıyan her iki eş de isteyebilir.
 
+Boşanmadan sonra istenecek yoksulluk nafakasında süreye de bakılır. Evliliğin boşanma sebebiyle sona ermesinden doğan dava hakları, boşanma hükmünün kesinleşmesinin üzerinden bir yıl geçmekle zamanaşımına uğrar (TMK m. 178).
+
 Kanun bugün bu nafakanın süresiz istenebileceğini söyler. "Süresiz olarak" ibaresi Anayasa Mahkemesince iptal edilmiştir; iptal 30 Haziran 2027'de yürürlüğe girecektir (TMK m. 175).
 
 ## İştirak nafakası nedir?

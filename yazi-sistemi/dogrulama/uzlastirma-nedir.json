@@ -71,12 +71,20 @@
    "alinti": [
     "Suçun konusunun motorlu kara, deniz veya hava taşıtı olması halinde"
    ]
+  },
+  {
+   "iddia": "Uzlaştırma dışında kalan hakaret, 125. maddedeki suçtur",
+   "kanun": "CMK",
+   "madde": "253",
+   "alinti": [
+    "ısrarlı takip suçunda (madde 123/A) ve hakaret suçunda (madde 125) uzlaştırma yoluna gidilemez"
+   ]
   }
  ],
  "kararlar": [],
  "ikinciOkuma": {
-  "okuyan": "oku-diger",
+  "okuyan": "oku-capraz",
   "tarih": "2026-12-27",
-  "ozet": "0d241816f69c896c5fbd9e8d51ef50fb0dc9e71d21fad19d9d13ae0903daef24"
+  "ozet": "204e37a7735b8ad86e98865b943ceda43f7814e37918559e87a4f318408745fa"
  }
 }

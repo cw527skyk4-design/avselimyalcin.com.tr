@@ -210,12 +210,21 @@
    "alinti": [
     "alacak rehinle temin edilmiş olsa bile, bu bölümdeki hususi usullere göre haciz yolu ile"
    ]
+  },
+  {
+   "iddia": "Konutta haciz icra mahkemesinin onayına bağlıdır",
+   "kanun": "İİK",
+   "madde": "79/a",
+   "alinti": [
+    "bu kararı derhal icra mahkemesinin onayına sunar",
+    "Bu kararın icra dairesine bildirilmesi üzerine haciz işlemleri yapılır"
+   ]
   }
  ],
  "kararlar": [],
  "ikinciOkuma": {
-  "okuyan": "oku-icra",
+  "okuyan": "oku-capraz",
   "tarih": "2026-12-27",
-  "ozet": "173e023e7f3cc90f242e719ee777d6482be448d470b2186ec2b987b917b7c6c4"
+  "ozet": "2a6b54507ab7e7f0f4e48800a616864ab883ce2b9e191857a81e8d0e6829470a"
  }
 }

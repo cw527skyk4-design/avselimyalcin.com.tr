@@ -23,9 +23,9 @@ Adli süreçteki çocuklar bakımından, mağdur gerçek kişi veya özel hukuk 
 
 ## Hangi suçlarda uygulanmaz?
 
-Şikâyete bağlı olsalar bile cinsel dokunulmazlığa karşı suçlarda, ısrarlı takipte ve hakarette uzlaştırma yapılmaz. Kapsamdaki bir suç, kapsam dışı başka bir suçla birlikte aynı mağdura karşı işlenmişse de kural olarak uygulanmaz. Diğer suç önödeme kapsamındaysa kapsamdaki suç için uzlaştırma yine uygulanır (CMK m. 253).
+Şikâyete bağlı olsalar bile cinsel dokunulmazlığa karşı suçlarda, ısrarlı takipte ve yaşayan bir kişiye yönelik hakarette uzlaştırma yapılmaz. Kapsamdaki bir suç, kapsam dışı başka bir suçla birlikte aynı mağdura karşı işlenmişse de kural olarak uygulanmaz. Diğer suç önödeme kapsamındaysa kapsamdaki suç için uzlaştırma yine uygulanır (CMK m. 253).
 
-Hakaretin tümünün kapsam dışında kalması ve önödemeye ilişkin bu istisna 25 Aralık 2025'te yürürlüğe girmiştir. O tarihte uzlaşmanın sağlanmış olduğu dosyalar önceki hükme göre sonuçlandırılır (CMK geçici m. 8).
+Yaşayan kişiye yönelik hakaretin tümünün kapsam dışında kalması ve önödemeye ilişkin bu istisna 25 Aralık 2025'te yürürlüğe girmiştir. O tarihte uzlaşmanın sağlanmış olduğu dosyalar önceki hükme göre sonuçlandırılır (CMK geçici m. 8).
 
 ## Süreç nasıl işler?
 

@@ -72,6 +72,12 @@ Alacak para olarak veya mal verilerek ödenebilir. Derhâl ödeme borçlu eş i�
 
 Eşlerin paylı mülkiyetindeki bir malda, daha üstün yararı olduğunu ispat eden eş, diğerinin payını ödeyerek malın bölünmeden kendisine verilmesini isteyebilir (TMK m. 226).
 
+## Dava için kanunda süre var mı?
+
+Kanun, boşanmadan doğan dava hakları için bir yıllık zamanaşımı koyar. Süre, boşanma hükmünün kesinleşmesiyle başlar (TMK m. 178). Bu hüküm genel bir ifadeyle yazılmıştır ve mal paylaşımını ayrıca anmaz. Mal rejiminin tasfiyesi izleyen maddede ayrı bir başlık altında düzenlenmiş, eşlerin bağlı olduğu rejimin hükümlerine bırakılmıştır (TMK m. 179). Yani bir yıl, kanunda özel olarak mal paylaşımı için yazılmış bir süre değildir. Katılma alacağını düzenleyen maddeler de bu alacağın eşten hangi sürede isteneceğini ayrıca belirtmez (TMK m. 236, 239).
+
+Kanunun açıkça süre koyduğu bir durum vardır. Borçlu eşin malvarlığı katılma alacağına yetmezse eksik kalan kısım, hesaba katılması gereken karşılıksız kazandırmalardan yararlanan üçüncü kişilerden istenebilir. Bu dava hakkı, hakkın zedelendiğinin öğrenilmesinden başlayarak bir yıl ve her hâlde mal rejiminin sona ermesinden başlayarak beş yıl geçmekle düşer (TMK m. 241).
+
 ## Dava nerede açılır?
 
 Boşanma hâlinde mal rejiminin tasfiyesi davasında, boşanma davasında yetkili olan mahkeme yetkilidir (TMK m. 214). Davaya aile mahkemesi bakar (4787 s. K. m. 4).

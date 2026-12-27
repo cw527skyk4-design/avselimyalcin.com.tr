@@ -49,6 +49,8 @@ Tablodaki istisnalar kanunda sayılmıştır (KTK m. 92).
 
 İşleten, kazada zarar görenin de kusuru bulunduğunu ispat ederse hâkim tazminatı indirebilir (KTK m. 86). Zarar gören, zararın doğmasında veya artmasında etkili olmuşsa tazminat indirilebilir veya tamamen kaldırılabilir (TBK m. 52). Hak sahibinin kendi kusuruna denk gelen kısım trafik sigortasından istenemez. Destekten yoksun kalanlar da ölenin kusuruna denk gelen kısmı bu sigortadan isteyemez (KTK m. 92).
 
+Buna karşılık, sosyal güvenlik kurumunun sorumlulara rücu edemediği, yani onlardan geri isteyemediği ödemeler, yaralanma ve destekten yoksun kalma tazminatından düşülemez (TBK m. 55).
+
 Hatır için karşılıksız taşınan yolcunun yaralanmasında veya ölümünde işletenin sorumluluğu genel hükümlere tabidir (KTK m. 87).
 
 ## Sigortaya nasıl başvurulur?
@@ -56,6 +58,8 @@ Hatır için karşılıksız taşınan yolcunun yaralanmasında veya ölümünde
 Zorunlu trafik sigortasına karşı dava açmadan önce sigorta kuruluşuna yazılı başvuru yapılır. Başvurudan itibaren en geç 15 gün içinde yazılı cevap gelmezse veya cevap talebi karşılamazsa dava açılabilir ya da 5684 sayılı Kanun çerçevesinde tahkime gidilebilir (KTK m. 97).
 
 Dava, sigortacının şubesinin veya poliçeyi düzenleyen acentenin bulunduğu yerde ya da kaza yerinde açılabilir (KTK m. 110).
+
+Görevli mahkeme, davanın kime açıldığına göre değişebilir. Zarar görenin sigortacıya doğrudan başvurma hakkı Türk Ticaret Kanunu'nda düzenlenmiştir (TTK m. 1478). Bu Kanun'da öngörülen hususlardan doğan davalar ticari davadır ve kural olarak asliye ticaret mahkemesinde görülür (TTK m. 4, 5). Konusu para olan tazminat davası ticari davaysa önce arabulucuya başvurmak zorunludur (TTK m. 5/A). Haksız fiile dayanarak yalnızca sürücüye veya işletene açılan davada, aksine düzenleme yoksa asliye hukuk mahkemesi görevlidir (HMK m. 2).
 
 ## Zamanaşımı ne kadardır?
 
@@ -65,7 +69,9 @@ Kaza aynı zamanda suç oluşturuyor ve ceza kanunu daha uzun bir süre öngör�
 
 ## Faiz nereden itibaren işler?
 
-Çalışma gücü kaybı ve destekten yoksun kalma tazminatı iki döneme ayrılır. Kazancın bilindiği döneme ait tutara olay tarihinden, bilinemediği döneme ait tutara karar tarihinden itibaren kanuni faiz işler (TBK m. 55). Bu kural kanuna 2026 yılında eklenmiştir.
+Çalışma gücü kaybı ve destekten yoksun kalma tazminatı iki döneme ayrılır. Kazancın bilindiği döneme ait tutara olay tarihinden, bilinemediği döneme ait tutara karar tarihinden itibaren kanuni faiz işler (TBK m. 55).
+
+Tahkikat (mahkemenin delilleri incelediği aşama) başlayıncaya kadar tazminat borcuna karşılık ödenen bedel ise ödeme tarihine göre belirlenecek tazminattan oransal olarak düşülür (TBK m. 55). Bu iki kural kanuna 2026 yılında eklenmiştir.
 
 ## Sigortayla imzalanan anlaşma bağlayıcı mı?
 

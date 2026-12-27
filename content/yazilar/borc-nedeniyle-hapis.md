@@ -20,7 +20,9 @@ Buna karşılık icra takibi sırasında kanunun yüklediği bazı görevlere uy
 | Nafaka kararına uymamak | Üç aya kadar tazyik hapsi (İİK m. 344) |
 | Alacaklıyı zarara sokmak için mal kaçırmak | Altı aydan üç yıla kadar hapis ve adli para cezası (İİK m. 331) |
 
-Bu yaptırımların tamamı alacaklının talebine veya şikâyetine bağlıdır (İİK m. 76, 331, 338, 340, 344).
+Tablo, icra suçlarının tamamını saymaz. Örneğin ticareti bıraktığı hâlde kanunun istediği mal beyanında bulunmayan tacir de alacaklının şikâyeti üzerine cezalandırılabilir (İİK m. 337/a).
+
+Tablodaki yaptırımların tamamı alacaklının talebine veya şikâyetine bağlıdır (İİK m. 76, 331, 338, 340, 344).
 
 Tazyik hapsi, kişiyi yükümlülüğünü yerine getirmeye zorlamak için uygulanan hapistir. Yükümlülük yerine getirilirse borçlu serbest bırakılır (İİK m. 338, 340, 344).
 
@@ -58,11 +60,11 @@ Alacak miktarı, aylık en yüksek brüt asgari ücretin altında kalan takipler
 - **Karar veren yer.** Disiplin ve tazyik hapsine icra mahkemesi karar verir (İİK m. 346).
 - **İtiraz.** Tazyik ve disiplin hapsi kararlarına, tebliğden itibaren iki hafta içinde itiraz edilebilir (İİK m. 353).
 - **Ödeme veya vazgeçme.** Şikâyete bağlı icra suçlarında alacaklı vazgeçer veya borcun ödendiği belirlenirse dava ve ceza düşer (İİK m. 354).
-- **İki yıllık süre.** Tazyik veya disiplin hapsi kararı, kesinleştiği tarihten itibaren iki yıl geçtikten sonra uygulanmaz (İİK m. 354).
+- **İki yıllık süre.** İcra suçları için verilen tazyik veya disiplin hapsi kararı, kesinleştiği tarihten itibaren iki yıl geçtikten sonra uygulanmaz (İİK m. 354).
 
 ## Karşılıksız çek
 
-Karşılıksız çekin cezası doğrudan hapis değil, adli para cezasıdır. Kanuni ibraz (bankaya sunma) süresi içinde sunulan çek hakkında "karşılıksızdır" işlemi yapılmasına sebep olan kişiye, çeki elinde bulunduranın şikâyeti üzerine her çek için ayrı ceza verilir. Ceza, çekin karşılıksız kalan miktarından az olamaz (Çek K. m. 5).
+Karşılıksız çekin cezası doğrudan hapis değil, adli para cezasıdır. Üzerinde yazılı düzenleme tarihine göre belirlenen kanuni ibraz (bankaya sunma) süresi içinde sunulan çek hakkında "karşılıksızdır" işlemi yapılmasına sebep olan kişiye, çeki elinde bulunduranın şikâyeti üzerine her çek için ayrı ceza verilir. Ceza, çekin karşılıksız kalan miktarından az olamaz (Çek K. m. 5).
 
 - **Hapse çevrilme.** Bu para cezası ödenmezse doğrudan hapse çevrilir; önce kamuya yararlı bir işte çalıştırma kararı verilmez (Çek K. m. 5).
 - **Sorumlu kişi.** Çekin karşılığını bankada bulundurmakla yükümlü olan, çek hesabının sahibidir. Hesap bir şirkete veya başka bir tüzel kişiye aitse bu yükümlülük, yönetim organının mali işlerle görevlendirilen üyesindedir. Böyle bir belirleme yoksa yönetim organını oluşturan kişilerdedir (Çek K. m. 5).
@@ -73,4 +75,4 @@ Karşılıksız çekin cezası doğrudan hapis değil, adli para cezasıdır. Ka
 
 ## Vergi gibi kamu borçları
 
-Kamu alacaklarında ayrı bir takip kanunu uygulanır. O kanunda da mal bildiriminde bulunmayan borçlu için üç ayı geçmeyen hapisle zorlama öngörülmüştür (6183 s. K. m. 55, 60).
+Kamu alacaklarında ayrı bir takip kanunu uygulanır. Ödeme emrinin tebliğinden sonra on beş gün içinde borcunu ödemeyen ve mal bildiriminde de bulunmayan borçlu, bildirimde bulununcaya kadar hapisle zorlanır. Bu yola bir defa başvurulur ve süre üç ayı geçemez (6183 s. K. m. 55, 60).

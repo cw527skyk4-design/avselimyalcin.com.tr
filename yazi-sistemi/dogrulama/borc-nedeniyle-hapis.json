@@ -172,7 +172,37 @@
     "Mahkûmiyet hükmünün kesinleşmesinden sonra mahkeme tarafından hükmün bütün sonuçlarıyla ortadan kaldırılmasına",
     "Şikâyetten vazgeçme hâlinde de birinci fıkra hükmü uygulanır"
    ]
+  },
+  {
+   "iddia": "Ticareti terk eden tacirin mal beyanı",
+   "kanun": "İİK",
+   "madde": "337/a",
+   "alinti": [
+    "44 üncü maddeye göre mal beyanında bulunmayan",
+    "bundan zarar gören alacaklının şikâyeti üzerine, üç aydan bir yıla kadar hapis cezası ile cezalandırılır"
+   ]
+  },
+  {
+   "iddia": "Çekte ibraz süresi düzenleme tarihine göre",
+   "kanun": "Çek K.",
+   "madde": "5",
+   "alinti": [
+    "düzenleme tarihine göre kanuni ibraz süresi içinde ibrazında"
+   ]
+  },
+  {
+   "iddia": "Ödeme emrinden sonra 15 gün içinde ödememe ve bildirimde bulunmama",
+   "kanun": "6183 s. K.",
+   "madde": "60",
+   "alinti": [
+    "15 günlük müddet içinde borcunu ödemediği ve mal bildiriminde de bulunmadığı takdirde"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-capraz",
+  "tarih": "2026-12-27",
+  "ozet": "9f0aaa5def47b2d503f46eef0d5797ed3447cb6cb42d81178ee21f7a0d667c46"
+ }
 }

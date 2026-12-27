@@ -218,12 +218,71 @@
     "ceza hâkimi tarafından verilen beraat kararıyla da bağlı değildir",
     "ceza hâkiminin kusurun değerlendirilmesine ve zararın belirlenmesine ilişkin kararı da, hukuk hâkimini bağlamaz"
    ]
+  },
+  {
+   "iddia": "İfa amacıyla yapılan ödemenin oransal mahsubu",
+   "kanun": "TBK",
+   "madde": "55",
+   "alinti": [
+    "ifa amacıyla tahkikat başlayıncaya kadar ödenen bedel, ödeme tarihine göre belirlenecek tazminat miktarından oransal olarak mahsup edilir"
+   ]
+  },
+  {
+   "iddia": "Rücu edilemeyen sosyal güvenlik ödemeleri indirilemez",
+   "kanun": "TBK",
+   "madde": "55",
+   "alinti": [
+    "Kısmen veya tamamen rücu edilemeyen sosyal güvenlik ödemeleri",
+    "zarar veya tazminattan indirilemez"
+   ]
+  },
+  {
+   "iddia": "Zarar görenin sigortacıya doğrudan istemi",
+   "kanun": "TTK",
+   "madde": "1478",
+   "alinti": [
+    "sigorta bedeline kadar olan kısmının tazminini",
+    "doğrudan sigortacıdan isteyebilir"
+   ]
+  },
+  {
+   "iddia": "Bu Kanunda öngörülen hususlardan doğan davalar ticari davadır",
+   "kanun": "TTK",
+   "madde": "4",
+   "alinti": [
+    "tarafların tacir olup olmadıklarına bakılmaksızın",
+    "öngörülen hususlardan doğan hukuk davaları ve çekişmesiz yargı işleri ticari dava"
+   ]
+  },
+  {
+   "iddia": "Asliye ticaret mahkemesinin görevi",
+   "kanun": "TTK",
+   "madde": "5",
+   "alinti": [
+    "asliye ticaret mahkemesi tüm ticari davalar"
+   ]
+  },
+  {
+   "iddia": "Para konulu ticari davalarda arabuluculuk",
+   "kanun": "TTK",
+   "madde": "5/A",
+   "alinti": [
+    "dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır"
+   ]
+  },
+  {
+   "iddia": "Asliye hukuk mahkemesinin genel görevi",
+   "kanun": "HMK",
+   "madde": "2",
+   "alinti": [
+    "aksine bir düzenleme bulunmadıkça asliye hukuk mahkemesidir"
+   ]
   }
  ],
  "kararlar": [],
  "ikinciOkuma": {
-  "okuyan": "oku-tuketici",
+  "okuyan": "oku-capraz",
   "tarih": "2026-12-27",
-  "ozet": "045afde832833f1bae090ebf483c77c78e9cfed0dbb64620ac8b7c305807bddf"
+  "ozet": "813697d1d726999ab818e21a1a8f061c6144d8e298caa763a86541319b710beb"
  }
 }

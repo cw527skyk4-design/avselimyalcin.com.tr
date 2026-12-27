@@ -48,6 +48,8 @@ Tarafların malî durumu değişirse veya hakkaniyet gerektirirse düzenli ödem
 
 İstenebilir, ancak süre sınırlıdır. Evliliğin boşanma sebebiyle sona ermesinden doğan dava hakları, boşanma hükmünün kesinleşmesinin üzerinden bir yıl geçmekle zamanaşımına uğrar (TMK m. 178). Süre kararın verildiği gün değil, kesinleştiği gün başlar.
 
+Bu hüküm, boşanmadan doğan dava hakları için genel bir ifadeyle yazılmıştır ve mal paylaşımını ayrıca anmaz. Mal rejiminin tasfiyesi ayrı bir maddede düzenlenmiş, eşlerin bağlı olduğu rejimin hükümlerine bırakılmıştır (TMK m. 178, 179). Bu nedenle bir yıl, kanunda özel olarak mal paylaşımı için yazılmış bir süre değildir.
+
 ## Anlaşmalı boşanmada tazminat
 
 Anlaşmalı boşanmada eşler, boşanmanın malî sonuçlarını birlikte düzenler. Hâkim bu düzenlemeyi uygun bulursa boşanmaya karar verir; gerekli gördüğü değişiklikleri eşlerin kabulüyle yapabilir (TMK m. 166). Hâkimin onaylamadığı anlaşma geçerli olmaz (TMK m. 184).

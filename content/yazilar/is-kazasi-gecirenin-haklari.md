@@ -48,6 +48,8 @@ Hâkim, olayın özelliklerine göre işçiye manevi tazminat ödenmesine de kar
 
 Zararın doğmasında veya artmasında işçinin de etkisi varsa hâkim tazminatı indirebilir ya da tamamen kaldırabilir (TBK m. 52). SGK'nın sorumlulara rücu edemediği, yani onlardan geri isteyemediği ödemeler ise tazminattan düşülemez (TBK m. 55).
 
+Çalışma gücü kaybı ve destekten yoksun kalma tazminatında faiz iki döneme ayrılır. Kazancın bilindiği döneme ait tutara olay tarihinden, bilinemediği döneme ait tutara karar tarihinden itibaren kanuni faiz işler. Tahkikat (mahkemenin delilleri incelediği aşama) başlayıncaya kadar tazminat borcuna karşılık ödenen bedel ise ödeme tarihine göre belirlenecek tazminattan oransal olarak düşülür. Bu iki kural kanuna 2026 yılında eklenmiştir (TBK m. 55).
+
 ## Raporluyken işten çıkarılma
 
 İşverenin, kaza nedeniyle işe gelemeyen işçinin sözleşmesini bu devamsızlığa dayanarak bildirimsiz feshetme hakkı, devamsızlık bildirim (ihbar) süresini altı hafta aşınca doğar (İş K. m. 25). Bildirim süresi kıdeme göre iki ile sekiz hafta arasındadır; sözleşmeyle artırılabilir (İş K. m. 17). İşçinin kendi kastından doğan engellilikte ise daha kısa süreler geçerlidir: art arda üç iş gününden veya bir ayda beş iş gününden fazla devamsızlık yeterlidir (İş K. m. 25).
