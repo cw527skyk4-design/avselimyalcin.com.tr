@@ -15,7 +15,7 @@ Aile mahkemesi, istediği konularda inceleme yapmaları ve görüş bildirmeleri
 
 ## Anne ve baba görüşme düzenini kendileri belirleyebilir mi?
 
-Boşanmanın buna benzer sonuçlarına ilişkin anlaşmalar, hâkim onaylamadıkça geçerli olmaz (TMK m. 184). Anlaşmalı boşanmada hâkim, çocukların durumu hakkındaki düzenlemeyi uygun bulmalıdır; çocuğun menfaatini gözeterek değişiklik de yapabilir (TMK m. 166).
+Belirleyebilir, ancak boşanmanın fer'î sonuçlarına (boşanmaya bağlı diğer sonuçlara) ilişkin anlaşmalar hâkim onaylamadıkça geçerli olmaz (TMK m. 184). Anlaşmalı boşanmada hâkim, çocukların durumu hakkındaki düzenlemeyi uygun bulmalıdır. Tarafların ve çocukların menfaatlerini gözeterek değişiklik de yapabilir; boşanma kararı için bu değişiklikleri tarafların da kabul etmesi gerekir (TMK m. 166).
 
 ## Karar çıkana kadar çocuk görülebilir mi?
 
@@ -40,7 +40,7 @@ Kişisel ilişki kurma hakkı şu hâllerde reddedilebilir veya geri alınabilir
 - Anne veya baba çocukla ciddi olarak ilgilenmiyorsa
 - Diğer önemli sebepler varsa
 
-Şiddet uygulayan veya uygulama tehlikesi bulunan kişi hakkında ayrıca tedbir kararı verilebilir. Bu kararla görüşmenin refakatçi eşliğinde yapılması, sınırlanması ya da tümüyle kaldırılması mümkündür (6284 s. K. m. 5).
+Şiddet uygulayan veya uygulama tehlikesi bulunan kişi hakkında ayrıca tedbir kararı verilebilir. Daha önce verilmiş bir kişisel ilişki kararı varsa hâkim; görüşmenin refakatçi eşliğinde yapılmasına, sınırlanmasına ya da tümüyle kaldırılmasına karar verebilir (6284 s. K. m. 2, 5).
 
 ## Nafaka ödenmiyorsa görüşme engellenebilir mi?
 
@@ -56,4 +56,4 @@ Yeni olgular zorunlu kılarsa hâkim, kendiliğinden veya anne ya da babanın is
 
 ## Hangi mahkemeye başvurulur?
 
-Kişisel ilişkiyle ilgili bütün düzenlemelerde çocuğun oturduğu yer mahkemesi de yetkilidir. Boşanmaya ilişkin yetki kuralları saklıdır (TMK m. 326). Bu kurallara göre boşanma davasında, eşlerden birinin yerleşim yeri veya davadan önce son defa altı aydan beri birlikte oturdukları yer mahkemesi yetkilidir (TMK m. 168). İşe aile mahkemesi bakar (4787 s. K. m. 4).
+Kişisel ilişkiyle ilgili bütün düzenlemelerde çocuğun oturduğu yer mahkemesi de yetkilidir. Boşanmaya ve evlilik birliğinin korunmasına ilişkin yetki kuralları saklıdır (TMK m. 326). Boşanma davasında, eşlerden birinin yerleşim yeri veya davadan önce son defa altı aydan beri birlikte oturdukları yer mahkemesi yetkilidir (TMK m. 168). İşe aile mahkemesi bakar (4787 s. K. m. 4).

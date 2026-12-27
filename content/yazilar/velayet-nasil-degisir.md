@@ -23,7 +23,7 @@ Mahkeme bu sonucu boşanma veya ayrılık kararında taraflara ihtar eder (TMK m
 
 ## Velayetin değiştirilmesi ile kaldırılması aynı şey midir?
 
-Hayır. Değiştirmede velayet bir taraftan alınıp diğerine verilir. Kaldırma ise çocuğu koruyan diğer önlemler sonuç vermediğinde ya da yetersiz kalacağı önceden anlaşıldığında uygulanır. Hâkim iki durumda velayeti kaldırır (TMK m. 348):
+Hayır. Değiştirmede velayet bir taraftan alınıp diğerine verilir. Kaldırma ise çocuğu koruyan diğer önlemler sonuç vermediğinde ya da yetersiz kalacağı önceden anlaşıldığında uygulanır. Yeniden evlenmeye ilişkin yukarıdaki kural dışında kanun bunun için iki durum sayar (TMK m. 348, 349):
 
 - Anne ve babanın deneyimsizlik, hastalık, başka bir yerde bulunma veya benzeri bir sebeple velayet görevini gereği gibi yerine getirememesi
 - Anne ve babanın çocuğa yeterli ilgiyi göstermemesi veya ona karşı yükümlülüklerini ağır biçimde savsaklaması
@@ -34,7 +34,7 @@ Kaldırma sebebi sonradan ortadan kalkarsa hâkim, kendiliğinden ya da anne vey
 
 ## Başvuru nereye yapılır?
 
-Bu işlere aile mahkemesi bakar (4787 s. K. m. 4). Velayetin eşlerden birinden alınarak diğerine verilmesi, çekişmesiz yargı işleri (karşı tarafla klasik anlamda bir davanın görülmediği işler) arasında sayılmıştır (HMK m. 382). Bu işlerde, kanunda aksine hüküm yoksa, talepte bulunan kişinin veya ilgililerden birinin oturduğu yer mahkemesi yetkilidir (HMK m. 384).
+Bu işlere aile mahkemesi bakar (4787 s. K. m. 4). Velayetin eşlerden birinden alınarak diğerine verilmesi, çekişmesiz yargı işleri (kanunun çekişmeli davalardan ayrı kurallara bağladığı işler) arasında sayılmıştır (HMK m. 382). Bu işlerde, kanunda aksine hüküm yoksa, talepte bulunan kişinin veya ilgililerden birinin oturduğu yer mahkemesi yetkilidir (HMK m. 384).
 
 ## Mahkeme nasıl inceler?
 
@@ -44,7 +44,7 @@ Karara karşı, hukuki yararı bulunan ilgililer kararın öğrenilmesinden itib
 
 ## Bir kez reddedilen istek yeniden ileri sürülebilir mi?
 
-Kanunda aksine hüküm yoksa çekişmesiz yargı kararları maddi anlamda kesin hüküm oluşturmaz; yani aynı konunun yeniden mahkeme önüne getirilmesini tek başına engellemez (HMK m. 388). Velayetin değişmesi için kanunun aradığı koşul yine aynıdır: yeni olguların önlem alınmasını zorunlu kılması (TMK m. 183).
+Kanunda aksine hüküm yoksa çekişmesiz yargı kararları maddi anlamda kesin hüküm oluşturmaz; yani aynı konunun yeniden mahkeme önüne getirilmesini tek başına engellemez (HMK m. 388). Yeni istekte de velayetin değişmesi için kanunda yazılı koşullardan birinin bulunması gerekir (TMK m. 183, 324, 349).
 
 ## Velayet değişince nafaka ne olur?
 

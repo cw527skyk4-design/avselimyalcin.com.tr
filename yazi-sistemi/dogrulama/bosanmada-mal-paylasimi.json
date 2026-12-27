@@ -100,7 +100,8 @@
    "kanun": "TMK",
    "madde": "221",
    "alinti": [
-    "kişisel malların gelirlerinin edinilmiş mallara dahil olmayacağını da kararlaştırabilirler"
+    "kişisel malların gelirlerinin edinilmiş mallara dahil olmayacağını da kararlaştırabilirler",
+    "bir mesleğin icrası veya işletmenin faaliyeti sebebiyle doğan edinilmiş mallara dahil olması gereken malvarlığı değerlerinin kişisel mal sayılacağını kabul edebilirler"
    ]
   },
   {
@@ -217,7 +218,20 @@
     "Üçüncü Kısım hariç olmak üzere İkinci Kitabı",
     "aile hukukundan doğan dava ve işler"
    ]
+  },
+  {
+   "iddia": "Denkleştirme",
+   "kanun": "TMK",
+   "madde": "230",
+   "alinti": [
+    "kişisel mallara ilişkin borçları edinilmiş mallardan veya edinilmiş mallara ilişkin borçları kişisel mallarından ödenmiş ise, tasfiye sırasında denkleştirme istenebilir"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-aile-2",
+  "tarih": "2026-12-27",
+  "ozet": "8723a4b52bb75dacd31bde806496796ec175893089cb4ffae27af64bc72ae73f"
+ }
 }

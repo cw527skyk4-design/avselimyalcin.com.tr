@@ -21,7 +21,7 @@ Kanun "açık rıza" dediği için diğer eşin susması bu koşulu karşılamaz
 
 Madde, rıza koşulunu şerhin bulunmasına bağlamaz. Rıza kuralı ilk fıkrada, şerh isteme hakkı ise ayrı bir fıkrada düzenlenmiştir (TMK m. 194).
 
-Şerhin yararı, durumun tapudan görülebilmesidir. Tapu sicili herkese açıktır ve kimse sicildeki bir kaydı bilmediğini ileri süremez (TMK m. 1020). Buna karşılık tapudaki tescile iyiniyetle dayanarak mülkiyet veya başka bir ayni hak kazanan üçüncü kişinin kazanımı kural olarak korunur (TMK m. 1023). Şerh, evi alacak kişinin konutun aile konutu olduğunu bilmediğini söylemesinin önüne geçer.
+Şerhin yararı, durumun tapudan görülebilmesidir. Tapu sicili herkese açıktır ve kimse sicildeki bir kaydı bilmediğini ileri süremez (TMK m. 1020). Buna karşılık tapudaki tescile iyiniyetle dayanarak mülkiyet veya başka bir ayni hak kazanan üçüncü kişinin kazanımı kural olarak korunur (TMK m. 1023). Şerh, evi alacak kişinin konutun aile konutu olduğunu bilmediğini söylemesinin önüne geçer. Şerh yokken rıza alınmadan yapılan devirde alıcının bu korumadan yararlanıp yararlanmayacağını ise aile konutu maddesi ayrıca düzenlemez (TMK m. 194).
 
 ## Şerhi kim, nereden ister?
 
@@ -35,7 +35,7 @@ Rızayı sağlayamayan veya haklı bir sebep olmadan kendisine rıza verilmeyen 
 
 ## Konut kiralıksa ne olur?
 
-Kiralanan evde tapu şerhi değil, bildirim yolu vardır. Sözleşmenin tarafı olmayan eş, kiraya verene yapacağı bildirimle sözleşmenin tarafı hâline gelir. Bu durumda diğer eşle birlikte müteselsilen sorumlu olur; kiraya veren borcun tamamını ikisinden de isteyebilir (TMK m. 194).
+Kiralanan evde tapu şerhi değil, bildirim yolu vardır. Sözleşmenin tarafı olmayan eş, kiraya verene yapacağı bildirimle sözleşmenin tarafı hâline gelir. Bu durumda diğer eşle birlikte müteselsilen sorumlu olur; kiraya veren borcun tamamını ikisinden herhangi birinden isteyebilir (TMK m. 194).
 
 Aile konutu olarak kiralanan evde kiracı, eşinin açık rızası olmadıkça sözleşmeyi feshedemez. Rıza alınamıyorsa veya eş haklı sebep olmadan kaçınıyorsa hâkimden karar istenebilir (TBK m. 349).
 

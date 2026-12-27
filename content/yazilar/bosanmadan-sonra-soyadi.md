@@ -32,7 +32,7 @@ Maddede kocanın rızası bir koşul olarak yer almaz. Aranan, kullanımın koca
 
 ## İzin sonradan kaldırılabilir mi?
 
-Koşullar değişirse koca, iznin kaldırılmasını isteyebilir (TMK m. 173). Kanun bunun için bir süre belirlemez; aradığı şey koşulların değişmiş olmasıdır.
+Koşullar değişirse koca, iznin kaldırılmasını isteyebilir (TMK m. 173). Maddede bunun için bir süre yazmaz; aranan, koşulların değişmiş olmasıdır.
 
 ## Kadın izinden kendisi vazgeçebilir mi?
 

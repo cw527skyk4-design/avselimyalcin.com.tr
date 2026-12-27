@@ -20,14 +20,14 @@ Yazının devamı, edinilmiş mallara katılma rejimini anlatır.
 | Edinilmiş mal (TMK m. 219) | Kişisel mal (TMK m. 220) |
 |---|---|
 | Çalışmanın karşılığı olan edinimler | Yalnız kişisel kullanıma yarayan eşya |
-| Sosyal güvenlik kurumlarının ödemeleri | Rejim başlarken eşe ait olan mallar |
+| Sosyal güvenlik ve sosyal yardım kurumlarının ödemeleri | Rejim başlarken eşe ait olan mallar |
 | Çalışma gücünün kaybı nedeniyle ödenen tazminatlar | Miras yoluyla veya karşılıksız kazanılan mallar |
 | Kişisel malların gelirleri | Manevi tazminat alacakları |
 | Edinilmiş malların yerine geçen değerler | Kişisel malların yerine geçen değerler |
 
-Eşler mal rejimi sözleşmesiyle, kişisel malların gelirlerinin edinilmiş mal sayılmayacağını kararlaştırabilir (TMK m. 221).
+Eşler mal rejimi sözleşmesiyle, kişisel malların gelirlerinin edinilmiş mal sayılmayacağını kararlaştırabilir. Bir mesleğin icrasından veya işletme faaliyetinden doğan edinilmiş malların kişisel mal sayılmasını da kabul edebilirler (TMK m. 221).
 
-Sosyal güvenlik kurumundan toptan alınan ödemenin veya iş gücü kaybı tazminatının tamamı edinilmiş mal sayılmayabilir. Mal rejiminin bitiminden sonraki döneme düşen kısım, kişisel mal olarak hesaba katılır (TMK m. 228).
+Sosyal güvenlik veya sosyal yardım kurumundan toptan alınan ödemenin veya iş gücü kaybı tazminatının tamamı edinilmiş mal sayılmayabilir. Mal rejiminin bitiminden sonraki döneme düşen kısım, kişisel mal olarak hesaba katılır (TMK m. 228).
 
 ## Mal kimin üzerineyse onun mudur?
 
@@ -41,7 +41,7 @@ Mahkeme boşanmaya karar verirse mal rejimi, dava tarihinden geçerli olmak üze
 
 ## Alacak nasıl hesaplanır?
 
-Her eşin edinilmiş mallarının toplam değerinden bu mallara ilişkin borçlar çıkarılır. Kalan miktara artık değer denir. Değer eksi çıkarsa göz önüne alınmaz (TMK m. 231). Her eş diğerinin artık değerinin yarısında hak sahibidir ve karşılıklı alacaklar takas edilir (TMK m. 236). Mal rejimi sözleşmesiyle yarıdan farklı bir esas kabul edilebilir (TMK m. 237). Bu anlaşma, sözleşmede açıkça öngörülmüşse boşanmada da geçerli olur (TMK m. 238).
+Her eşin edinilmiş mallarının toplam değerinden bu mallara ilişkin borçlar çıkarılır. Kalan miktara artık değer denir. Değer eksi çıkarsa göz önüne alınmaz (TMK m. 231). Kişisel mallara ilişkin bir borç edinilmiş mallardan ödenmişse veya tersi olmuşsa, tasfiyede denkleştirme (iki mal grubu arasında düzeltme) istenebilir (TMK m. 230). Her eş diğerinin artık değerinin yarısında hak sahibidir ve karşılıklı alacaklar takas edilir (TMK m. 236). Mal rejimi sözleşmesiyle yarıdan farklı bir esas kabul edilebilir (TMK m. 237). Bu anlaşma, sözleşmede açıkça öngörülmüşse boşanmada da geçerli olur (TMK m. 238).
 
 Aşağıdaki sayılar yalnızca örnektir:
 

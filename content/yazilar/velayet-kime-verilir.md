@@ -37,7 +37,7 @@ Anlaşmalı boşanmada hâkim, çocukların durumuna ilişkin düzenlemeyi uygun
 
 ## Velayeti alamayan eşin hakları ve borçları nelerdir?
 
-Velayet kendisine bırakılmayan anne veya baba, çocukla uygun kişisel ilişki kurulmasını isteme hakkına sahiptir (TMK m. 323). Kişisel ilişki, çocukla belirlenen zamanlarda görüşmeyi ifade eder.
+Velayet kendisine bırakılmayan anne veya baba, çocukla uygun kişisel ilişki kurulmasını (çocukla görüşmeyi) isteme hakkına sahiptir (TMK m. 323).
 
 Bu eş, çocuğun bakım ve eğitim giderlerine gücü oranında katılmak zorundadır (TMK m. 182). Anne ve babanın bakım borcu çocuk ergin olana kadar sürer. Çocuk ergin olduğu hâlde eğitimi devam ediyorsa, durum ve koşullara göre kendilerinden beklenebilecek ölçüde, eğitimi sona erinceye kadar devam eder (TMK m. 328).
 
@@ -49,7 +49,7 @@ Anne ve baba evli değilse velayet anneye aittir. Anne küçük, kısıtlı veya
 
 ## Karar sonradan değişebilir mi?
 
-Anne veya babanın başkasıyla evlenmesi, başka bir yere gitmesi veya ölmesi gibi yeni olgular zorunlu kılarsa hâkim, kendiliğinden ya da anne veya babanın istemi üzerine gerekli önlemleri alır (TMK m. 183).
+Anne veya babanın başkasıyla evlenmesi, başka bir yere gitmesi veya ölmesi gibi yeni olgular zorunlu kılarsa hâkim, kendiliğinden ya da anne veya babanın istemi üzerine gerekli önlemleri alır (TMK m. 183). Velayeti alan taraf görüşme kararının gereklerini yerine getirmezse, çocuğun menfaatine aykırı olmamak kaydıyla velayet değiştirilebilir (TMK m. 324).
 
 ## Hangi mahkeme bakar?
 

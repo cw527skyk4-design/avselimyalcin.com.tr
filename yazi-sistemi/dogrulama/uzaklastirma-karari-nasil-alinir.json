@@ -11,7 +11,8 @@
     "ilk defasında en çok altı ay için verilebilir",
     "şiddetin uygulandığı hususunda delil veya belge aranmaz. Önleyici tedbir kararı, geciktirilmeksizin verilir",
     "reddine ilişkin karar ise sadece korunan kişiye tebliğ edilir",
-    "tüm resmi kayıtlarda gizli tutulur"
+    "tüm resmi kayıtlarda gizli tutulur",
+    "bu tedbirlerin kaldırılmasına veya aynen devam etmesine karar verilebilir"
    ]
   },
   {
@@ -25,7 +26,9 @@
     "birinci fıkranın (a), (b), (c) ve (d) bentlerinde yer alan tedbirler, ilgili kolluk amirlerince de alınabilir",
     "en geç kararın alındığı tarihi takip eden ilk işgünü içinde hâkimin onayına sunar",
     "yirmidört saat içinde onaylanmayan tedbirler kendiliğinden kalkar",
-    "velayet, kayyım, nafaka ve kişisel ilişki kurulması hususlarında karar vermeye yetkilidir"
+    "velayet, kayyım, nafaka ve kişisel ilişki kurulması hususlarında karar vermeye yetkilidir",
+    "uygun görülecek benzer tedbirlere hâkim tarafından karar verilebilir",
+    "kanunen izin verilen silahları kolluğa teslim etmesi"
    ]
   },
   {
@@ -109,5 +112,10 @@
    ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-aile-2",
+  "tarih": "2026-12-27",
+  "ozet": "7586486c7cc587b945a74c9e38e4034f4c22434a436f6ea45b672e7960cdf24b"
+ }
 }

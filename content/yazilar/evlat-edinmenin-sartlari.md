@@ -51,7 +51,7 @@ Evlat edinenin altsoyunun (çocuk, torun) açık muvafakatiyle, ergin veya kıs�
 - Evlat edinen, ona küçükken en az beş yıl bakmış ve onu eğitmişse
 - Diğer haklı sebepler varsa ve evlat edinilen en az beş yıldan beri evlat edinenle aile hâlinde birlikte yaşıyorsa
 
-Evli bir kişi ancak eşinin rızasıyla evlat edinilebilir (TMK m. 313).
+Evli bir kişi ancak eşinin rızasıyla evlat edinilebilir. Bunların dışında, küçüklerin evlat edinilmesine ilişkin hükümler kıyas yoluyla uygulanır (TMK m. 313).
 
 ## Mahkeme süreci nasıl işler?
 

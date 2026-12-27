@@ -98,7 +98,8 @@
     "birinci fıkranın (a), (b), (c) ve (d) bentlerinde yer alan tedbirler, ilgili kolluk amirlerince de alınabilir",
     "en geç kararın alındığı tarihi takip eden ilk işgünü içinde hâkimin onayına sunar",
     "yirmidört saat içinde onaylanmayan tedbirler kendiliğinden kalkar",
-    "velayet, kayyım, nafaka ve kişisel ilişki kurulması hususlarında karar vermeye yetkilidir"
+    "velayet, kayyım, nafaka ve kişisel ilişki kurulması hususlarında karar vermeye yetkilidir",
+    "Çocuklarla ilgili daha önce verilmiş bir kişisel ilişki kurma kararı varsa"
    ]
   },
   {
@@ -135,7 +136,20 @@
     "Üçüncü Kısım hariç olmak üzere İkinci Kitabı",
     "aile hukukundan doğan dava ve işler"
    ]
+  },
+  {
+   "iddia": "Şiddet uygulayan tanımı",
+   "kanun": "6284 s. K.",
+   "madde": "2",
+   "alinti": [
+    "uygulayan veya uygulama tehlikesi bulunan kişileri"
+   ]
   }
  ],
- "kararlar": []
+ "kararlar": [],
+ "ikinciOkuma": {
+  "okuyan": "oku-aile-2",
+  "tarih": "2026-12-27",
+  "ozet": "ddb050dc10cea538138ad12986f2f60098f42b324cb56cb76216572694195558"
+ }
 }

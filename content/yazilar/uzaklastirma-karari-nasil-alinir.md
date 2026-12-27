@@ -1,6 +1,6 @@
 ---
 baslik: Uzaklaştırma Kararı Nasıl Alınır?
-ozet: Uzaklaştırma kararı hâkimden, mülki amirden veya kolluktan istenebilir. Başvuru ücretsizdir ve karar ilk seferde en çok altı ay için verilir.
+ozet: Uzaklaştırmaya hâkim, acil hâllerde kolluk amiri karar verir. Başvuru ücretsizdir ve karar ilk seferde en çok altı ay için verilir.
 kategori: Aile
 kontrol: 2026-12-27
 ---
@@ -25,14 +25,14 @@ Koruyucu tedbirler korunan kişi için alınır; barınma yeri sağlanması veya
 
 ## Hâkim hangi tedbirlere karar verebilir?
 
-Şiddet uygulayan hakkında şu tedbirlerden biri veya birkaçı uygulanabilir (6284 s. K. m. 5):
+Şiddet uygulayan hakkında verilebilecek başlıca tedbirler aşağıdadır. Hâkim bunlardan birine, birkaçına veya uygun göreceği benzer tedbirlere karar verebilir (6284 s. K. m. 5):
 
 - Tehdit, hakaret, aşağılama ve küçük düşürme içeren söz ve davranışlarda bulunmaması
 - Ortak konuttan veya bulunduğu yerden derhâl uzaklaştırılması ve ortak konutun korunan kişiye bırakılması
 - Korunan kişiye, onun konutuna, okuluna ve işyerine yaklaşmaması
 - Gerekli görülürse korunan kişinin yakınlarına, tanıklarına ve kişisel ilişki hâlleri saklı kalmak üzere çocuklarına yaklaşmaması
 - Korunan kişiyi iletişim araçlarıyla veya başka yolla rahatsız etmemesi
-- Silahını teslim etmesi
+- Kanunen izin verilen silahlarını kolluğa teslim etmesi
 
 Daha önce çocukla görüşmeye ilişkin karar verilmişse görüşmenin refakatçi eşliğinde yapılmasına, sınırlanmasına veya tümüyle kaldırılmasına da karar verilebilir. Hâkim ayrıca velayet, nafaka ve kişisel ilişki konularında karar verebilir (6284 s. K. m. 5).
 
@@ -44,7 +44,7 @@ Hayati tehlike varsa mülki amir geçici koruma kararı da verebilir (6284 s. K.
 
 ## Karar ne kadar sürer?
 
-Tedbir kararı ilk defasında en çok altı ay için verilir. Şiddet veya şiddet tehlikesinin devam edeceği anlaşılırsa tedbirin süresi veya şekli değiştirilebilir ya da aynen devamına karar verilebilir. Bunu korunan kişi, Bakanlık veya kolluk görevlileri isteyebilir; hâkim kendiliğinden de karar verebilir (6284 s. K. m. 8).
+Tedbir kararı ilk defasında en çok altı ay için verilir. Şiddet veya şiddet tehlikesinin devam edeceği anlaşılırsa tedbirin süresi veya şekli değiştirilebilir ya da aynen devamına karar verilebilir. Kanun tedbirin kaldırılmasına da imkân tanır. Bunları korunan kişi, Bakanlık veya kolluk görevlileri isteyebilir; hâkim kendiliğinden de karar verebilir (6284 s. K. m. 8).
 
 ## Karşı taraf adresi öğrenir mi?
 
